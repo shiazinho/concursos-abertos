@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Concursos Abertos">
+  <defs>
+    <linearGradient id="g" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563eb" />
+      <stop offset="1" stop-color="#1d4ed8" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#g)" />
+  <path
+    d="M32 51s15-13 15-23.5A15 15 0 0 0 17 27.5C17 38 32 51 32 51Z"
+    fill="none"
+    stroke="#fff"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <circle cx="32" cy="27.5" r="5.5" fill="#fff" />
+</svg>

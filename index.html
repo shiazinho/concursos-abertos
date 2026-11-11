@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Concursos Abertos — Mapa</title>
+    <meta
+      name="description"
+      content="Mapa dos concursos públicos com inscrições abertas no Brasil. Veja concursos por cidade, estado e nacional."
+    />
+    <meta name="theme-color" content="#2563eb" />
+    <meta property="og:title" content="Concursos Abertos — Mapa" />
+    <meta
+      property="og:description"
+      content="Veja no mapa onde estão os concursos públicos com inscrições abertas agora."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="map" aria-label="Mapa dos concursos com inscrições abertas"></div>
+
+      <div class="overlay">
+        <header class="card header-card" id="header-card">
+          <div class="brand-row">
+            <div class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z" />
+                <circle cx="12" cy="10" r="2.6" />
+              </svg>
+            </div>
+            <div class="brand-text">
+              <h1>Concursos Abertos</h1>
+              <p>Inscrições abertas em todo o Brasil</p>
+            </div>
+          </div>
+
+          <div class="filters">
+            <label class="search-field">
+              <span class="sr-only">Buscar concursos</span>
+              <svg
+                class="search-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <path d="m16.5 16.5 4 4" />
+              </svg>
+              <input
+                id="search"
+                type="search"
+                placeholder="Buscar órgão, cargo ou organizadora"
+                autocomplete="off"
+                spellcheck="false"
+              />
+              <button id="search-clear" class="search-clear" type="button" aria-label="Limpar busca" hidden>
+                ×
+              </button>
+            </label>
+
+            <div class="select-row">
+              <label class="select-field">
+                <span class="sr-only">Estado</span>
+                <select id="uf-filter" aria-label="Estado">
+                  <option value="">Todos os estados</option>
+                </select>
+              </label>
+              <label class="select-field">
+                <span class="sr-only">Escolaridade</span>
+                <select id="escolaridade-filter" aria-label="Escolaridade">
+                  <option value="">Todas as escolaridades</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="type-chips" id="type-chips" role="group" aria-label="Tipos de concurso">
+              <button type="button" class="chip is-active" data-tipo="cidade" aria-pressed="true">
+                <span class="dot dot-cidade" aria-hidden="true"></span>
+                Cidade
+                <span class="chip-count" data-count="cidade">0</span>
+              </button>
+              <button type="button" class="chip is-active" data-tipo="estado" aria-pressed="true">
+                <span class="dot dot-estado" aria-hidden="true"></span>
+                Estado
+                <span class="chip-count" data-count="estado">0</span>
+              </button>
+              <button type="button" class="chip is-active" data-tipo="nacional" aria-pressed="true">
+                <span class="dot dot-nacional" aria-hidden="true"></span>
+                Nacional
+                <span class="chip-count" data-count="nacional">0</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="summary-row">
+            <p class="summary" id="summary" aria-live="polite">Carregando concursos...</p>
+            <button type="button" id="clear-filters" class="clear-filters" hidden>Limpar</button>
+          </div>
+
+          <p class="data-line">
+            <span id="data-date">Dados de —</span>
+            <span aria-hidden="true">·</span>
+            <a
+              href="https://www.pciconcursos.com.br/concursos/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Fonte: PCI Concursos</a
+            >
+          </p>
+        </header>
+
+        <aside class="card side-panel" id="panel" aria-label="Concursos do local selecionado" hidden>
+          <div class="panel-head">
+            <div class="panel-heading">
+              <p class="eyebrow" id="panel-eyebrow">Cidade</p>
+              <h2 id="panel-title">—</h2>
+              <p class="panel-subtitle" id="panel-subtitle"></p>
+            </div>
+            <button type="button" class="icon-button" id="panel-close" aria-label="Fechar painel">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m6 6 12 12M18 6 6 18" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="panel-toolbar">
+            <label class="sort-field">
+              <span>Ordenar por</span>
+              <select id="sort-select">
+                <option value="prazo">Encerra antes</option>
+                <option value="salario">Maior salário</option>
+                <option value="vagas">Mais vagas</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="contest-list" id="panel-list"></div>
+        </aside>
+
+        <div class="status-card card" id="status" role="status">
+          <span class="spinner" aria-hidden="true"></span>
+          <span>Carregando concursos...</span>
+        </div>
+
+        <p class="map-note">
+          Dados públicos da PCI Concursos. Confira sempre o edital oficial.
+        </p>
+      </div>
+    </div>
+
+    <noscript>Este mapa precisa de JavaScript para funcionar.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

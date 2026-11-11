@@ -1,0 +1,24 @@
+{
+  "name": "concursos-abertos",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mapa dos concursos públicos com inscrições abertas no Brasil",
+  "license": "MIT",
+  "scripts": {
+    "data": "node scripts/fetch-data.mjs",
+    "predev": "node scripts/fetch-data.mjs --if-missing",
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "maplibre-gl": "^6.17.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  }
+}

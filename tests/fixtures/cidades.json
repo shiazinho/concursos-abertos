@@ -1,0 +1,80 @@
+{
+  "success": true,
+  "meta": { "data_atual": "2026-11-11" },
+  "data": [
+    {
+      "id": 1,
+      "nome": "São Paulo",
+      "uf": "SP",
+      "uri": "sao-paulo",
+      "ibge": 3550308,
+      "lat": -23.5548,
+      "lng": -46.579,
+      "concursos": [
+        {
+          "id": 101,
+          "titulo": "Defensoria Pública do Estado de São Paulo",
+          "cargos": "Defensor Público",
+          "vagas": 70,
+          "vagas_salario": "70 vagas",
+          "salario_max": null,
+          "formacao": "Superior",
+          "niveis": ["superior"],
+          "organizadora": "FCC",
+          "datas": { "inicio": "2026-10-13", "fim": "2026-11-11", "situacao": "aberto" },
+          "link": "https://www.pciconcursos.com.br/noticias/defensoria"
+        },
+        {
+          "id": 102,
+          "titulo": "Prefeitura de Suzano",
+          "cargos": "Vários Cargos",
+          "vagas": 0,
+          "vagas_salario": "Cadastro de reserva até R$ 12.062,91",
+          "salario_max": 12062.91,
+          "formacao": "Fundamental / Médio / Superior",
+          "niveis": ["fundamental", "medio", "superior"],
+          "organizadora": null,
+          "datas": { "inicio": "2026-10-29", "fim": "2026-11-25", "situacao": "aberto" },
+          "link": "https://www.pciconcursos.com.br/noticias/suzano"
+        },
+        {
+          "id": 103,
+          "titulo": "Concurso em breve",
+          "cargos": "Analista",
+          "vagas": 2,
+          "vagas_salario": "2 vagas",
+          "salario_max": null,
+          "formacao": "Superior",
+          "niveis": ["superior"],
+          "organizadora": null,
+          "datas": { "inicio": "2026-12-01", "fim": "2026-12-20", "situacao": "em_breve" },
+          "link": "https://www.pciconcursos.com.br/noticias/em-breve"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "Campinas",
+      "uf": "SP",
+      "uri": "campinas",
+      "ibge": 3509502,
+      "lat": -22.9056,
+      "lng": -47.0608,
+      "concursos": [
+        {
+          "id": 104,
+          "titulo": "Prefeitura de Campinas",
+          "cargos": "Professor, Médico",
+          "vagas": 0,
+          "vagas_salario": "Vagas até R$ 5.000,00",
+          "salario_max": null,
+          "formacao": "Ensino Médio",
+          "niveis": ["medio"],
+          "organizadora": "VUNESP",
+          "datas": { "inicio": "2026-10-01", "fim": "2026-12-01", "situacao": "aberto" },
+          "link": "https://www.pciconcursos.com.br/noticias/campinas"
+        }
+      ]
+    }
+  ]
+}
