@@ -16,6 +16,10 @@ Cada marcador representa um local com pelo menos um concurso aberto:
 | `estado`   | Centro geográfico aproximado da unidade federativa   | Âmbar   |
 | `nacional` | Brasília/DF (com pequeno deslocamento para não sobrepor) | Roxo |
 
+O mapa é limitado à América do Sul e as divisas estaduais brasileiras ficam visíveis em todos os
+níveis de zoom. Os demais países do continente aparecem normalmente; o que fica fora dele é
+coberto por uma máscara que se mistura ao oceano do mapa base.
+
 Quando há muitos marcadores próximos, eles são agrupados em clusters. Ao clicar em um marcador
 ou cluster, o painel lateral lista os concursos do local, com prazo de inscrição, vagas, salário,
 cargos, escolaridade, banca e link para a notícia original.
@@ -52,11 +56,16 @@ Outros comandos:
 
 ```bash
 npm run data       # coleta e regrava public/data/concursos.json
-npm test           # testes da normalização dos dados
+npm run geo        # regera as divisas estaduais e a máscara da América do Sul
+npm test           # testes da normalização e dos arquivos geográficos
 npm run typecheck  # verificação de tipos
 npm run build      # gera dist/
 npm run preview    # serve o build localmente
 ```
+
+Os arquivos `public/data/estados-br.geojson` e
+`public/data/america-do-sul-mascara.geojson` já estão versionados. O comando `npm run geo` só
+é necessário para atualizá-los a partir das fontes originais.
 
 ## Formato dos dados
 
@@ -133,13 +142,17 @@ Para ativar:
 ## Estrutura
 
 ```
-scripts/            coleta e normalização dos dados
+scripts/            coleta, normalização e dados geográficos
   constants.mjs     endpoints, centróides das UFs e marcador nacional
   normalize.mjs     regras de negócio, deduplicação e validação
   fetch-data.mjs    CLI de coleta e gravação
-public/data/        snapshot JSON consumido pelo site
+  build-geo.mjs     gera divisas estaduais e máscara da América do Sul
+public/data/        dados consumidos pelo site
+  concursos.json    snapshot dos concursos abertos
+  estados-br.geojson          divisas estaduais (IBGE)
+  america-do-sul-mascara.geojson  recorte do continente (Natural Earth)
 src/                front-end (mapa, filtros, painel, formatação)
-tests/              testes da normalização
+tests/              testes da normalização e dos arquivos geográficos
 .github/workflows/  atualização de dados e deploy
 ```
 
@@ -150,7 +163,8 @@ Este projeto apenas organiza e exibe informações públicas; confira sempre o e
 antes de se inscrever.
 
 O mapa usa tiles e estilo do **OpenFreeMap**, com dados do **OpenStreetMap** (© colaboradores
-do OpenStreetMap, ODbL).
+do OpenStreetMap, ODbL). As divisas estaduais vêm das malhas territoriais do **IBGE** e o
+recorte dos países da América do Sul vem do **Natural Earth** (domínio público).
 
 ## Licença
 

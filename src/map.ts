@@ -23,6 +23,18 @@ const LAYER_CLUSTERS = 'clusters';
 const LAYER_CLUSTER_COUNT = 'cluster-count';
 const LAYER_POINTS = 'locais-pontos';
 
+const ESTADOS_SOURCE = 'estados-br';
+const LAYER_ESTADOS = 'estados-br-linhas';
+const MASCARA_SOURCE = 'america-do-sul-mascara';
+const LAYER_MASCARA = 'america-do-sul-mascara';
+
+// Limite de navegação: apenas a América do Sul (inclui as ilhas do Pacífico
+// que aparecem na base do Natural Earth, mas não outros continentes).
+const AMERICA_DO_SUL_BOUNDS: LngLatBoundsLike = [
+  [-95, -58],
+  [-30, 15],
+];
+
 const BRASIL_BOUNDS: LngLatBoundsLike = [
   [-74, -34],
   [-34, 6],
@@ -56,6 +68,77 @@ function featureTitle(feature: MapGeoJSONFeature): string {
   return `${nome}${uf}`;
 }
 
+/**
+ * Adiciona as camadas geográficas próprias:
+ * - divisas estaduais do IBGE, sempre visíveis e abaixo dos rótulos da base;
+ * - máscara que cobre tudo fora da América do Sul, acima dos rótulos da base
+ *   para que nomes de outros países não apareçam;
+ * - a camada `boundary_3` do OpenFreeMap é escondida para não duplicar as
+ *   divisas estaduais (ela só apareceria a partir do zoom 8).
+ */
+function addGeoLayers(map: MapLibreMap): void {
+  if (map.getLayer('boundary_3')) {
+    map.setLayoutProperty('boundary_3', 'visibility', 'none');
+  }
+
+  const firstSymbol = map.getStyle().layers?.find((layer) => layer.type === 'symbol');
+
+  map.addSource(ESTADOS_SOURCE, {
+    type: 'geojson',
+    data: './data/estados-br.geojson',
+  });
+
+  map.addLayer(
+    {
+      id: LAYER_ESTADOS,
+      type: 'line',
+      source: ESTADOS_SOURCE,
+      layout: {
+        'line-join': 'round',
+        'line-cap': 'round',
+      },
+      paint: {
+        'line-color': '#7c8798',
+        'line-width': [
+          'interpolate',
+          ['linear'],
+          ['zoom'],
+          3,
+          0.5,
+          5,
+          0.9,
+          8,
+          1.2,
+          12,
+          2,
+        ],
+        'line-opacity': 0.85,
+      },
+    },
+    firstSymbol?.id,
+  );
+
+  map.addSource(MASCARA_SOURCE, {
+    type: 'geojson',
+    data: './data/america-do-sul-mascara.geojson',
+  });
+
+  // A mesma cor da água do Positron faz a máscara se fundir com o oceano.
+  // O fade a partir do zoom 6 evita que a costa simplificada do Natural
+  // Earth apareça desalinhada em zoom alto.
+  map.addLayer({
+    id: LAYER_MASCARA,
+    type: 'fill',
+    source: MASCARA_SOURCE,
+    maxzoom: 8,
+    paint: {
+      'fill-color': 'rgb(194, 200, 202)',
+      'fill-antialias': true,
+      'fill-opacity': ['interpolate', ['linear'], ['zoom'], 0, 1, 6, 1, 7.5, 0],
+    },
+  });
+}
+
 export async function createMap(
   container: HTMLElement,
   onSelect: (id: string) => void,
@@ -68,6 +151,8 @@ export async function createMap(
     zoom: window.matchMedia('(max-width: 720px)').matches ? 3.1 : 3.5,
     minZoom: 2.4,
     maxZoom: 16,
+    maxBounds: AMERICA_DO_SUL_BOUNDS,
+    renderWorldCopies: false,
     attributionControl: false,
     dragRotate: false,
     pitchWithRotate: false,
@@ -80,6 +165,8 @@ export async function createMap(
       customAttribution:
         '<a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> · ' +
         '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> · ' +
+        '<a href="https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais.html" target="_blank" rel="noopener noreferrer">IBGE</a> · ' +
+        '<a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a> · ' +
         '<a href="https://www.pciconcursos.com.br/concursos/" target="_blank" rel="noopener noreferrer">PCI Concursos</a>',
     }),
     'bottom-right',
@@ -99,6 +186,8 @@ export async function createMap(
       resolve();
     });
   });
+
+  addGeoLayers(map);
 
   map.addSource(SOURCE_ID, {
     type: 'geojson',

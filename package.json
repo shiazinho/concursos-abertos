@@ -7,6 +7,7 @@
   "license": "MIT",
   "scripts": {
     "data": "node scripts/fetch-data.mjs",
+    "geo": "node scripts/build-geo.mjs",
     "predev": "node scripts/fetch-data.mjs --if-missing",
     "dev": "vite",
     "typecheck": "tsc --noEmit",
