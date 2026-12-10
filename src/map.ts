@@ -21,14 +21,20 @@ setWorkerUrl(workerUrl);
 
 const STYLE_URL = 'https://tiles.openfreemap.org/styles/positron';
 const SOURCE_ID = 'locais';
+const SOURCE_LABELS = 'locais-nomes';
 const LAYER_CLUSTERS = 'clusters';
 const LAYER_CLUSTER_COUNT = 'cluster-count';
 const LAYER_POINTS = 'locais-pontos';
 
 const ESTADOS_SOURCE = 'estados-br';
 const LAYER_ESTADOS = 'estados-br-linhas';
+const LAYER_ESTADOS_NOMES = 'estados-br-nomes';
+const LAYER_CIDADES_NOMES = 'locais-cidades-nomes';
 const MASCARA_SOURCE = 'america-do-sul-mascara';
 const LAYER_MASCARA = 'america-do-sul-mascara';
+
+const FONTE_REGULAR = ['Noto Sans Regular'];
+const FONTE_BOLD = ['Noto Sans Bold'];
 
 // Limite de navegação: apenas a América do Sul (inclui as ilhas do Pacífico
 // que aparecem na base do Natural Earth, mas não outros continentes).
@@ -78,10 +84,22 @@ function featureTitle(feature: MapGeoJSONFeature): string {
  *   para que nomes de outros países não apareçam;
  * - a camada `boundary_3` do OpenFreeMap é escondida para não duplicar as
  *   divisas estaduais (ela só apareceria a partir do zoom 8).
+ *
+ * Os rótulos do mapa base (`place`) trazem países, estados e cidades do mundo
+ * inteiro e não têm código de país fora das feições de país, então não há como
+ * filtrá-los por `iso_a2`. Em vez disso eles são escondidos e os nomes
+ * brasileiros são desenhados a partir das nossas próprias fontes: as UFs da
+ * malha do IBGE e as cidades com concursos.
  */
 function addGeoLayers(map: MapLibreMap): void {
   if (map.getLayer('boundary_3')) {
     map.setLayoutProperty('boundary_3', 'visibility', 'none');
+  }
+
+  for (const layer of map.getStyle().layers ?? []) {
+    if (layer.type === 'symbol' && layer['source-layer'] === 'place') {
+      map.setLayoutProperty(layer.id, 'visibility', 'none');
+    }
   }
 
   const firstSymbol = map.getStyle().layers?.find((layer) => layer.type === 'symbol');
@@ -116,6 +134,29 @@ function addGeoLayers(map: MapLibreMap): void {
           2,
         ],
         'line-opacity': 0.85,
+      },
+    },
+    firstSymbol?.id,
+  );
+
+  map.addLayer(
+    {
+      id: LAYER_ESTADOS_NOMES,
+      type: 'symbol',
+      source: ESTADOS_SOURCE,
+      minzoom: 4,
+      layout: {
+        'text-field': ['get', 'nome'],
+        'text-font': FONTE_BOLD,
+        'text-size': ['interpolate', ['linear'], ['zoom'], 4, 9.5, 6, 11.5, 9, 13.5],
+        'text-letter-spacing': 0.04,
+        'text-max-width': 8,
+        'text-padding': 2,
+      },
+      paint: {
+        'text-color': '#64748b',
+        'text-halo-color': 'rgba(255, 255, 255, 0.92)',
+        'text-halo-width': 1.3,
       },
     },
     firstSymbol?.id,
@@ -221,6 +262,11 @@ export async function createMap(
     },
   });
 
+  map.addSource(SOURCE_LABELS, {
+    type: 'geojson',
+    data: { type: 'FeatureCollection', features: [] },
+  });
+
   map.addLayer({
     id: LAYER_CLUSTERS,
     type: 'circle',
@@ -281,6 +327,32 @@ export async function createMap(
       'circle-stroke-width': 2.5,
       'circle-stroke-color': '#ffffff',
       'circle-opacity': 0.95,
+    },
+  });
+
+  // Nome da cidade abaixo do marcador: substitui os rótulos do mapa base, que
+  // traziam cidades de fora do Brasil.
+  map.addLayer({
+    id: LAYER_CIDADES_NOMES,
+    type: 'symbol',
+    source: SOURCE_LABELS,
+    filter: ['==', ['get', 'tipo'], 'cidade'],
+    minzoom: 5,
+    layout: {
+      'text-field': ['get', 'nome'],
+      'text-font': FONTE_REGULAR,
+      'text-size': ['interpolate', ['linear'], ['zoom'], 5, 10, 9, 12, 13, 13],
+      'text-anchor': 'top',
+      'text-offset': [0, 1.5],
+      'text-max-width': 9,
+      'text-padding': 3,
+      // Cidades com mais concursos ganham a colisão de rótulos.
+      'symbol-sort-key': ['-', ['get', 'total']],
+    },
+    paint: {
+      'text-color': '#1e293b',
+      'text-halo-color': 'rgba(255, 255, 255, 0.95)',
+      'text-halo-width': 1.4,
     },
   });
 
@@ -370,14 +442,14 @@ export async function createMap(
     const source = map.getSource(SOURCE_ID) as GeoJSONSource | undefined;
     if (!source) return;
 
-    source.setData({
-      type: 'FeatureCollection',
+    const collection = {
+      type: 'FeatureCollection' as const,
       features: locais.map((local) => ({
         type: 'Feature' as const,
         id: local.id,
         geometry: {
           type: 'Point' as const,
-          coordinates: [local.lng, local.lat],
+          coordinates: [local.lng, local.lat] as [number, number],
         },
         properties: {
           id: local.id,
@@ -387,7 +459,14 @@ export async function createMap(
           total: local.concursos.length,
         },
       })),
-    });
+    };
+
+    source.setData(collection);
+
+    // A fonte dos rótulos não agrupa: o nome da cidade continua aparecendo
+    // mesmo quando o marcador está dentro de um cluster.
+    const labels = map.getSource(SOURCE_LABELS) as GeoJSONSource | undefined;
+    labels?.setData(collection);
   };
 
   const resetView = (duration = 600): void => {

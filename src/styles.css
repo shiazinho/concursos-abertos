@@ -291,6 +291,36 @@ a {
   color: #1e40af;
 }
 
+/* Filtro "Novos Editais": editais com inscrições abertas nos últimos 7 dias. */
+.chip-novos {
+  font-weight: 700;
+}
+
+.chip-novos:not(.is-active) {
+  opacity: 1;
+  border-color: var(--border);
+  background: #fff;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.chip-novos.is-active {
+  border-color: #34d399;
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.chip-novos.is-active .chip-count {
+  background: #d1fae5;
+  color: #047857;
+}
+
+.chip-icon {
+  flex: 0 0 auto;
+  width: 13px;
+  height: 13px;
+}
+
 .dot {
   display: inline-block;
   flex: 0 0 auto;

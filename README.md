@@ -18,7 +18,9 @@ Cada marcador representa um local com pelo menos um concurso aberto:
 
 O mapa é limitado à América do Sul e as divisas estaduais brasileiras ficam visíveis em todos os
 níveis de zoom. Os demais países do continente aparecem normalmente; o que fica fora dele é
-coberto por uma máscara que se mistura ao oceano do mapa base.
+coberto por uma máscara que se mistura ao oceano do mapa base. Os rótulos do mapa base (países,
+estados e cidades do mundo inteiro) são escondidos: só aparecem nomes brasileiros, desenhados a
+partir da malha do IBGE (UFs) e das próprias cidades com concursos.
 
 Quando há muitos marcadores próximos, eles são agrupados em clusters. Ao clicar em um marcador
 ou cluster, o painel lateral lista os concursos do local, com prazo de inscrição, vagas, salário,
@@ -33,7 +35,8 @@ Filtros disponíveis:
 - busca por órgão, cargo ou organizadora;
 - unidade federativa;
 - escolaridade;
-- tipo de abrangência (cidade, estado, nacional).
+- tipo de abrangência (cidade, estado, nacional);
+- **Novos Editais**: apenas concursos cujas inscrições começaram há até 7 dias.
 
 ## Stack
 

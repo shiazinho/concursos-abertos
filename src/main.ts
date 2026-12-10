@@ -3,6 +3,7 @@ import './styles.css';
 import {
   TODOS_OS_TIPOS,
   countByType,
+  countNovosEditais,
   createFilters,
   filterLocais,
   hasActiveFilters,
@@ -28,6 +29,8 @@ const ufFilter = $<HTMLSelectElement>('#uf-filter');
 const escolaridadeFilter = $<HTMLSelectElement>('#escolaridade-filter');
 const clearFiltersButton = $<HTMLButtonElement>('#clear-filters');
 const typeChips = $<HTMLElement>('#type-chips');
+const novosChip = $<HTMLButtonElement>('#novos-chip');
+const novosCount = $<HTMLElement>('#novos-count');
 const panel = $<HTMLElement>('#panel');
 const panelClose = $<HTMLButtonElement>('#panel-close');
 const sortSelect = $<HTMLSelectElement>('#sort-select');
@@ -92,6 +95,8 @@ function populateFilters(): void {
     const countEl = typeChips.querySelector<HTMLElement>(`[data-count="${tipo}"]`);
     if (countEl) countEl.textContent = formatNumber(total);
   }
+
+  novosCount.textContent = formatNumber(countNovosEditais(locais));
 }
 
 function updateSummary(): void {
@@ -199,6 +204,8 @@ function resetFilters(): void {
     button.setAttribute('aria-pressed', 'true');
   }
 
+  setNovosAtivo(false);
+
   closePanel();
   applyFilters();
   mapController?.resetView();
@@ -282,6 +289,17 @@ typeChips.addEventListener('click', (event) => {
   const ativo = filters.tipos.has(tipo);
   button.classList.toggle('is-active', ativo);
   button.setAttribute('aria-pressed', String(ativo));
+  applyFilters();
+});
+
+function setNovosAtivo(ativo: boolean): void {
+  filters.novos = ativo;
+  novosChip.classList.toggle('is-active', ativo);
+  novosChip.setAttribute('aria-pressed', String(ativo));
+}
+
+novosChip.addEventListener('click', () => {
+  setNovosAtivo(!filters.novos);
   applyFilters();
 });
 
