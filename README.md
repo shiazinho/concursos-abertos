@@ -24,6 +24,10 @@ Quando há muitos marcadores próximos, eles são agrupados em clusters. Ao clic
 ou cluster, o painel lateral lista os concursos do local, com prazo de inscrição, vagas, salário,
 cargos, escolaridade, banca e link para a notícia original.
 
+Ao escolher um estado no filtro, o mapa enquadra o contorno da unidade federativa e o painel
+lateral passa a listar todos os concursos daquele estado que atendem aos filtros ativos, com a
+cidade (ou o próprio estado) de origem em cada cartão.
+
 Filtros disponíveis:
 
 - busca por órgão, cargo ou organizadora;

@@ -9,8 +9,10 @@ import {
   type MapGeoJSONFeature,
   type MapLayerMouseEvent,
   type MapLibreMap,
+  type PaddingOptions,
 } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
+import { boundsByUf, type GeoBounds } from './geo';
 import type { Local } from './types';
 
 // O worker do MapLibre é publicado como asset pelo Vite. Sem isso, o caminho
@@ -44,6 +46,7 @@ export interface MapController {
   map: MapLibreMap;
   setData: (locais: Local[]) => void;
   focusLocal: (local: Local) => void;
+  focusUf: (uf: string) => Promise<void>;
   resetView: (duration?: number) => void;
 }
 
@@ -175,6 +178,21 @@ export async function createMap(
   map.on('error', (event) => {
     console.warn('Erro no mapa:', event.error);
   });
+
+  // Os limites de cada UF saem da mesma malha desenhada no mapa, para que o
+  // zoom de um estado selecionado enquadre exatamente o seu contorno.
+  const ufBoundsPromise: Promise<ReadonlyMap<string, GeoBounds> | null> = fetch(
+    './data/estados-br.geojson',
+  )
+    .then((response) => {
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return response.json() as Promise<unknown>;
+    })
+    .then(boundsByUf)
+    .catch((error: unknown) => {
+      console.warn('Não foi possível carregar os limites das UFs:', error);
+      return null;
+    });
 
   await new Promise<void>((resolve, reject) => {
     const timeout = window.setTimeout(() => {
@@ -391,5 +409,36 @@ export async function createMap(
     });
   };
 
-  return { map, setData, focusLocal, resetView };
+  // Reserva o espaço dos cartões sobrepostos (filtros à esquerda, lista à
+  // direita) para que o estado selecionado não fique escondido atrás deles.
+  const focusPadding = (): PaddingOptions => {
+    const { clientWidth: width, clientHeight: height } = map.getContainer();
+
+    if (width <= 720) {
+      return { top: height * 0.38, bottom: height * 0.34, left: 16, right: 16 };
+    }
+
+    const lateral = Math.min(430, width * 0.32);
+    return { top: 32, bottom: 40, left: lateral, right: lateral };
+  };
+
+  const focusUf = async (uf: string): Promise<void> => {
+    const bounds = await ufBoundsPromise;
+    const box = bounds?.get(uf);
+
+    if (!box) {
+      resetView();
+      return;
+    }
+
+    map.fitBounds(
+      [
+        [box.minLng, box.minLat],
+        [box.maxLng, box.maxLat],
+      ],
+      { padding: focusPadding(), duration: 700, maxZoom: 9 },
+    );
+  };
+
+  return { map, setData, focusLocal, focusUf, resetView };
 }

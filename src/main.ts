@@ -9,7 +9,7 @@ import {
 } from './filters';
 import { UF_NOME, formatDate, formatNumber } from './format';
 import { createMap, type MapController } from './map';
-import { renderPanel, type SortKey } from './panel';
+import { renderPanel, renderUfPanel, type SortKey } from './panel';
 import type { Dataset, Local, TipoLocal } from './types';
 
 function $<T extends HTMLElement>(selector: string): T {
@@ -40,6 +40,10 @@ let mapController: MapController | null = null;
 let selectedId: string | null = null;
 let sortKey: SortKey = 'prazo';
 let searchTimer: number | undefined;
+
+/** 'local' lista um marcador; 'uf' lista todos os concursos do estado filtrado. */
+type PanelMode = 'local' | 'uf';
+let panelMode: PanelMode | null = null;
 
 async function loadData(): Promise<Dataset> {
   const response = await fetch('./data/concursos.json', { cache: 'no-store' });
@@ -119,15 +123,29 @@ function applyFilters(): void {
   mapController?.setData(filteredLocais);
   updateSummary();
   updateClearButton();
+  renderCurrentPanel();
+}
 
-  if (!selectedId) return;
+function renderCurrentPanel(): void {
+  if (panelMode === 'uf' && filters.uf) {
+    const locaisDoEstado = filteredLocais.filter((local) => local.uf === filters.uf);
+    renderUfPanel(panel, filters.uf, locaisDoEstado, sortKey);
+    return;
+  }
 
-  const selecionado = filteredLocais.find((local) => local.id === selectedId);
+  const selecionado =
+    panelMode === 'local' && selectedId
+      ? filteredLocais.find((local) => local.id === selectedId)
+      : undefined;
+
   if (selecionado) {
     renderPanel(panel, selecionado, sortKey);
-  } else {
-    closePanel();
+    return;
   }
+
+  // Sem local ou estado para listar, o painel sai de cena.
+  if (panelMode !== null || selectedId !== null) closePanel();
+  else panel.hidden = true;
 }
 
 function selectLocal(id: string, focus = true): void {
@@ -135,6 +153,7 @@ function selectLocal(id: string, focus = true): void {
   if (!local) return;
 
   selectedId = id;
+  panelMode = 'local';
   renderPanel(panel, local, sortKey);
   if (focus) mapController?.focusLocal(local);
   if (window.location.hash !== `#local=${encodeURIComponent(id)}`) {
@@ -142,12 +161,17 @@ function selectLocal(id: string, focus = true): void {
   }
 }
 
-function closePanel(): void {
-  selectedId = null;
-  panel.hidden = true;
+function clearLocalHash(): void {
   if (window.location.hash.startsWith('#local=')) {
     history.replaceState(null, '', `${window.location.pathname}${window.location.search}`);
   }
+}
+
+function closePanel(): void {
+  selectedId = null;
+  panelMode = null;
+  panel.hidden = true;
+  clearLocalHash();
 }
 
 function readHash(): string | null {
@@ -175,7 +199,9 @@ function resetFilters(): void {
     button.setAttribute('aria-pressed', 'true');
   }
 
+  closePanel();
   applyFilters();
+  mapController?.resetView();
 }
 
 function showError(error: unknown): void {
@@ -229,7 +255,15 @@ searchClear.addEventListener('click', () => {
 
 ufFilter.addEventListener('change', () => {
   filters.uf = ufFilter.value;
+  selectedId = null;
+  panelMode = filters.uf ? 'uf' : null;
+  clearLocalHash();
+
   applyFilters();
+
+  if (!mapController) return;
+  if (filters.uf) void mapController.focusUf(filters.uf);
+  else mapController.resetView();
 });
 
 escolaridadeFilter.addEventListener('change', () => {
@@ -257,9 +291,7 @@ panelClose.addEventListener('click', closePanel);
 
 sortSelect.addEventListener('change', () => {
   sortKey = sortSelect.value as SortKey;
-  if (!selectedId) return;
-  const local = filteredLocais.find((item) => item.id === selectedId);
-  if (local) renderPanel(panel, local, sortKey);
+  renderCurrentPanel();
 });
 
 document.addEventListener('keydown', (event) => {
