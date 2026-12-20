@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_atual": "2026-12-19",
+    "data_atual": "2026-12-20",
     "fonte": "PCI Concursos",
     "fonte_url": "https://www.pciconcursos.com.br/concursos/"
   },
@@ -4102,6 +4102,22 @@
           "data_inscricao_limite": "2027-01-20",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/uerj-rj-abre-concurso-para-professor-de-historia-com-salario-inicial-de-7341"
+        },
+        {
+          "id": 297856,
+          "concurso": "UERJ - Universidade do Estado do Rio de Janeiro",
+          "vagas": 1,
+          "cargos": [
+            "Professor adjunto"
+          ],
+          "salario_max": 7341.48,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-20",
+          "data_inscricao_limite": "2027-01-20",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/uerj-rj-abre-concurso-publico-para-professor-na-faculdade-de-educacao-da-baixada-fluminense"
         }
       ]
     },
@@ -7012,22 +7028,6 @@
       "lng": -49.9479,
       "concursos": [
         {
-          "id": 296339,
-          "concurso": "UNESP - Universidade Estadual Paulista \"Júlio de Mesquita Filho\"",
-          "vagas": 1,
-          "cargos": [
-            "Professor Titular"
-          ],
-          "salario_max": 25261.98,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-11-03",
-          "data_inscricao_limite": "2026-12-19",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/unesp-abre-concurso-para-professor-titular-na-faculdade-de-filosofia-e-ciencias-de-marilia-sp"
-        },
-        {
           "id": 297197,
           "concurso": "Unesp - Faculdade de Filosofia e Ciências da Universidade Estadual Paulista",
           "vagas": 4,
@@ -9462,21 +9462,6 @@
       "lat": -22.9111,
       "lng": -43.2057,
       "concursos": [
-        {
-          "id": 297862,
-          "concurso": "CMTC - Companhia Municipal de Transportes Coletivos",
-          "vagas": 49,
-          "cargos": [],
-          "salario_max": 5960.63,
-          "escolaridade": [
-            "Fundamental",
-            "Médio"
-          ],
-          "data_inscricao_inicio": "2026-12-15",
-          "data_inscricao_limite": "2026-12-19",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/mobi-rio-rj-abre-processo-seletivo-com-49-vagas-e-salarios-de-ate-5960"
-        },
         {
           "id": 297173,
           "concurso": "UERJ - Universidade do Estado do Rio de Janeiro",
