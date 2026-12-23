@@ -7,11 +7,13 @@ import {
   createFilters,
   filterLocais,
   hasActiveFilters,
+  removeEncerrados,
 } from './filters';
 import { UF_NOME, formatDate, formatNumber } from './format';
 import { createMap, type MapController } from './map';
 import { renderPanel, renderUfPanel, type SortKey } from './panel';
 import type { Dataset, Local, TipoLocal } from './types';
+import { filtersFromSearch, filtersToSearch } from './url';
 
 function $<T extends HTMLElement>(selector: string): T {
   const element = document.querySelector<T>(selector);
@@ -128,7 +130,48 @@ function applyFilters(): void {
   mapController?.setData(filteredLocais);
   updateSummary();
   updateClearButton();
+  syncUrl();
   renderCurrentPanel();
+}
+
+/** Mantém os filtros na URL, para o link poder ser salvo ou compartilhado. */
+function syncUrl(): void {
+  const { pathname, search, hash } = window.location;
+  const novaBusca = filtersToSearch(filters, search);
+  if (novaBusca !== search) history.replaceState(null, '', `${pathname}${novaBusca}${hash}`);
+}
+
+function optionValues(select: HTMLSelectElement): string[] {
+  return [...select.options].map((option) => option.value).filter(Boolean);
+}
+
+/** Aplica nos controles da tela os filtros recebidos pela URL. */
+function restoreFiltersFromUrl(): void {
+  // Quem já mexeu nos filtros enquanto o mapa carregava tem prioridade.
+  if (searchInput.value || hasActiveFilters(filters)) return;
+
+  Object.assign(
+    filters,
+    filtersFromSearch(window.location.search, {
+      ufs: optionValues(ufFilter),
+      escolaridades: optionValues(escolaridadeFilter),
+    }),
+  );
+
+  searchInput.value = filters.q;
+  ufFilter.value = filters.uf;
+  escolaridadeFilter.value = filters.escolaridade;
+  syncTypeChips();
+  setNovosAtivo(filters.novos);
+  if (filters.uf) panelMode = 'uf';
+}
+
+function syncTypeChips(): void {
+  for (const button of typeChips.querySelectorAll<HTMLButtonElement>('button[data-tipo]')) {
+    const ativo = filters.tipos.has(button.dataset.tipo as TipoLocal);
+    button.classList.toggle('is-active', ativo);
+    button.setAttribute('aria-pressed', String(ativo));
+  }
 }
 
 function renderCurrentPanel(): void {
@@ -189,6 +232,7 @@ function readHash(): string | null {
 }
 
 function resetFilters(): void {
+  window.clearTimeout(searchTimer);
   filters.q = '';
   filters.uf = '';
   filters.escolaridade = '';
@@ -199,11 +243,7 @@ function resetFilters(): void {
   ufFilter.value = '';
   escolaridadeFilter.value = '';
 
-  for (const button of typeChips.querySelectorAll<HTMLButtonElement>('button[data-tipo]')) {
-    button.classList.add('is-active');
-    button.setAttribute('aria-pressed', 'true');
-  }
-
+  syncTypeChips();
   setNovosAtivo(false);
 
   closePanel();
@@ -253,6 +293,7 @@ searchInput.addEventListener('keydown', (event) => {
 });
 
 searchClear.addEventListener('click', () => {
+  window.clearTimeout(searchTimer);
   searchInput.value = '';
   filters.q = '';
   searchClear.hidden = true;
@@ -286,9 +327,7 @@ typeChips.addEventListener('click', (event) => {
   if (filters.tipos.has(tipo)) filters.tipos.delete(tipo);
   else filters.tipos.add(tipo);
 
-  const ativo = filters.tipos.has(tipo);
-  button.classList.toggle('is-active', ativo);
-  button.setAttribute('aria-pressed', String(ativo));
+  syncTypeChips();
   applyFilters();
 });
 
@@ -334,11 +373,12 @@ async function init(): Promise<void> {
     ]);
 
     dataset = data;
-    locais = data.locais;
+    locais = removeEncerrados(data.locais);
     mapController = controller;
 
     dataDateEl.textContent = `Dados de ${formatDate(data.meta.data_atual)}`;
     populateFilters();
+    restoreFiltersFromUrl();
 
     statusEl.hidden = true;
     applyFilters();
@@ -346,6 +386,10 @@ async function init(): Promise<void> {
 
     const id = readHash();
     if (id) selectLocal(id);
+
+    // Link para um local que já não tem concursos abertos: limpa o endereço.
+    if (id && selectedId !== id) clearLocalHash();
+    if (filters.uf && !selectedId) void controller.focusUf(filters.uf);
   } catch (error) {
     showError(error);
   }

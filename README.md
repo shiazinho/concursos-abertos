@@ -32,11 +32,14 @@ cidade (ou o próprio estado) de origem em cada cartão.
 
 Filtros disponíveis:
 
-- busca por órgão, cargo ou organizadora;
+- busca por órgão, cargo, organizadora, cidade ou estado, com as palavras em qualquer ordem;
 - unidade federativa;
 - escolaridade;
 - tipo de abrangência (cidade, estado, nacional);
 - **Novos Editais**: apenas concursos cujas inscrições começaram há até 7 dias.
+
+Os filtros ficam na URL (por exemplo, `?uf=MG&escolaridade=Médio`), então o link pode ser salvo ou
+compartilhado com a mesma busca.
 
 ## Stack
 
@@ -49,7 +52,7 @@ Não é necessário token, chave de API ou cadastro para exibir o mapa.
 
 ## Desenvolvimento
 
-Requisitos: Node.js 22 ou superior.
+Requisitos: Node.js 22.18 ou superior (os testes importam os módulos TypeScript diretamente).
 
 ```bash
 npm ci
@@ -64,7 +67,7 @@ Outros comandos:
 ```bash
 npm run data       # coleta e regrava public/data/concursos.json
 npm run geo        # regera as divisas estaduais e a máscara da América do Sul
-npm test           # testes da normalização e dos arquivos geográficos
+npm test           # testes da normalização, dos filtros e dos arquivos geográficos
 npm run typecheck  # verificação de tipos
 npm run build      # gera dist/
 npm run preview    # serve o build localmente
@@ -159,7 +162,7 @@ public/data/        dados consumidos pelo site
   estados-br.geojson          divisas estaduais (IBGE)
   america-do-sul-mascara.geojson  recorte do continente (Natural Earth)
 src/                front-end (mapa, filtros, painel, formatação)
-tests/              testes da normalização e dos arquivos geográficos
+tests/              testes da normalização, dos filtros e dos arquivos geográficos
 .github/workflows/  atualização de dados e deploy
 ```
 
