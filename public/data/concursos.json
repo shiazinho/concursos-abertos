@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_atual": "2026-12-25",
+    "data_atual": "2026-12-26",
     "fonte": "PCI Concursos",
     "fonte_url": "https://www.pciconcursos.com.br/concursos/"
   },
@@ -506,6 +506,32 @@
       ]
     },
     {
+      "id": "cidade:3300100",
+      "tipo": "cidade",
+      "nome": "Angra dos Reis",
+      "uf": "RJ",
+      "lat": -23.009,
+      "lng": -44.3194,
+      "concursos": [
+        {
+          "id": 296779,
+          "concurso": "Prefeitura de Angra dos Reis",
+          "vagas": 200,
+          "cargos": [
+            "Guarda Civil Municipal"
+          ],
+          "salario_max": 3872.27,
+          "escolaridade": [
+            "Médio"
+          ],
+          "data_inscricao_inicio": "2026-11-18",
+          "data_inscricao_limite": "2027-01-05",
+          "organizadora": "IDIB",
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angra-dos-reis-rj-prorroga-concurso-para-guarda-civil-municipal-com-450-vagas-totalizadas"
+        }
+      ]
+    },
+    {
       "id": "cidade:3502408",
       "tipo": "cidade",
       "nome": "Anhumas",
@@ -621,7 +647,7 @@
         {
           "id": 298053,
           "concurso": "Prefeitura de Aparecida",
-          "vagas": 15,
+          "vagas": 13,
           "cargos": [],
           "salario_max": 7607,
           "escolaridade": [
@@ -632,7 +658,7 @@
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2027-01-18",
           "organizadora": "Avança SP",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aparecida-sp-abre-concurso-publico-com-15-vagas-e-salarios-de-ate-7607"
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aparecida-sp-retifica-concurso-publico-com-13-vagas-e-salarios-de-ate-7607"
         },
         {
           "id": 298054,
@@ -1214,6 +1240,22 @@
           "data_inscricao_limite": "2027-01-08",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/ufpa-pa-abre-selecao-para-bolsista-com-remuneracao-de-1850"
+        },
+        {
+          "id": 298534,
+          "concurso": "Com4ºDN - Comando do 4º Distrito Naval da Marinha do Brasil",
+          "vagas": 27,
+          "cargos": [],
+          "salario_max": null,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Técnico"
+          ],
+          "data_inscricao_inicio": "2026-12-10",
+          "data_inscricao_limite": "2027-02-03",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-pa-processo-seletivo-abre-27-vagas-para-pracas-temporarias-em-belem"
         }
       ]
     },
@@ -1555,6 +1597,22 @@
           "data_inscricao_limite": "2027-01-11",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/furb-sc-abre-processo-seletivo-para-instrutores-de-idiomas-com-salario-de-2433"
+        },
+        {
+          "id": 297829,
+          "concurso": "FURB - Fundação Universidade Regional de Blumenau",
+          "vagas": 0,
+          "cargos": [
+            "Contador"
+          ],
+          "salario_max": 7761.6,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-26",
+          "data_inscricao_limite": "2027-01-11",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/furb-sc-abre-processo-seletivo-para-o-cargo-de-contador"
         }
       ]
     },
@@ -2237,6 +2295,22 @@
           "data_inscricao_limite": "2027-01-11",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior"
+        },
+        {
+          "id": 298537,
+          "concurso": "Com7ºDN - Comando do 7º Distrito Naval",
+          "vagas": 37,
+          "cargos": [],
+          "salario_max": null,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Técnico"
+          ],
+          "data_inscricao_inicio": "2026-12-10",
+          "data_inscricao_limite": "2027-02-03",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-df-e-to-processo-seletivo-abre-37-vagas-para-pracas-temporarios"
         }
       ]
     },
@@ -2485,32 +2559,6 @@
           "data_inscricao_limite": "2026-12-30",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/fundo-municipal-de-educacao-de-cachoeira-dourada-go-abre-selecao-com-52-vagas-e-cadastro-reserva"
-        }
-      ]
-    },
-    {
-      "id": "cidade:4303103",
-      "tipo": "cidade",
-      "nome": "Cachoeirinha",
-      "uf": "RS",
-      "lat": -29.9475,
-      "lng": -51.0922,
-      "concursos": [
-        {
-          "id": 297055,
-          "concurso": "IPREC - Instituto de Previdência dos Servidores Públicos Municipais de Cachoeirinha",
-          "vagas": 0,
-          "cargos": [
-            "Agente Previdenciário"
-          ],
-          "salario_max": 3348.51,
-          "escolaridade": [
-            "Médio"
-          ],
-          "data_inscricao_inicio": "2026-11-26",
-          "data_inscricao_limite": "2026-12-25",
-          "organizadora": "Instituto Legalle",
-          "link": "https://www.pciconcursos.com.br/noticias/iprec-de-cachoeirinha-rs-abre-concurso-para-agente-previdenciario"
         }
       ]
     },
@@ -2962,33 +3010,6 @@
       ]
     },
     {
-      "id": "cidade:3509700",
-      "tipo": "cidade",
-      "nome": "Campos do Jordão",
-      "uf": "SP",
-      "lat": -22.7418,
-      "lng": -45.5949,
-      "concursos": [
-        {
-          "id": 297021,
-          "concurso": "Prefeitura de Campos do Jordão",
-          "vagas": 0,
-          "cargos": [],
-          "salario_max": 8172.78,
-          "escolaridade": [
-            "Fundamental",
-            "Médio",
-            "Técnico",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-11-27",
-          "data_inscricao_limite": "2026-12-25",
-          "organizadora": "PROMUN",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campos-do-jordao-sp-abre-selecao-na-educacao-com-salarios-de-ate-8172"
-        }
-      ]
-    },
-    {
       "id": "cidade:3301009",
       "tipo": "cidade",
       "nome": "Campos dos Goytacazes",
@@ -3335,32 +3356,6 @@
           "data_inscricao_limite": "2027-01-14",
           "organizadora": "IBGP",
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-capela-nova-mg-abre-concurso-publico-para-diferentes-niveis-de-escolaridade"
-        }
-      ]
-    },
-    {
-      "id": "cidade:2202455",
-      "tipo": "cidade",
-      "nome": "Capitão Gervásio Oliveira",
-      "uf": "PI",
-      "lat": -8.4977,
-      "lng": -41.8169,
-      "concursos": [
-        {
-          "id": 298013,
-          "concurso": "Prefeitura de Capitão Gervásio Oliveira",
-          "vagas": 44,
-          "cargos": [],
-          "salario_max": 2565.32,
-          "escolaridade": [
-            "Fundamental",
-            "Médio",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-16",
-          "data_inscricao_limite": "2026-12-25",
-          "organizadora": "IBED",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capitao-gervasio-oliveira-pi-abre-selecao-com-44-vagas-e-reserva"
         }
       ]
     },
@@ -3932,6 +3927,32 @@
           "data_inscricao_limite": "2026-12-30",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-colorado-do-oeste-ro-abre-selecao-com-20-vagas-e-salarios-de-ate-3968"
+        }
+      ]
+    },
+    {
+      "id": "cidade:2202802",
+      "tipo": "cidade",
+      "nome": "Conceição do Canindé",
+      "uf": "PI",
+      "lat": -7.8781,
+      "lng": -41.5958,
+      "concursos": [
+        {
+          "id": 298529,
+          "concurso": "Prefeitura de Conceição do Canindé",
+          "vagas": 65,
+          "cargos": [],
+          "salario_max": 2565.32,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-24",
+          "data_inscricao_limite": "2027-01-07",
+          "organizadora": "IBED",
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-conceicao-do-caninde-pi-abre-selecao-com-65-vagas-e-cadastro-reserva"
         }
       ]
     },
@@ -4722,34 +4743,6 @@
       ]
     },
     {
-      "id": "cidade:4306908",
-      "tipo": "cidade",
-      "nome": "Encruzilhada do Sul",
-      "uf": "RS",
-      "lat": -30.5415,
-      "lng": -52.5212,
-      "concursos": [
-        {
-          "id": 297907,
-          "concurso": "Prefeitura de Encruzilhada do Sul",
-          "vagas": 0,
-          "cargos": [
-            "Servente",
-            "Secretário de Escola I"
-          ],
-          "salario_max": 2349.72,
-          "escolaridade": [
-            "Fundamental",
-            "Médio"
-          ],
-          "data_inscricao_inicio": "2026-12-16",
-          "data_inscricao_limite": "2026-12-25",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-encruzilhada-do-sul-rs-abre-selecao-para-servente-e-secretario-de-escola"
-        }
-      ]
-    },
-    {
       "id": "cidade:3515152",
       "tipo": "cidade",
       "nome": "Engenheiro Coelho",
@@ -5178,6 +5171,22 @@
       "lng": -38.5236,
       "concursos": [
         {
+          "id": 297674,
+          "concurso": "ISGH - Instituto de Saúde e Gestão Hospitalar",
+          "vagas": 1,
+          "cargos": [
+            "Fonoaudiólogo(a)"
+          ],
+          "salario_max": 4133.24,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-10",
+          "data_inscricao_limite": "2026-12-29",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-prorroga-inscricoes-de-processo-seletivo-para-fonoaudiologo-na-casa-de-cuidado-do-ceara"
+        },
+        {
           "id": 298301,
           "concurso": "ISGH - Instituto de Saúde e Gestão Hospitalar",
           "vagas": 2,
@@ -5193,6 +5202,39 @@
           "data_inscricao_limite": "2026-12-29",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-abre-selecao-para-cargos-de-nivel-superior-com-remuneracao-de-10561"
+        },
+        {
+          "id": 298543,
+          "concurso": "ISGH - Instituto de Saúde e Gestão Hospitalar",
+          "vagas": 1,
+          "cargos": [
+            "Analista de Desenvolvimento Humano II"
+          ],
+          "salario_max": 3770.56,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-10-23",
+          "data_inscricao_limite": "2026-12-30",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-abre-vaga-e-cadastro-reserva-para-analista-de-desenvolvimento-humano-ii"
+        },
+        {
+          "id": 298272,
+          "concurso": "ISGH - Instituto de Saúde e Gestão Hospitalar",
+          "vagas": 2,
+          "cargos": [
+            "Analista Contábil I",
+            "Médico Cardiologista para Ecocardiograma"
+          ],
+          "salario_max": 11306.51,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-11-13",
+          "data_inscricao_limite": "2026-12-31",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-prorroga-inscricoes-de-dois-dos-cinco-processos-seletivos"
         }
       ]
     },
@@ -6450,46 +6492,6 @@
       ]
     },
     {
-      "id": "cidade:3132107",
-      "tipo": "cidade",
-      "nome": "Itacarambi",
-      "uf": "MG",
-      "lat": -15.1018,
-      "lng": -44.0954,
-      "concursos": [
-        {
-          "id": 298164,
-          "concurso": "Secretaria Municipal de Educação de Itacarambi",
-          "vagas": 0,
-          "cargos": [],
-          "salario_max": 3078.53,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-19",
-          "data_inscricao_limite": "2026-12-25",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-itacarambi-mg-abre-processo-seletivo-para-professores-especializados"
-        },
-        {
-          "id": 298169,
-          "concurso": "Secretaria Municipal de Educação de Itacarambi",
-          "vagas": 0,
-          "cargos": [],
-          "salario_max": null,
-          "escolaridade": [
-            "Fundamental",
-            "Médio",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-19",
-          "data_inscricao_limite": "2026-12-25",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itacarambi-mg-abre-processo-seletivo-para-cadastro-reserva-em-diversos-niveis-de-escolaridade"
-        }
-      ]
-    },
-    {
       "id": "cidade:4110904",
       "tipo": "cidade",
       "nome": "Itaguajé",
@@ -7073,6 +7075,38 @@
       ]
     },
     {
+      "id": "cidade:3135100",
+      "tipo": "cidade",
+      "nome": "Janaúba",
+      "uf": "MG",
+      "lat": -15.7984,
+      "lng": -43.3071,
+      "concursos": [
+        {
+          "id": 298544,
+          "concurso": "Prefeitura de Janaúba",
+          "vagas": null,
+          "cargos": [
+            "Auxiliar",
+            "Profissional de Apoio Escolar",
+            "Pedagogo",
+            "Professor",
+            "Monitor e Motorista"
+          ],
+          "salario_max": null,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-16",
+          "data_inscricao_limite": "2027-01-09",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-janauba-mg-abre-selecao-para-profissionais-em-2027"
+        }
+      ]
+    },
+    {
       "id": "cidade:3525003",
       "tipo": "cidade",
       "nome": "Jandira",
@@ -7441,6 +7475,22 @@
           "data_inscricao_limite": "2027-01-11",
           "organizadora": "Marinha do Brasil",
           "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-ms-abre-17-vagas-e-cadastro-reserva-para-oficiais-temporarios-em-ladario"
+        },
+        {
+          "id": 298536,
+          "concurso": "Comando do 6º Distrito Naval da Marinha do Brasil",
+          "vagas": 14,
+          "cargos": [],
+          "salario_max": null,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Técnico"
+          ],
+          "data_inscricao_inicio": "2026-12-10",
+          "data_inscricao_limite": "2027-02-03",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-ms-abre-selecao-para-14-vagas-e-cadastro-de-reserva-no-6-distrito-naval"
         }
       ]
     },
@@ -7690,6 +7740,33 @@
           "data_inscricao_limite": "2027-01-11",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/cotil-unicamp-sp-abre-vaga-para-professor-de-biologia-em-limeira"
+        }
+      ]
+    },
+    {
+      "id": "cidade:2307601",
+      "tipo": "cidade",
+      "nome": "Limoeiro do Norte",
+      "uf": "CE",
+      "lat": -5.1481,
+      "lng": -38.0995,
+      "concursos": [
+        {
+          "id": 298542,
+          "concurso": "ISGH - Hospital Regional do Vale do Jaguaribe",
+          "vagas": 2,
+          "cargos": [
+            "Médico Cirurgião Torácico",
+            "Médico Radiologista"
+          ],
+          "salario_max": 10117.26,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-09-24",
+          "data_inscricao_limite": "2026-12-31",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-abre-vagas-para-medicos-com-salarios-de-10117-no-hospital-regional-do-vale-do-jaguaribe"
         }
       ]
     },
@@ -8010,6 +8087,35 @@
           "data_inscricao_limite": "2027-01-11",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/major-vieira-sc-abre-selecao-com-cinco-vagas-e-cadastro-reserva"
+        }
+      ]
+    },
+    {
+      "id": "cidade:1302603",
+      "tipo": "cidade",
+      "nome": "Manaus",
+      "uf": "AM",
+      "lat": -3.0922,
+      "lng": -60.0604,
+      "concursos": [
+        {
+          "id": 298539,
+          "concurso": "Com9ºDN - Comando do 9º Distrito Naval",
+          "vagas": 35,
+          "cargos": [
+            "Cabo",
+            "Marinheiro Especializado"
+          ],
+          "salario_max": null,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Técnico"
+          ],
+          "data_inscricao_inicio": "2026-12-10",
+          "data_inscricao_limite": "2027-02-03",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/comando-do-9-distrito-naval-am-ro-abre-35-vagas-para-servico-militar-voluntario"
         }
       ]
     },
@@ -8645,6 +8751,22 @@
           "data_inscricao_limite": "2027-01-13",
           "organizadora": "Cebraspe",
           "link": "https://www.pciconcursos.com.br/noticias/defensoria-publica-do-rio-grande-do-norte-rn-abre-concurso-para-defensor-publico-substituto-com-salario-de-32379"
+        },
+        {
+          "id": 298533,
+          "concurso": "Com3ºDN - Comando do 3º Distrito Naval da Marinha do Brasil",
+          "vagas": 106,
+          "cargos": [],
+          "salario_max": null,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Técnico"
+          ],
+          "data_inscricao_inicio": "2026-12-10",
+          "data_inscricao_limite": "2027-02-03",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-rn-ce-pe-e-al-abre-selecao-com-106-vagas-de-nivel-fundamental-e-medio-tecnico"
         }
       ]
     },
@@ -10491,30 +10613,6 @@
       ]
     },
     {
-      "id": "cidade:3152808",
-      "tipo": "cidade",
-      "nome": "Prata",
-      "uf": "MG",
-      "lat": -19.3078,
-      "lng": -48.9271,
-      "concursos": [
-        {
-          "id": 295046,
-          "concurso": "Prefeitura de Prata",
-          "vagas": null,
-          "cargos": [],
-          "salario_max": null,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-21",
-          "data_inscricao_limite": "2026-12-25",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-prata-mg-reabre-inscricoes-para-cadastro-de-reserva-de-professores"
-        }
-      ]
-    },
-    {
       "id": "cidade:3541406",
       "tipo": "cidade",
       "nome": "Presidente Prudente",
@@ -10903,22 +11001,6 @@
       "lng": -47.8065,
       "concursos": [
         {
-          "id": 298261,
-          "concurso": "Faculdade de Tecnologia de Ribeirão Preto",
-          "vagas": 1,
-          "cargos": [
-            "Professor de Ensino Superior"
-          ],
-          "salario_max": 37.99,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-11",
-          "data_inscricao_limite": "2026-12-25",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/fatec-ribeirao-preto-sp-abre-processo-seletivo-para-professor-de-ensino-superior-na-area-de-gestao"
-        },
-        {
           "id": 295904,
           "concurso": "USP - Universidade de São Paulo",
           "vagas": 2,
@@ -11168,6 +11250,22 @@
           "data_inscricao_limite": "2027-01-20",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/uerj-abre-concurso-publico-para-professor-adjunto-no-instituto-de-medicina-social"
+        },
+        {
+          "id": 298531,
+          "concurso": "Marinha do Brasil",
+          "vagas": 358,
+          "cargos": [],
+          "salario_max": null,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Técnico"
+          ],
+          "data_inscricao_inicio": "2026-12-10",
+          "data_inscricao_limite": "2027-02-03",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/comando-do-1-distrito-naval-rj-mg-es-abre-selecao-com-358-vagas-temporarias"
         }
       ]
     },
@@ -11239,6 +11337,22 @@
           "link": "https://www.pciconcursos.com.br/noticias/furg-rs-abre-concurso-com-5-vagas-para-cargos-tecnico-administrativos-em-educacao"
         },
         {
+          "id": 295310,
+          "concurso": "Comando do 5º Distrito Naval da Marinha do Brasil",
+          "vagas": 6,
+          "cargos": [
+            "Oficiais Temporários"
+          ],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-09-18",
+          "data_inscricao_limite": "2027-01-10",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-5-distrito-naval-prorroga-selecao-com-6-vagas-para-oficiais-medicos-temporarios-no-rs"
+        },
+        {
           "id": 297664,
           "concurso": "FURG - Universidade Federal do Rio Grande",
           "vagas": 1,
@@ -11253,6 +11367,22 @@
           "data_inscricao_limite": "2027-01-15",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/furg-rs-abre-processo-seletivo-para-professor-visitante-com-salario-de-ate-27518"
+        },
+        {
+          "id": 298535,
+          "concurso": "Com5ºDN - Comando do 5º Distrito Naval",
+          "vagas": 27,
+          "cargos": [],
+          "salario_max": null,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Técnico"
+          ],
+          "data_inscricao_inicio": "2026-12-10",
+          "data_inscricao_limite": "2027-02-03",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-rs-e-sc-abre-27-vagas-para-servico-militar-voluntario-temporario"
         },
         {
           "id": 298019,
@@ -11549,6 +11679,22 @@
           "data_inscricao_limite": "2026-12-28",
           "organizadora": "IDCAP",
           "link": "https://www.pciconcursos.com.br/noticias/ogmosa-ba-abre-processo-seletivo-para-50-vagas-de-trabalhador-portuario-avulso-em-salvador-e-aratu"
+        },
+        {
+          "id": 298532,
+          "concurso": "Com2ºDN - Comando do 2º Distrito Naval",
+          "vagas": 65,
+          "cargos": [],
+          "salario_max": null,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Técnico"
+          ],
+          "data_inscricao_inicio": "2026-12-10",
+          "data_inscricao_limite": "2027-02-03",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-com2-dn-abre-selecao-com-65-vagas-para-pracas-temporarios-na-ba-e-se"
         }
       ]
     },
@@ -11601,32 +11747,6 @@
           "data_inscricao_limite": "2026-12-28",
           "organizadora": "ICAP",
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-fe-do-araguaia-to-abre-concurso-para-o-saae"
-        }
-      ]
-    },
-    {
-      "id": "cidade:5219308",
-      "tipo": "cidade",
-      "nome": "Santa Helena de Goiás",
-      "uf": "GO",
-      "lat": -17.8137,
-      "lng": -50.5972,
-      "concursos": [
-        {
-          "id": 296416,
-          "concurso": "Câmara de Santa Helena de Goiás",
-          "vagas": 25,
-          "cargos": [],
-          "salario_max": 3386.33,
-          "escolaridade": [
-            "Fundamental",
-            "Médio",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-13",
-          "data_inscricao_limite": "2027-01-13",
-          "organizadora": "Itame",
-          "link": "https://www.pciconcursos.com.br/noticias/camara-de-santa-helena-de-goias-go-abre-concurso-publico-com-salarios-de-ate-3386"
         }
       ]
     },
@@ -11965,7 +12085,7 @@
         {
           "id": 297157,
           "concurso": "Prefeitura de Santana do Acaraú",
-          "vagas": 168,
+          "vagas": 158,
           "cargos": [],
           "salario_max": 5651.22,
           "escolaridade": [
@@ -11977,7 +12097,7 @@
           "data_inscricao_inicio": "2026-12-04",
           "data_inscricao_limite": "2027-01-04",
           "organizadora": "Instituto Objetiva",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-acarau-ce-abre-168-vagas-em-concurso-e-selecao-publica"
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-acarau-ce-retifica-concurso-e-selecao-publica-com-158-vagas"
         }
       ]
     },
@@ -12034,6 +12154,32 @@
       ]
     },
     {
+      "id": "cidade:2411429",
+      "tipo": "cidade",
+      "nome": "Santana do Seridó",
+      "uf": "RN",
+      "lat": -6.7708,
+      "lng": -36.7333,
+      "concursos": [
+        {
+          "id": 298545,
+          "concurso": "Prefeitura de Santana do Seridó",
+          "vagas": 1,
+          "cargos": [
+            "Odontólogo"
+          ],
+          "salario_max": 2183.09,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-04",
+          "data_inscricao_limite": "2027-01-07",
+          "organizadora": "Instituto Igeduc",
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-serido-rn-reabre-concurso-publico-para-odontologo"
+        }
+      ]
+    },
+    {
       "id": "cidade:3159100",
       "tipo": "cidade",
       "nome": "Santana dos Montes",
@@ -12074,7 +12220,7 @@
           "vagas": 25,
           "cargos": [
             "Professor substituto",
-            "Profissional Técnico Especializado em Linguagem de Sinais"
+            "Profissional Técnico Especializado em Língua de Sinais"
           ],
           "salario_max": null,
           "escolaridade": [
@@ -12507,6 +12653,32 @@
       ]
     },
     {
+      "id": "cidade:3162708",
+      "tipo": "cidade",
+      "nome": "São João do Paraíso",
+      "uf": "MG",
+      "lat": -15.3148,
+      "lng": -42.0154,
+      "concursos": [
+        {
+          "id": 297724,
+          "concurso": "Prefeitura de São João do Paraíso",
+          "vagas": 0,
+          "cargos": [],
+          "salario_max": 3078.37,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-10",
+          "data_inscricao_limite": "2027-01-01",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-paraiso-mg-prorroga-inscricoes-de-processo-seletivo-para-a-educacao"
+        }
+      ]
+    },
+    {
       "id": "cidade:4125100",
       "tipo": "cidade",
       "nome": "São João do Triunfo",
@@ -12871,6 +13043,22 @@
           "link": "https://www.pciconcursos.com.br/noticias/semed-de-sao-luis-ma-abre-seletivo-para-banco-de-ate-350-gestores-escolares"
         },
         {
+          "id": 298540,
+          "concurso": "UFMA - Universidade Federal do Maranhão",
+          "vagas": 1,
+          "cargos": [
+            "Professor visitante"
+          ],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-03",
+          "data_inscricao_limite": "2027-01-03",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/ufma-ma-abre-processo-seletivo-para-professor-visitante-em-programa-de-pos-graduacao"
+        },
+        {
           "id": 297613,
           "concurso": "UFMA - Universidade Federal do Maranhão",
           "vagas": 40,
@@ -12885,6 +13073,22 @@
           "data_inscricao_limite": "2027-01-06",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/ufma-ma-abre-concurso-publico-com-40-vagas-para-professores-do-magisterio-superior-na-classe-a"
+        },
+        {
+          "id": 298541,
+          "concurso": "UFMA - Universidade Federal do Maranhão",
+          "vagas": 1,
+          "cargos": [
+            "Professor visitante"
+          ],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-14",
+          "data_inscricao_limite": "2027-01-20",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/ufma-ma-abre-vaga-para-professor-visitante-em-saude-coletiva"
         },
         {
           "id": 298163,
@@ -13277,6 +13481,21 @@
           "data_inscricao_limite": "2027-02-01",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/escola-politecnica-da-usp-sp-abre-vaga-para-professor-doutor-com-salario-de-16994"
+        },
+        {
+          "id": 298538,
+          "concurso": "Com8ºDN - Comando do 8º Distrito Naval",
+          "vagas": 9,
+          "cargos": [],
+          "salario_max": null,
+          "escolaridade": [
+            "Médio",
+            "Técnico"
+          ],
+          "data_inscricao_inicio": "2026-12-10",
+          "data_inscricao_limite": "2027-02-03",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/comando-do-8-distrito-naval-sp-abre-selecao-para-o-servico-militar-voluntario-com-9-vagas-de-nivel-medio-tecnico"
         },
         {
           "id": 294225,
@@ -14454,22 +14673,6 @@
       "lng": -40.3563,
       "concursos": [
         {
-          "id": 298485,
-          "concurso": "ISGH - Instituto de Saúde e Gestão Hospitalar",
-          "vagas": 3,
-          "cargos": [
-            "Médico"
-          ],
-          "salario_max": 10117.26,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-10-28",
-          "data_inscricao_limite": "2026-12-25",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-abre-processo-seletivo-para-medicos-com-salarios-de-10117-em-sobral"
-        },
-        {
           "id": 298036,
           "concurso": "CGIRS-RMS - Consórcio de Gestão Integrada de Resíduos Sólidos da Região Metropolitana de Sobral",
           "vagas": 32,
@@ -14629,6 +14832,20 @@
           "data_inscricao_limite": "2026-12-28",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sooretama-es-abre-processo-seletivo-para-operador-de-maquina"
+        },
+        {
+          "id": 298530,
+          "concurso": "Prefeitura de Sooretama",
+          "vagas": 0,
+          "cargos": [],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-15",
+          "data_inscricao_limite": "2026-12-28",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sooretama-es-abre-processo-seletivo-para-profissionais-da-educacao"
         },
         {
           "id": 297841,
@@ -14921,32 +15138,6 @@
       ]
     },
     {
-      "id": "cidade:3554300",
-      "tipo": "cidade",
-      "nome": "Teodoro Sampaio",
-      "uf": "SP",
-      "lat": -22.531,
-      "lng": -52.1733,
-      "concursos": [
-        {
-          "id": 298262,
-          "concurso": "Fatec Teodoro Sampaio",
-          "vagas": 7,
-          "cargos": [
-            "Professor de Ensino Superior"
-          ],
-          "salario_max": 37.99,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-11",
-          "data_inscricao_limite": "2026-12-25",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/fatec-teodoro-sampaio-sp-abre-7-processos-seletivos-para-professores-de-ensino-superior"
-        }
-      ]
-    },
-    {
       "id": "cidade:2211001",
       "tipo": "cidade",
       "nome": "Teresina",
@@ -15181,6 +15372,32 @@
           "data_inscricao_limite": "2027-01-24",
           "organizadora": "Instituto Fucap",
           "link": "https://www.pciconcursos.com.br/noticias/amurel-sc-abre-processo-seletivo-com-salarios-de-13668-para-profissionais-de-nivel-superior"
+        }
+      ]
+    },
+    {
+      "id": "cidade:4322103",
+      "tipo": "cidade",
+      "nome": "Tucunduva",
+      "uf": "RS",
+      "lat": -27.6597,
+      "lng": -54.4423,
+      "concursos": [
+        {
+          "id": 297716,
+          "concurso": "Prefeitura de Tucunduva",
+          "vagas": 0,
+          "cargos": [
+            "Médico"
+          ],
+          "salario_max": 23365.04,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-14",
+          "data_inscricao_limite": "2026-12-28",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tucunduva-rs-prorroga-selecao-para-medico-de-saude-da-familia"
         }
       ]
     },
@@ -15754,6 +15971,22 @@
           "link": "https://www.pciconcursos.com.br/noticias/icepi-es-abre-selecao-para-mediador-de-orientacao-de-tcc-com-bolsa-de-2500"
         },
         {
+          "id": 298554,
+          "concurso": "Ufes - Universidade Federal do Espírito Santo",
+          "vagas": 1,
+          "cargos": [
+            "Professor do Magistério Superior"
+          ],
+          "salario_max": 4867.43,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-21",
+          "data_inscricao_limite": "2027-01-04",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/ufes-es-reabre-concurso-publico-com-uma-vaga-de-professor-de-nefrologia"
+        },
+        {
           "id": 298112,
           "concurso": "TJES - Tribunal de Justiça do Estado do Espírito Santo",
           "vagas": null,
@@ -15898,6 +16131,32 @@
           "data_inscricao_limite": "2027-01-04",
           "organizadora": "FCC",
           "link": "https://www.pciconcursos.com.br/noticias/dpe-am-abre-concurso-publico-com-salarios-de-ate-8006"
+        }
+      ]
+    },
+    {
+      "id": "estado:BA",
+      "tipo": "estado",
+      "nome": "Bahia",
+      "uf": "BA",
+      "lat": -13.29,
+      "lng": -41.71,
+      "concursos": [
+        {
+          "id": 295352,
+          "concurso": "Comando do 2º Distrito Naval da Marinha do Brasil",
+          "vagas": 24,
+          "cargos": [
+            "Oficiais Temporários"
+          ],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-09-18",
+          "data_inscricao_limite": "2027-01-11",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-2-distrito-naval-prorroga-inscricoes-para-24-vagas-de-oficiais-temporarios-na-bahia"
         }
       ]
     },
@@ -16123,6 +16382,22 @@
           "link": "https://www.pciconcursos.com.br/noticias/cetesb-sp-abre-concursos-publicos-para-diversos-cargos"
         },
         {
+          "id": 295348,
+          "concurso": "Comando do 8º Distrito Naval - Marinha do Brasil",
+          "vagas": 39,
+          "cargos": [
+            "Oficiais temporários RM2"
+          ],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-09-18",
+          "data_inscricao_limite": "2027-01-11",
+          "organizadora": "Marinha do Brasil",
+          "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr"
+        },
+        {
           "id": 296479,
           "concurso": "UFABC - Fundação Universidade Federal do ABC",
           "vagas": 79,
@@ -16188,6 +16463,78 @@
           "data_inscricao_limite": "2027-01-04",
           "organizadora": "Instituto Avalia",
           "link": "https://www.pciconcursos.com.br/noticias/agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-17269"
+        },
+        {
+          "id": 295343,
+          "concurso": "Com1ºDN - Comando do 1º Distrito Naval",
+          "vagas": 181,
+          "cargos": [],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-09-18",
+          "data_inscricao_limite": "2027-01-11",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/comando-do-1-distrito-naval-rj-mg-prorroga-selecao-para-oficiais-temporarios"
+        },
+        {
+          "id": 295353,
+          "concurso": "Com9ºDN - Comando do 9º Distrito Naval da Marinha do Brasil",
+          "vagas": 23,
+          "cargos": [],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-09-18",
+          "data_inscricao_limite": "2027-01-11",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-am-e-ro-prorroga-inscricoes-de-selecao-para-oficiais-temporarios"
+        },
+        {
+          "id": 295347,
+          "concurso": "Comando do 7º Distrito Naval da Marinha do Brasil",
+          "vagas": 18,
+          "cargos": [
+            "Oficiais Temporários"
+          ],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-09-18",
+          "data_inscricao_limite": "2027-01-11",
+          "organizadora": "Marinha do Brasil",
+          "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-7-distrito-naval-prorroga-processo-seletivo-para-18-vagas-de-oficiais-temporarios"
+        },
+        {
+          "id": 295344,
+          "concurso": "Marinha do Brasil - Comando do 3º Distrito Naval",
+          "vagas": 35,
+          "cargos": [],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-09-18",
+          "data_inscricao_limite": "2027-01-11",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-3-distrito-naval-prorroga-selecao-para-oficiais-temporarios"
+        },
+        {
+          "id": 295345,
+          "concurso": "Marinha do Brasil - Comando do 4º Distrito Naval",
+          "vagas": 26,
+          "cargos": [],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-09-18",
+          "data_inscricao_limite": "2027-01-11",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-4-distrito-naval-prorroga-selecao-para-oficiais-temporarios-com-26-vagas"
         },
         {
           "id": 298086,
