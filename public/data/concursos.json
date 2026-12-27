@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_atual": "2026-12-26",
+    "data_atual": "2026-12-27",
     "fonte": "PCI Concursos",
     "fonte_url": "https://www.pciconcursos.com.br/concursos/"
   },
@@ -1611,8 +1611,8 @@
           ],
           "data_inscricao_inicio": "2026-12-26",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/furb-sc-abre-processo-seletivo-para-o-cargo-de-contador"
+          "organizadora": "FURB",
+          "link": "https://www.pciconcursos.com.br/noticias/furb-sc-retifica-processo-seletivo-para-o-cargo-de-contador"
         }
       ]
     },
@@ -2187,22 +2187,6 @@
       "lat": -15.7939,
       "lng": -47.8828,
       "concursos": [
-        {
-          "id": 298094,
-          "concurso": "MS - Ministério da Saúde",
-          "vagas": 791,
-          "cargos": [
-            "Médico"
-          ],
-          "salario_max": 14121.63,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-17",
-          "data_inscricao_limite": "2026-12-26",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/mais-medicos-abre-selecao-com-791-vagas-no-46-ciclo"
-        },
         {
           "id": 298226,
           "concurso": "IGESDF - Instituto de Gestão Estratégica de Saúde do Distrito Federal",
@@ -3080,6 +3064,22 @@
           "data_inscricao_limite": "2027-01-18",
           "organizadora": "Instituto AOCP",
           "link": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-abre-concurso-com-91-vagas-para-cargos-tecnicos-e-analistas"
+        },
+        {
+          "id": 298561,
+          "concurso": "UENF - Universidade Estadual do Norte Fluminense Darcy Ribeiro",
+          "vagas": 1,
+          "cargos": [
+            "Professor Associado"
+          ],
+          "salario_max": 10858.66,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-02",
+          "data_inscricao_limite": "2027-01-30",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/uenf-rj-abre-concurso-para-professor-associado-com-salario-superior-a-10-mil"
         }
       ]
     },
@@ -4400,9 +4400,9 @@
             "Superior"
           ],
           "data_inscricao_inicio": "2026-12-04",
-          "data_inscricao_limite": "2026-12-30",
+          "data_inscricao_limite": "2027-01-04",
           "organizadora": "RM Concursos",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divinolandia-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas"
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divinolandia-sp-retifica-processo-seletivo-para-cadastro-reserva"
         },
         {
           "id": 297455,
@@ -4558,39 +4558,6 @@
       "lng": -51.534,
       "concursos": [
         {
-          "id": 297966,
-          "concurso": "Prefeitura de Dracena",
-          "vagas": 0,
-          "cargos": [],
-          "salario_max": 1890.84,
-          "escolaridade": [
-            "Fundamental",
-            "Médio",
-            "Técnico",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-16",
-          "data_inscricao_limite": "2026-12-26",
-          "organizadora": "Instituto DOM",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao"
-        },
-        {
-          "id": 296043,
-          "concurso": "UNESP - Universidade Estadual Paulista \"Júlio de Mesquita Filho\"",
-          "vagas": 1,
-          "cargos": [
-            "Professor Assistente"
-          ],
-          "salario_max": 16994.01,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-10-27",
-          "data_inscricao_limite": "2026-12-26",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/unesp-abre-concurso-para-professor-assistente-de-ciencias-agrarias-em-dracena-sp"
-        },
-        {
           "id": 297967,
           "concurso": "Prefeitura de Dracena",
           "vagas": 0,
@@ -4739,6 +4706,52 @@
           "data_inscricao_limite": "2027-01-04",
           "organizadora": "VALESPE",
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-emilianopolis-sp-abre-processo-seletivo-para-professores-e-enfermeiro"
+        }
+      ]
+    },
+    {
+      "id": "cidade:4306908",
+      "tipo": "cidade",
+      "nome": "Encruzilhada do Sul",
+      "uf": "RS",
+      "lat": -30.5415,
+      "lng": -52.5212,
+      "concursos": [
+        {
+          "id": 298560,
+          "concurso": "Prefeitura de Encruzilhada do Sul",
+          "vagas": 0,
+          "cargos": [
+            "estagiários"
+          ],
+          "salario_max": 1300,
+          "escolaridade": [
+            "Médio",
+            "Técnico",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-22",
+          "data_inscricao_limite": "2026-12-28",
+          "organizadora": "CIEE/RS",
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-encruzilhada-do-sul-rs-abre-selecao-para-cadastro-reserva-de-estagiarios"
+        },
+        {
+          "id": 297907,
+          "concurso": "Prefeitura de Encruzilhada do Sul",
+          "vagas": 0,
+          "cargos": [
+            "Servente",
+            "Secretário de Escola I"
+          ],
+          "salario_max": 2349.72,
+          "escolaridade": [
+            "Fundamental",
+            "Médio"
+          ],
+          "data_inscricao_inicio": "2026-12-16",
+          "data_inscricao_limite": "2027-01-06",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-encruzilhada-do-sul-rs-prorroga-selecao-para-servente-e-secretario-de-escola"
         }
       ]
     },
@@ -5592,22 +5605,6 @@
       "lat": -27.3165,
       "lng": -48.5585,
       "concursos": [
-        {
-          "id": 296999,
-          "concurso": "Secretaria Municipal de Educação de Governador Celso Ramos",
-          "vagas": 82,
-          "cargos": [],
-          "salario_max": 5130.63,
-          "escolaridade": [
-            "Fundamental",
-            "Médio",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-11-26",
-          "data_inscricao_limite": "2026-12-26",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/secretaria-de-educacao-de-governador-celso-ramos-sc-abre-82-vagas-temporarias"
-        },
         {
           "id": 298152,
           "concurso": "Prefeitura de Governador Celso Ramos",
@@ -7798,6 +7795,33 @@
       ]
     },
     {
+      "id": "cidade:4113700",
+      "tipo": "cidade",
+      "nome": "Londrina",
+      "uf": "PR",
+      "lat": -23.3355,
+      "lng": -51.1506,
+      "concursos": [
+        {
+          "id": 298558,
+          "concurso": "Fundação HUTec",
+          "vagas": null,
+          "cargos": [
+            "Profissional de Suporte Escolar"
+          ],
+          "salario_max": 3196.91,
+          "escolaridade": [
+            "Médio",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-27",
+          "data_inscricao_limite": "2027-01-03",
+          "organizadora": "Fundação HUTec",
+          "link": "https://www.pciconcursos.com.br/noticias/hutec-pr-abre-processo-seletivo-para-cadastro-de-reserva-em-londrina"
+        }
+      ]
+    },
+    {
       "id": "cidade:5105259",
       "tipo": "cidade",
       "nome": "Lucas do Rio Verde",
@@ -8413,34 +8437,6 @@
       ]
     },
     {
-      "id": "cidade:2407500",
-      "tipo": "cidade",
-      "nome": "Maxaranguape",
-      "uf": "RN",
-      "lat": -5.5191,
-      "lng": -35.258,
-      "concursos": [
-        {
-          "id": 297044,
-          "concurso": "Câmara de Maxaranguape",
-          "vagas": 6,
-          "cargos": [
-            "Agente Legislativo",
-            "Controlador Interno"
-          ],
-          "salario_max": 2800,
-          "escolaridade": [
-            "Médio",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-11-26",
-          "data_inscricao_limite": "2026-12-26",
-          "organizadora": "FACET Concursos",
-          "link": "https://www.pciconcursos.com.br/noticias/camara-de-maxaranguape-rn-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior"
-        }
-      ]
-    },
-    {
       "id": "cidade:3529500",
       "tipo": "cidade",
       "nome": "Mendonça",
@@ -8831,6 +8827,22 @@
       "lat": -22.8929,
       "lng": -43.1183,
       "concursos": [
+        {
+          "id": 298556,
+          "concurso": "UFF - Universidade Federal Fluminense",
+          "vagas": 1,
+          "cargos": [
+            "Professor substituto"
+          ],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-14",
+          "data_inscricao_limite": "2027-01-12",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/uff-rj-abre-processo-seletivo-para-professor-substituto-de-libras"
+        },
         {
           "id": 297800,
           "concurso": "UFF - Universidade Federal Fluminense",
@@ -9766,33 +9778,6 @@
           "data_inscricao_limite": "2027-01-05",
           "organizadora": "INDEPAC",
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pedra-bela-sp-abre-processo-seletivo-com-20-vagas-temporarias"
-        }
-      ]
-    },
-    {
-      "id": "cidade:4212403",
-      "tipo": "cidade",
-      "nome": "Pedras Grandes",
-      "uf": "SC",
-      "lat": -28.4363,
-      "lng": -49.184,
-      "concursos": [
-        {
-          "id": 297113,
-          "concurso": "Pedras Grandes (FUMPEG e SAMAE)",
-          "vagas": 11,
-          "cargos": [],
-          "salario_max": 15741.82,
-          "escolaridade": [
-            "Fundamental",
-            "Médio",
-            "Técnico",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-11-27",
-          "data_inscricao_limite": "2026-12-26",
-          "organizadora": "Legalle Concursos",
-          "link": "https://www.pciconcursos.com.br/noticias/municipio-de-pedras-grandes-sc-abre-processos-seletivos-com-11-vagas-e-cadastro-reserva"
         }
       ]
     },
@@ -12544,6 +12529,22 @@
           "data_inscricao_limite": "2027-06-14",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/usp-ifsc-sp-instituto-abre-vaga-para-professor-titular-com-salario-acima-de-25-mil"
+        },
+        {
+          "id": 298557,
+          "concurso": "IQSC/USP - Instituto de Química de São Carlos da Universidade de São Paulo",
+          "vagas": 2,
+          "cargos": [
+            "Professor Titular"
+          ],
+          "salario_max": 25261.98,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-17",
+          "data_inscricao_limite": "2027-06-15",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/usp-iqsc-sao-carlos-sp-abre-concurso-publico-para-professor-titular-com-salario-de-25261"
         }
       ]
     },
@@ -12918,7 +12919,7 @@
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-01-04",
           "organizadora": "Império Assessoria e Concursos",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-quatro-marcos-mt-abre-selecao-com-89-vagas-e-cadastro-reserva"
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-quatro-marcos-mt-retifica-selecao-com-89-vagas"
         }
       ]
     },
@@ -13122,6 +13123,33 @@
           "data_inscricao_limite": "2027-02-09",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/ifma-ma-abre-processo-seletivo-para-professores-visitantes-com-salarios-de-ate-26-3-mil"
+        }
+      ]
+    },
+    {
+      "id": "cidade:3550001",
+      "tipo": "cidade",
+      "nome": "São Luiz do Paraitinga",
+      "uf": "SP",
+      "lat": -23.222,
+      "lng": -45.3113,
+      "concursos": [
+        {
+          "id": 298559,
+          "concurso": "Prefeitura de São Luiz do Paraitinga",
+          "vagas": 0,
+          "cargos": [
+            "Professor de Educação Básica I",
+            "Professor de Educação Básica II"
+          ],
+          "salario_max": 3780.34,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-24",
+          "data_inscricao_limite": "2027-01-11",
+          "organizadora": "Instituto CPA",
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-luiz-do-paraitinga-sp-abre-processo-seletivo-para-professores-de-nivel-superior"
         }
       ]
     },
@@ -14403,35 +14431,6 @@
           "data_inscricao_limite": "2027-01-03",
           "organizadora": "Instituto Frank Duarte",
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-serra-alta-sc-abre-processo-seletivo-para-14-vagas-e-cadastro-reserva"
-        }
-      ]
-    },
-    {
-      "id": "cidade:2613909",
-      "tipo": "cidade",
-      "nome": "Serra Talhada",
-      "uf": "PE",
-      "lat": -7.9904,
-      "lng": -38.301,
-      "concursos": [
-        {
-          "id": 298055,
-          "concurso": "Prefeitura de Serra Talhada",
-          "vagas": 0,
-          "cargos": [
-            "Responsável Técnico pelo Trabalho Social",
-            "Gestor do Trabalho Social",
-            "Mobilizador Social"
-          ],
-          "salario_max": 3052.4,
-          "escolaridade": [
-            "Médio",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-17",
-          "data_inscricao_limite": "2026-12-26",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-serra-talhada-pe-abre-selecao-para-cadastro-reserva-na-assistencia-social"
         }
       ]
     },
@@ -16239,6 +16238,22 @@
       "lat": -22.25,
       "lng": -42.66,
       "concursos": [
+        {
+          "id": 298555,
+          "concurso": "UFF - Universidade Federal Fluminense",
+          "vagas": 1,
+          "cargos": [
+            "Professor substituto"
+          ],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-11-30",
+          "data_inscricao_limite": "2027-01-04",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/uff-rj-abre-processo-seletivo-para-professor-substituto-com-doutorado"
+        },
         {
           "id": 294463,
           "concurso": "UERJ - Universidade do Estado do Rio de Janeiro",
