@@ -2252,6 +2252,22 @@
           "link": "https://www.pciconcursos.com.br/noticias/ifb-df-abre-processo-seletivo-para-professor-substituto-de-fisica-no-campus-estrutural"
         },
         {
+          "id": 298094,
+          "concurso": "MS - Ministério da Saúde",
+          "vagas": 791,
+          "cargos": [
+            "Médico"
+          ],
+          "salario_max": 14121.63,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-17",
+          "data_inscricao_limite": "2027-01-08",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/mais-medicos-prorroga-inscricoes-de-selecao-com-791-vagas-no-46-ciclo"
+        },
+        {
           "id": 297020,
           "concurso": "Cofen - Conselho Federal de Enfermagem",
           "vagas": 6,
@@ -6983,7 +6999,7 @@
         {
           "id": 297836,
           "concurso": "Prefeitura de Jacinto Machado",
-          "vagas": 94,
+          "vagas": 39,
           "cargos": [],
           "salario_max": 16707.51,
           "escolaridade": [
@@ -6995,7 +7011,7 @@
           "data_inscricao_inicio": "2026-12-14",
           "data_inscricao_limite": "2026-12-27",
           "organizadora": "Legalle Concursos",
-          "link": "https://www.pciconcursos.com.br/noticias/municipio-de-jacinto-machado-sc-abre-4-processos-seletivos-com-94-vagas-e-salarios-de-ate-16-mil"
+          "link": "https://www.pciconcursos.com.br/noticias/jacinto-machado-sc-suspende-parcialmente-processos-seletivos-39-vagas-permanecem-disponiveis"
         }
       ]
     },
@@ -12598,6 +12614,32 @@
           "data_inscricao_limite": "2027-01-07",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-francisco-de-goias-go-abre-concurso-publico-com-salarios-de-ate-10500"
+        }
+      ]
+    },
+    {
+      "id": "cidade:4318200",
+      "tipo": "cidade",
+      "nome": "São Francisco de Paula",
+      "uf": "RS",
+      "lat": -29.4472,
+      "lng": -50.5814,
+      "concursos": [
+        {
+          "id": 298567,
+          "concurso": "Câmara de Vereadores de São Francisco de Paula",
+          "vagas": 1,
+          "cargos": [
+            "Contador"
+          ],
+          "salario_max": 6279.68,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-23",
+          "data_inscricao_limite": "2027-01-04",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/camara-de-sao-francisco-de-paula-rs-abre-selecao-para-contador"
         }
       ]
     },
