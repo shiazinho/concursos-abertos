@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_atual": "2026-12-27",
+    "data_atual": "2026-12-28",
     "fonte": "PCI Concursos",
     "fonte_url": "https://www.pciconcursos.com.br/concursos/"
   },
@@ -78,7 +78,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-01-21",
-          "organizadora": "FUNVAPI",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-afonso-bezerra-rn-abre-concurso-publico-com-11-vagas"
         }
       ]
@@ -156,34 +156,8 @@
           ],
           "data_inscricao_inicio": "2026-12-04",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "Integri Brasil",
-          "link": "https://www.pciconcursos.com.br/noticias/sabf-de-aguas-de-lindoia-sp-abre-concurso-publico-para-nove-cargos-de-nivel-fundamental"
-        }
-      ]
-    },
-    {
-      "id": "cidade:3200201",
-      "tipo": "cidade",
-      "nome": "Alegre",
-      "uf": "ES",
-      "lat": -20.7636,
-      "lng": -41.5316,
-      "concursos": [
-        {
-          "id": 298215,
-          "concurso": "Ifes - Instituto Federal do Espírito Santo",
-          "vagas": 3,
-          "cargos": [
-            "Professor substituto"
-          ],
-          "salario_max": 8340.33,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-18",
-          "data_inscricao_limite": "2026-12-27",
           "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/ifes-es-abre-processos-seletivos-para-professores-substitutos-no-campus-alegre"
+          "link": "https://www.pciconcursos.com.br/noticias/sabf-de-aguas-de-lindoia-sp-abre-concurso-publico-para-nove-cargos-de-nivel-fundamental"
         }
       ]
     },
@@ -256,6 +230,32 @@
       ]
     },
     {
+      "id": "cidade:1100015",
+      "tipo": "cidade",
+      "nome": "Alta Floresta D'Oeste",
+      "uf": "RO",
+      "lat": -11.933,
+      "lng": -62.0037,
+      "concursos": [
+        {
+          "id": 298506,
+          "concurso": "Prefeitura de Alta Floresta D'Oeste",
+          "vagas": 28,
+          "cargos": [],
+          "salario_max": 5130.63,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-08",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alta-floresta-doeste-ro-divulga-processo-seletivo-na-educacao"
+        }
+      ]
+    },
+    {
       "id": "cidade:2600807",
       "tipo": "cidade",
       "nome": "Altinho",
@@ -278,6 +278,32 @@
           "data_inscricao_limite": "2027-01-08",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-altinho-pe-abre-50-vagas-para-cuidador-escolar"
+        }
+      ]
+    },
+    {
+      "id": "cidade:4200754",
+      "tipo": "cidade",
+      "nome": "Alto Bela Vista",
+      "uf": "SC",
+      "lat": -27.4318,
+      "lng": -51.9069,
+      "concursos": [
+        {
+          "id": 298429,
+          "concurso": "Prefeitura de Alto Bela Vista",
+          "vagas": 3,
+          "cargos": [],
+          "salario_max": 11103.13,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-13",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alto-bela-vista-sc-abre-processo-seletivo-com-salarios-de-ate-11103"
         }
       ]
     },
@@ -328,7 +354,7 @@
           ],
           "data_inscricao_inicio": "2026-12-01",
           "data_inscricao_limite": "2027-01-05",
-          "organizadora": "IGECS",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aluminio-sp-abre-processo-seletivo-para-formacao-de-cadastro-reserva"
         }
       ]
@@ -354,7 +380,7 @@
           ],
           "data_inscricao_inicio": "2026-12-17",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": "ABCP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alvares-florence-sp-abre-processo-seletivo-para-diversos-niveis-de-escolaridade"
         }
       ]
@@ -386,32 +412,6 @@
       ]
     },
     {
-      "id": "cidade:1500859",
-      "tipo": "cidade",
-      "nome": "Anapu",
-      "uf": "PA",
-      "lat": -3.47,
-      "lng": -51.2022,
-      "concursos": [
-        {
-          "id": 297875,
-          "concurso": "SEMED - Secretaria Municipal de Educação de Anapu",
-          "vagas": 370,
-          "cargos": [],
-          "salario_max": 2565.31,
-          "escolaridade": [
-            "Fundamental",
-            "Médio",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-18",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/semed-de-anapu-pa-abre-processo-seletivo-com-370-vagas-na-educacao"
-        }
-      ]
-    },
-    {
       "id": "cidade:4200804",
       "tipo": "cidade",
       "nome": "Anchieta",
@@ -432,7 +432,7 @@
           ],
           "data_inscricao_inicio": "2026-12-04",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "AMEOSC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-anchieta-sc-abre-processo-seletivo-para-diversos-cargos-e-cadastro-reserva"
         }
       ]
@@ -483,7 +483,7 @@
           ],
           "data_inscricao_inicio": "2026-12-07",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "Instituto Legatus",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angical-do-piaui-pi-abre-selecao-para-diversos-cargos-na-educacao-e-saude"
         },
         {
@@ -500,7 +500,7 @@
           ],
           "data_inscricao_inicio": "2026-12-07",
           "data_inscricao_limite": "2027-01-08",
-          "organizadora": "Instituto Legatus",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angical-do-piaui-pi-abre-concurso-publico-com-31-vagas"
         }
       ]
@@ -526,34 +526,8 @@
           ],
           "data_inscricao_inicio": "2026-11-18",
           "data_inscricao_limite": "2027-01-05",
-          "organizadora": "IDIB",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angra-dos-reis-rj-prorroga-concurso-para-guarda-civil-municipal-com-450-vagas-totalizadas"
-        }
-      ]
-    },
-    {
-      "id": "cidade:3502408",
-      "tipo": "cidade",
-      "nome": "Anhumas",
-      "uf": "SP",
-      "lat": -22.296,
-      "lng": -51.386,
-      "concursos": [
-        {
-          "id": 297817,
-          "concurso": "Prefeitura de Anhumas",
-          "vagas": 0,
-          "cargos": [
-            "Agente de Desenvolvimento Infantil"
-          ],
-          "salario_max": 2039.66,
-          "escolaridade": [
-            "Médio"
-          ],
-          "data_inscricao_inicio": "2026-12-16",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": "CMM Concursos",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-anhumas-sp-abre-processo-seletivo-para-agente-de-desenvolvimento-infantil"
         }
       ]
     },
@@ -604,7 +578,7 @@
           ],
           "data_inscricao_inicio": "2026-12-17",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "Acesse Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-antonio-carlos-sc-abre-processo-seletivo-com-salarios-de-ate-5130"
         }
       ]
@@ -631,7 +605,7 @@
           ],
           "data_inscricao_inicio": "2026-11-03",
           "data_inscricao_limite": "2026-12-30",
-          "organizadora": "IBGP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-antonio-prado-de-minas-mg-prorroga-inscricoes-de-concurso-publico-e-exclui-cargo"
         }
       ]
@@ -657,7 +631,7 @@
           ],
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2027-01-18",
-          "organizadora": "Avança SP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aparecida-sp-retifica-concurso-publico-com-13-vagas-e-salarios-de-ate-7607"
         },
         {
@@ -673,7 +647,7 @@
           ],
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2027-01-18",
-          "organizadora": "Avança SP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aparecida-sp-abre-selecao-para-agente-de-combate-as-endemias"
         }
       ]
@@ -701,7 +675,7 @@
           ],
           "data_inscricao_inicio": "2026-11-24",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "FCPC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aracati-ce-abre-concursos-para-agente-comunitario-de-saude-e-interprete-de-libras"
         }
       ]
@@ -833,6 +807,22 @@
           "data_inscricao_limite": "2026-12-29",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arroio-do-padre-rs-abre-processo-seletivo-para-enfermeiro"
+        },
+        {
+          "id": 298399,
+          "concurso": "Prefeitura de Arroio do Padre",
+          "vagas": 1,
+          "cargos": [
+            "Condutor de Máquinas e/ou Veículos"
+          ],
+          "salario_max": 2042.9,
+          "escolaridade": [
+            "Fundamental"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-05",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arroio-do-padre-rs-oferta-vaga-com-salario-de-2042-para-condutor-de-maquinas-e-veiculos"
         }
       ]
     },
@@ -884,7 +874,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-01-20",
-          "organizadora": "Legalle Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-balneario-rincao-sc-abre-concurso-para-15-vagas-e-cadastro-reserva"
         }
       ]
@@ -910,7 +900,7 @@
           ],
           "data_inscricao_inicio": "2026-12-17",
           "data_inscricao_limite": "2027-01-05",
-          "organizadora": "Instituto CONSULPAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-banabuiu-ce-reabre-inscricoes-de-concurso-publico"
         }
       ]
@@ -978,6 +968,23 @@
       "lng": -52.2649,
       "concursos": [
         {
+          "id": 298185,
+          "concurso": "SMEEL - Secretaria Municipal de Educação, Esporte e Lazer de Barra do Garças",
+          "vagas": 133,
+          "cargos": [
+            "Profissional de Apoio à Inclusão Escolar",
+            "Profissional de Apoio à Educação Infantil"
+          ],
+          "salario_max": 2800,
+          "escolaridade": [
+            "Médio"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-04",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-barra-do-garcas-mt-abre-133-vagas-na-educacao-com-salarios-de-ate-2800"
+        },
+        {
           "id": 296677,
           "concurso": "Prefeitura de Barra do Garças",
           "vagas": 387,
@@ -989,7 +996,7 @@
           ],
           "data_inscricao_inicio": "2026-11-18",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "Instituto Selecon",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-barra-do-garcas-mt-abre-concurso-publico-com-vagas-na-educacao"
         },
         {
@@ -1005,7 +1012,7 @@
           ],
           "data_inscricao_inicio": "2026-11-18",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "Instituto Selecon",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-barra-do-garcas-mt-abre-concurso-publico-para-medicos"
         }
       ]
@@ -1038,6 +1045,32 @@
       ]
     },
     {
+      "id": "cidade:2101707",
+      "tipo": "cidade",
+      "nome": "Barreirinhas",
+      "uf": "MA",
+      "lat": -2.7502,
+      "lng": -42.8271,
+      "concursos": [
+        {
+          "id": 298486,
+          "concurso": "IFMA - Instituto Federal de Educação, Ciência e Tecnologia do Maranhão",
+          "vagas": 1,
+          "cargos": [
+            "Professor substituto"
+          ],
+          "salario_max": 8340.33,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-07",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/ifma-ma-abre-seletivo-para-professor-substituto-de-historia-em-barreirinhas"
+        }
+      ]
+    },
+    {
       "id": "cidade:3505609",
       "tipo": "cidade",
       "nome": "Barrinha",
@@ -1059,7 +1092,7 @@
           ],
           "data_inscricao_inicio": "2026-11-27",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "INEPAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-barrinha-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas"
         }
       ]
@@ -1072,53 +1105,6 @@
       "lat": -22.331,
       "lng": -49.0702,
       "concursos": [
-        {
-          "id": 297946,
-          "concurso": "Famesp - Fundação para o Desenvolvimento Médico e Hospitalar",
-          "vagas": 12,
-          "cargos": [
-            "Médico"
-          ],
-          "salario_max": 4934.38,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-18",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-processos-seletivos-para-medicos-com-salarios-de-ate-4934-em-bauru"
-        },
-        {
-          "id": 297920,
-          "concurso": "FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar",
-          "vagas": 8,
-          "cargos": [],
-          "salario_max": 6577.1,
-          "escolaridade": [
-            "Fundamental",
-            "Médio",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-18",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-oito-processos-seletivos-com-salarios-de-ate-6577-em-bauru-e-botucatu"
-        },
-        {
-          "id": 298008,
-          "concurso": "FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar",
-          "vagas": 7,
-          "cargos": [],
-          "salario_max": 2456.27,
-          "escolaridade": [
-            "Médio",
-            "Técnico"
-          ],
-          "data_inscricao_inicio": "2026-12-18",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/famesp-sp-anuncia-7-vagas-e-cadastro-reserva-com-salarios-de-ate-2456-em-bauru"
-        },
         {
           "id": 297621,
           "concurso": "Unesp - Universidade Estadual Paulista",
@@ -1196,7 +1182,7 @@
           ],
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2027-01-26",
-          "organizadora": "VUNESP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concurso-publico-para-o-cargo-de-assistente-administrativo-ii-na-faculdade-de-ciencias"
         },
         {
@@ -1281,7 +1267,7 @@
           ],
           "data_inscricao_inicio": "2026-12-02",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "AMEOSC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-belmonte-sc-abre-concurso-e-processo-seletivo-com-salarios-de-ate-5937"
         }
       ]
@@ -1294,22 +1280,6 @@
       "lat": -19.9237,
       "lng": -43.9363,
       "concursos": [
-        {
-          "id": 298015,
-          "concurso": "HOB - Hospital Metropolitano Odilon Behrens",
-          "vagas": 0,
-          "cargos": [
-            "Enfermeiro Supervisor"
-          ],
-          "salario_max": 5808.91,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-16",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/hospital-metropolitano-odilon-behrens-mg-abre-selecao-para-enfermeiro-supervisor"
-        },
         {
           "id": 294792,
           "concurso": "UFMG - Universidade Federal de Minas Gerais",
@@ -1359,6 +1329,70 @@
           "link": "https://www.pciconcursos.com.br/noticias/ufmg-mg-abre-selecao-para-professor-substituto-de-alfabetizacao-e-letramento"
         },
         {
+          "id": 298387,
+          "concurso": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
+          "vagas": 1,
+          "cargos": [
+            "Médico"
+          ],
+          "salario_max": 7040.85,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-04",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/fhemig-mg-oferece-vaga-para-medico-em-belo-horizonte-com-salario-de-7040"
+        },
+        {
+          "id": 298570,
+          "concurso": "UFMG - Universidade Federal de Minas Gerais",
+          "vagas": 1,
+          "cargos": [
+            "Professor substituto do magistério superior"
+          ],
+          "salario_max": 5037.78,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-02",
+          "data_inscricao_limite": "2027-01-04",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/ufmg-mg-abre-vaga-para-professor-substituto-com-remuneracao-de-5037-na-area-de-farmacologia"
+        },
+        {
+          "id": 298404,
+          "concurso": "UFMG - Universidade Federal de Minas Gerais",
+          "vagas": 1,
+          "cargos": [
+            "Professor substituto do magistério superior"
+          ],
+          "salario_max": 8340.33,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-06",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/ufmg-mg-abre-processo-seletivo-para-professor-substituto-de-arqueologia"
+        },
+        {
+          "id": 298508,
+          "concurso": "UFMG - Universidade Federal de Minas Gerais",
+          "vagas": 2,
+          "cargos": [
+            "Professor substituto do magistério superior"
+          ],
+          "salario_max": 8340.33,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-06",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/ufmg-mg-abre-duas-vagas-para-professor-substituto-de-ensino-de-geografia"
+        },
+        {
           "id": 297052,
           "concurso": "CRF/MG - Conselho Regional de Farmácia do Estado de Minas Gerais",
           "vagas": 6,
@@ -1370,7 +1404,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2027-01-17",
-          "organizadora": "Instituto Ibest",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/crf-mg-reabre-inscricoes-de-concurso-para-profissionais-de-diversas-areas"
         },
         {
@@ -1388,6 +1422,22 @@
           "data_inscricao_limite": "2027-01-19",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-belo-horizonte-mg-abre-concurso-para-professor-municipal"
+        },
+        {
+          "id": 298413,
+          "concurso": "UFMG - Universidade Federal de Minas Gerais",
+          "vagas": 1,
+          "cargos": [
+            "Professor substituto"
+          ],
+          "salario_max": 8340.33,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-26",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/ufmg-mg-abre-processo-seletivo-para-professor-substituto-com-salario-de-8340"
         },
         {
           "id": 298210,
@@ -1465,6 +1515,33 @@
       ]
     },
     {
+      "id": "cidade:2401602",
+      "tipo": "cidade",
+      "nome": "Bento Fernandes",
+      "uf": "RN",
+      "lat": -5.6929,
+      "lng": -35.8198,
+      "concursos": [
+        {
+          "id": 298493,
+          "concurso": "Prefeitura de Bento Fernandes",
+          "vagas": 208,
+          "cargos": [],
+          "salario_max": null,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Técnico",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2026-12-30",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bento-fernandes-rn-abre-processo-seletivo-com-208-vagas-temporarias"
+        }
+      ]
+    },
+    {
       "id": "cidade:3506359",
       "tipo": "cidade",
       "nome": "Bertioga",
@@ -1490,7 +1567,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-01-26",
-          "organizadora": "RBO Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/bertprev-sp-abre-concurso-publico-com-salarios-de-ate-5818"
         }
       ]
@@ -1569,7 +1646,7 @@
           ],
           "data_inscricao_inicio": "2026-10-22",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "Instituto ACCESS",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-13881"
         }
       ]
@@ -1611,7 +1688,7 @@
           ],
           "data_inscricao_inicio": "2026-12-26",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": "FURB",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/furb-sc-retifica-processo-seletivo-para-o-cargo-de-contador"
         }
       ]
@@ -1624,6 +1701,23 @@
       "lat": 2.8212,
       "lng": -60.673,
       "concursos": [
+        {
+          "id": 298492,
+          "concurso": "Prefeitura de Boa Vista",
+          "vagas": 1835,
+          "cargos": [],
+          "salario_max": 5130.63,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Técnico",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2026-12-31",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-vista-rr-abre-processo-seletivo-com-1835-vagas-na-educacao"
+        },
         {
           "id": 297791,
           "concurso": "UERR - Universidade Estadual de Roraima",
@@ -1670,29 +1764,28 @@
       ]
     },
     {
-      "id": "cidade:4202438",
+      "id": "cidade:1300706",
       "tipo": "cidade",
-      "nome": "Bocaína do Sul",
-      "uf": "SC",
-      "lat": -27.7442,
-      "lng": -49.9444,
+      "nome": "Boca do Acre",
+      "uf": "AM",
+      "lat": -8.7724,
+      "lng": -67.336,
       "concursos": [
         {
-          "id": 297502,
-          "concurso": "Prefeitura de Bocaina do Sul",
-          "vagas": 0,
+          "id": 298479,
+          "concurso": "SEMED - Secretaria Municipal de Educação de Boca do Acre",
+          "vagas": 470,
           "cargos": [],
-          "salario_max": 16330.13,
+          "salario_max": null,
           "escolaridade": [
             "Fundamental",
             "Médio",
-            "Técnico",
             "Superior"
           ],
-          "data_inscricao_inicio": "2026-12-08",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": "Legalle Concursos",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bocaina-do-sul-sc-abre-processo-seletivo-com-salarios-de-ate-16330"
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2026-12-30",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/semed-de-boca-do-acre-am-abre-selecao-com-470-vagas-para-niveis-fundamental-medio-e-superior"
         }
       ]
     },
@@ -1718,7 +1811,7 @@
           ],
           "data_inscricao_inicio": "2026-11-27",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "COTEC FADENOR",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/hospital-municipal-dr-gil-alves-mg-abre-concurso-com-salarios-de-ate-7950"
         }
       ]
@@ -1863,6 +1956,32 @@
       ]
     },
     {
+      "id": "cidade:4103156",
+      "tipo": "cidade",
+      "nome": "Bom Jesus do Sul",
+      "uf": "PR",
+      "lat": -26.1934,
+      "lng": -53.6022,
+      "concursos": [
+        {
+          "id": 298208,
+          "concurso": "Prefeitura de Bom Jesus do Sul",
+          "vagas": 0,
+          "cargos": [
+            "Profissional de Apoio Escolar"
+          ],
+          "salario_max": 2300,
+          "escolaridade": [
+            "Médio"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-15",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bom-jesus-do-sul-pr-abre-processo-seletivo-para-profissional-de-apoio-escolar"
+        }
+      ]
+    },
+    {
       "id": "cidade:1400159",
       "tipo": "cidade",
       "nome": "Bonfim",
@@ -1908,7 +2027,7 @@
           ],
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "IGEDUC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/secretaria-de-infraestrutura-de-bonito-pe-abre-selecao-com-20-vagas"
         },
         {
@@ -1925,7 +2044,7 @@
           ],
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "IGEDUC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bonito-pe-abre-selecao-com-198-vagas-na-saude"
         }
       ]
@@ -1952,7 +2071,7 @@
           ],
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2027-01-18",
-          "organizadora": "ABCP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-borborema-sp-abre-concurso-com-29-vagas"
         }
       ]
@@ -2046,6 +2165,25 @@
           "link": "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concurso-publico-para-professor-assistente-com-salario-de-16994-em-botucatu"
         },
         {
+          "id": 298314,
+          "concurso": "FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar",
+          "vagas": 2,
+          "cargos": [
+            "Médico Radiologista",
+            "Técnico de Manutenção"
+          ],
+          "salario_max": 6577.1,
+          "escolaridade": [
+            "Médio",
+            "Técnico",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-06",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-selecoes-para-medico-radiologista-e-tecnico-de-manutencao-em-botucatu"
+        },
+        {
           "id": 296169,
           "concurso": "UNESP - Universidade Estadual Paulista \"Júlio de Mesquita Filho\"",
           "vagas": 1,
@@ -2058,7 +2196,7 @@
           ],
           "data_inscricao_inicio": "2026-11-09",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "UNESP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/unesp-abre-concurso-publico-para-professor-assistente-na-area-de-anatomia-em-botucatu-sp"
         },
         {
@@ -2174,7 +2312,7 @@
           ],
           "data_inscricao_inicio": "2026-11-23",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "Actio Assessoria",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-braco-do-trombudo-sc-abre-concurso-com-salarios-de-ate-8981"
         }
       ]
@@ -2232,7 +2370,7 @@
           ],
           "data_inscricao_inicio": "2026-12-03",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "Instituto ACCESS",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/defensoria-publica-do-distrito-federal-df-abre-concurso-com-iniciais-que-superam-11-mil"
         },
         {
@@ -2278,7 +2416,7 @@
           ],
           "data_inscricao_inicio": "2026-11-26",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": "Instituto Quadrix",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/cofen-df-abre-concurso-publico-com-salarios-de-18950-para-diversos-cargos-de-nivel-superior"
         },
         {
@@ -2295,6 +2433,22 @@
           "data_inscricao_limite": "2027-01-11",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior"
+        },
+        {
+          "id": 298209,
+          "concurso": "ANPD - Agência Nacional de Proteção de Dados",
+          "vagas": 50,
+          "cargos": [
+            "Especialista em Regulação de Proteção de Dados"
+          ],
+          "salario_max": 17726.42,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-25",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/anpd-df-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726"
         },
         {
           "id": 298537,
@@ -2352,7 +2506,7 @@
           ],
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2027-01-13",
-          "organizadora": "Legalle Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-brochier-rs-abre-concurso-com-14-vagas-para-professores"
         }
       ]
@@ -2378,7 +2532,7 @@
           ],
           "data_inscricao_inicio": "2026-11-23",
           "data_inscricao_limite": "2027-01-01",
-          "organizadora": "INEPAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-brotas-sp-abre-concurso-publico-para-guarda-civil-municipal"
         }
       ]
@@ -2436,7 +2590,7 @@
           ],
           "data_inscricao_inicio": "2026-12-18",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "Instituto Fucap",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-brusque-sc-abre-selecoes-para-niveis-fundamental-medio-e-superior"
         }
       ]
@@ -2581,7 +2735,7 @@
           ],
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "IBGP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/hospital-materno-infantil-francisco-de-assis-es-abre-11-vagas-para-residencia-multiprofissional"
         },
         {
@@ -2595,34 +2749,8 @@
           ],
           "data_inscricao_inicio": "2026-11-10",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "Instituto ACCESS",
-          "link": "https://www.pciconcursos.com.br/noticias/camara-de-cachoeiro-de-itapemirim-es-prorroga-concurso-publico-com-salarios-de-ate-7046"
-        }
-      ]
-    },
-    {
-      "id": "cidade:1100049",
-      "tipo": "cidade",
-      "nome": "Cacoal",
-      "uf": "RO",
-      "lat": -11.4356,
-      "lng": -61.4512,
-      "concursos": [
-        {
-          "id": 297565,
-          "concurso": "UNIR - Fundação Universidade Federal de Rondônia",
-          "vagas": 1,
-          "cargos": [
-            "Professor substituto"
-          ],
-          "salario_max": 6149.74,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-14",
-          "data_inscricao_limite": "2026-12-27",
           "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/unir-ro-abre-processo-seletivo-para-professor-substituto-de-administracao-em-cacoal"
+          "link": "https://www.pciconcursos.com.br/noticias/camara-de-cachoeiro-de-itapemirim-es-prorroga-concurso-publico-com-salarios-de-ate-7046"
         }
       ]
     },
@@ -2650,6 +2778,34 @@
           "data_inscricao_limite": "2026-12-29",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-caibate-rs-abre-processo-seletivo-para-monitor-de-educacao-i"
+        }
+      ]
+    },
+    {
+      "id": "cidade:3110509",
+      "tipo": "cidade",
+      "nome": "Camanducaia",
+      "uf": "MG",
+      "lat": -22.743,
+      "lng": -46.133,
+      "concursos": [
+        {
+          "id": 298562,
+          "concurso": "Prefeitura de Camanducaia",
+          "vagas": 2,
+          "cargos": [
+            "Odontólogo",
+            "Auxiliar de Saúde Bucal"
+          ],
+          "salario_max": 9859.54,
+          "escolaridade": [
+            "Médio",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-08",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-camanducaia-mg-abre-processo-seletivo-para-a-area-da-saude-bucal"
         }
       ]
     },
@@ -2701,7 +2857,7 @@
           ],
           "data_inscricao_inicio": "2026-12-24",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "CMM Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-do-monte-alegre-sp-abre-selecao-para-todos-os-niveis-de-escolaridade"
         }
       ]
@@ -2743,7 +2899,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-01-20",
-          "organizadora": "IDECAN",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-grande-pb-reabre-inscricoes-para-guarda-civil-municipal"
         },
         {
@@ -2760,7 +2916,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-01-20",
-          "organizadora": "IDECAN",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-grande-pb-reabre-inscricoes-para-concurso-publico"
         },
         {
@@ -2776,7 +2932,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-01-20",
-          "organizadora": "IDECAN",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-grande-pb-reabre-inscricoes-de-concurso-publico-para-agente-de-transito"
         }
       ]
@@ -2820,7 +2976,7 @@
           ],
           "data_inscricao_inicio": "2026-11-25",
           "data_inscricao_limite": "2027-01-08",
-          "organizadora": "Vunesp",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campinas-sp-abre-100-vagas-para-guarda-municipal-de-3-classe"
         },
         {
@@ -2978,7 +3134,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-01-21",
-          "organizadora": "ITAME",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-campo-limpo-de-goias-go-anunciam-concurso-publico-com-diversas-vagas"
         }
       ]
@@ -3062,7 +3218,7 @@
           ],
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2027-01-18",
-          "organizadora": "Instituto AOCP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-abre-concurso-com-40-vagas-para-professores-de-nivel-superior"
         },
         {
@@ -3078,7 +3234,7 @@
           ],
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2027-01-18",
-          "organizadora": "Instituto AOCP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-abre-concurso-com-91-vagas-para-cargos-tecnicos-e-analistas"
         },
         {
@@ -3120,7 +3276,7 @@
           ],
           "data_inscricao_inicio": "2026-12-11",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": "IPGE",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-canapi-al-abre-concurso-publico-com-134-vagas-e-salarios-de-ate-3493"
         }
       ]
@@ -3226,7 +3382,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2027-01-21",
-          "organizadora": "Legalle Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capao-bonito-do-sul-rs-abre-concurso-e-processo-seletivo-com-28-vagas-totais"
         }
       ]
@@ -3275,7 +3431,7 @@
           ],
           "data_inscricao_inicio": "2026-12-11",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "CONSULPAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-concurso-com-vagas-para-professores-e-psicopedagogo"
         },
         {
@@ -3291,7 +3447,7 @@
           ],
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2026-12-30",
-          "organizadora": "GL Consultoria",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-5373"
         },
         {
@@ -3307,7 +3463,7 @@
           ],
           "data_inscricao_inicio": "2026-12-18",
           "data_inscricao_limite": "2027-01-08",
-          "organizadora": "Instituto Consulpam",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-concurso-com-salario-de-3242-para-agentes-de-saude"
         },
         {
@@ -3324,7 +3480,7 @@
           ],
           "data_inscricao_inicio": "2026-12-18",
           "data_inscricao_limite": "2027-01-08",
-          "organizadora": "Instituto Consulpam",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-concurso-com-24-vagas-e-cadastro-reserva"
         }
       ]
@@ -3370,8 +3526,34 @@
           ],
           "data_inscricao_inicio": "2026-12-14",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "IBGP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-capela-nova-mg-abre-concurso-publico-para-diferentes-niveis-de-escolaridade"
+        }
+      ]
+    },
+    {
+      "id": "cidade:3112505",
+      "tipo": "cidade",
+      "nome": "Capim Branco",
+      "uf": "MG",
+      "lat": -19.5486,
+      "lng": -44.1338,
+      "concursos": [
+        {
+          "id": 298360,
+          "concurso": "Secretaria Municipal de Educação de Capim Branco",
+          "vagas": null,
+          "cargos": [],
+          "salario_max": 5154.88,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2026-12-30",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capim-branco-mg-abre-selecao-para-reserva-em-diversos-cargos-na-educacao"
         }
       ]
     },
@@ -3397,7 +3579,7 @@
           ],
           "data_inscricao_inicio": "2026-12-01",
           "data_inscricao_limite": "2027-01-10",
-          "organizadora": "EPTS",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/unitau-sp-prorroga-inscricoes-de-concurso-publico-em-caraguatatuba"
         }
       ]
@@ -3423,7 +3605,7 @@
           ],
           "data_inscricao_inicio": "2026-12-07",
           "data_inscricao_limite": "2027-01-05",
-          "organizadora": "Instituto Consulplan",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-caratinga-mg-abre-concurso-para-cargo-de-contador"
         }
       ]
@@ -3451,7 +3633,7 @@
           ],
           "data_inscricao_inicio": "2026-12-17",
           "data_inscricao_limite": "2027-01-03",
-          "organizadora": "FUNVAPI",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-caraubas-rn-abre-processo-seletivo-com-82-vagas-e-cadastro-de-reserva-para-professores-e-supervisores"
         }
       ]
@@ -3477,7 +3659,7 @@
           ],
           "data_inscricao_inicio": "2026-12-14",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "GL Consultoria",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-carmo-da-cachoeira-mg-abre-vaga-para-agente-de-apoio-operacional"
         }
       ]
@@ -3502,7 +3684,7 @@
           ],
           "data_inscricao_inicio": "2026-12-14",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "INEPAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-carmo-da-mata-mg-abre-processo-seletivo-com-salarios-de-ate-3233"
         }
       ]
@@ -3528,7 +3710,7 @@
           ],
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "GL Consultoria",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/carmo-do-rio-claro-mg-abre-selecao-de-certificacao-para-direcao-escolar"
         }
       ]
@@ -3562,6 +3744,59 @@
       ]
     },
     {
+      "id": "cidade:3115102",
+      "tipo": "cidade",
+      "nome": "Cássia",
+      "uf": "MG",
+      "lat": -20.584,
+      "lng": -46.9218,
+      "concursos": [
+        {
+          "id": 298174,
+          "concurso": "Prefeitura de Cássia",
+          "vagas": 1,
+          "cargos": [
+            "Farmacêutico"
+          ],
+          "salario_max": 7122.05,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-03",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cassia-mg-abre-processo-seletivo-para-farmaceutico"
+        }
+      ]
+    },
+    {
+      "id": "cidade:1502400",
+      "tipo": "cidade",
+      "nome": "Castanhal",
+      "uf": "PA",
+      "lat": -1.2941,
+      "lng": -47.9264,
+      "concursos": [
+        {
+          "id": 298150,
+          "concurso": "Prefeitura de Castanhal",
+          "vagas": 725,
+          "cargos": [
+            "Professor",
+            "Professor bilíngue"
+          ],
+          "salario_max": 5161.42,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-08",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-castanhal-pa-abre-processo-seletivo-com-725-vagas-para-professores"
+        }
+      ]
+    },
+    {
       "id": "cidade:5205109",
       "tipo": "cidade",
       "nome": "Catalão",
@@ -3584,6 +3819,35 @@
           "data_inscricao_limite": "2027-01-12",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/if-goiano-go-abre-processo-seletivo-para-professores-de-mineracao-e-quimica-no-campus-catalao"
+        }
+      ]
+    },
+    {
+      "id": "cidade:3115508",
+      "tipo": "cidade",
+      "nome": "Caxambu",
+      "uf": "MG",
+      "lat": -21.9791,
+      "lng": -44.9346,
+      "concursos": [
+        {
+          "id": 296055,
+          "concurso": "Câmara de Caxambu",
+          "vagas": 5,
+          "cargos": [
+            "Agente Legislativo",
+            "Analista de Comunicação",
+            "Analista Contábil"
+          ],
+          "salario_max": 3457.85,
+          "escolaridade": [
+            "Médio",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-28",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/camara-de-caxambu-mg-abre-concurso-publico-para-cinco-vagas-imediatas"
         }
       ]
     },
@@ -3662,7 +3926,7 @@
           ],
           "data_inscricao_inicio": "2026-12-04",
           "data_inscricao_limite": "2027-01-03",
-          "organizadora": "FAPERP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cedral-sp-abre-processo-seletivo-para-5-vagas-e-cadastro-de-reserva-na-area-da-saude"
         },
         {
@@ -3677,7 +3941,7 @@
           ],
           "data_inscricao_inicio": "2026-12-04",
           "data_inscricao_limite": "2027-01-03",
-          "organizadora": "FAPERP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cedral-sp-abre-concurso-publico-com-salarios-de-ate-4271"
         }
       ]
@@ -3703,34 +3967,8 @@
           ],
           "data_inscricao_inicio": "2026-12-17",
           "data_inscricao_limite": "2027-01-15",
-          "organizadora": "Aprender SC",
-          "link": "https://www.pciconcursos.com.br/noticias/camara-de-celso-ramos-sc-abre-concurso-para-controlador-interno"
-        }
-      ]
-    },
-    {
-      "id": "cidade:4305124",
-      "tipo": "cidade",
-      "nome": "Cerrito",
-      "uf": "RS",
-      "lat": -31.854,
-      "lng": -52.8166,
-      "concursos": [
-        {
-          "id": 298156,
-          "concurso": "Prefeitura de Cerrito",
-          "vagas": 0,
-          "cargos": [
-            "Nutricionista"
-          ],
-          "salario_max": null,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-19",
-          "data_inscricao_limite": "2026-12-27",
           "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cerrito-rs-abre-processo-seletivo-para-nutricionista"
+          "link": "https://www.pciconcursos.com.br/noticias/camara-de-celso-ramos-sc-abre-concurso-para-controlador-interno"
         }
       ]
     },
@@ -3784,7 +4022,7 @@
           ],
           "data_inscricao_inicio": "2026-12-07",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "Instituto Objetiva",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/municipio-de-chapeco-sc-abre-concurso-com-91-vagas-e-salarios-de-ate-25599"
         }
       ]
@@ -3810,7 +4048,7 @@
           ],
           "data_inscricao_inicio": "2026-12-17",
           "data_inscricao_limite": "2027-01-06",
-          "organizadora": "INEPAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-charqueada-sp-abre-concurso-publico-para-o-cargo-de-guarda-civil-com-vagas-para-ambos-os-sexos"
         }
       ]
@@ -3823,6 +4061,22 @@
       "lat": -20.4448,
       "lng": -44.7647,
       "concursos": [
+        {
+          "id": 298549,
+          "concurso": "UEMG - Universidade do Estado de Minas Gerais",
+          "vagas": 15,
+          "cargos": [
+            "Professor de Educação Superior"
+          ],
+          "salario_max": 6193.12,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-05",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/uemg-mg-abre-selecao-para-15-vagas-de-professor-de-educacao-superior-em-claudio"
+        },
         {
           "id": 292393,
           "concurso": "Prefeitura de Cláudio",
@@ -3837,8 +4091,50 @@
           ],
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2027-01-15",
-          "organizadora": "IBGP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-claudio-mg-abre-concurso-publico-para-cargos-de-nivel-superior-na-educacao"
+        }
+      ]
+    },
+    {
+      "id": "cidade:1301209",
+      "tipo": "cidade",
+      "nome": "Coari",
+      "uf": "AM",
+      "lat": -4.0861,
+      "lng": -63.1426,
+      "concursos": [
+        {
+          "id": 297440,
+          "concurso": "Prefeitura de Coari",
+          "vagas": 333,
+          "cargos": [
+            "Professor"
+          ],
+          "salario_max": 2941.14,
+          "escolaridade": [
+            "Médio",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-05",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-coari-am-retifica-selecao-com-333-vagas-para-professores"
+        },
+        {
+          "id": 298205,
+          "concurso": "Prefeitura de Coari",
+          "vagas": 255,
+          "cargos": [],
+          "salario_max": 4000,
+          "escolaridade": [
+            "Fundamental",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-05",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-coari-am-abre-selecao-com-255-vagas-na-educacao"
         }
       ]
     },
@@ -3865,32 +4161,6 @@
           "data_inscricao_limite": "2026-12-31",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/ifma-ma-abre-processo-seletivo-para-professores-no-curso-de-pos-graduacao-em-codo"
-        }
-      ]
-    },
-    {
-      "id": "cidade:3512001",
-      "tipo": "cidade",
-      "nome": "Colina",
-      "uf": "SP",
-      "lat": -20.715,
-      "lng": -48.5417,
-      "concursos": [
-        {
-          "id": 297816,
-          "concurso": "Prefeitura de Colina",
-          "vagas": 1,
-          "cargos": [
-            "Monitor da Casa da Criança e do Adolescente"
-          ],
-          "salario_max": 1621,
-          "escolaridade": [
-            "Médio"
-          ],
-          "data_inscricao_inicio": "2026-12-16",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": "CMM Concursos",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-colina-sp-abre-processo-seletivo-para-o-cargo-de-monitora"
         }
       ]
     },
@@ -3967,7 +4237,7 @@
           ],
           "data_inscricao_inicio": "2026-12-24",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "IBED",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-conceicao-do-caninde-pi-abre-selecao-com-65-vagas-e-cadastro-reserva"
         }
       ]
@@ -3999,31 +4269,6 @@
       ]
     },
     {
-      "id": "cidade:4204558",
-      "tipo": "cidade",
-      "nome": "Correia Pinto",
-      "uf": "SC",
-      "lat": -27.5924,
-      "lng": -50.3603,
-      "concursos": [
-        {
-          "id": 296668,
-          "concurso": "Prefeitura de Correia Pinto",
-          "vagas": 28,
-          "cargos": [],
-          "salario_max": 5180.14,
-          "escolaridade": [
-            "Médio",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-08",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": "Legalle Concursos",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-correia-pinto-sc-retifica-concurso-com-vagas-para-professores-e-assistentes"
-        }
-      ]
-    },
-    {
       "id": "cidade:5003256",
       "tipo": "cidade",
       "nome": "Costa Rica",
@@ -4044,8 +4289,8 @@
           ],
           "data_inscricao_inicio": "2026-12-14",
           "data_inscricao_limite": "2027-01-10",
-          "organizadora": "INEP Brasil",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-costa-rica-ms-abre-concurso-para-guarda-civil-municipal-com-20-vagas-e-cadastro-reserva"
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-costa-rica-ms-retifica-concurso-para-guarda-civil-municipal-com-20-vagas-e-cadastro-reserva"
         }
       ]
     },
@@ -4094,7 +4339,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-01-18",
-          "organizadora": "Fundatec",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-coxilha-rs-abre-concurso-publico-com-salarios-de-ate-6491"
         }
       ]
@@ -4159,7 +4404,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2027-01-18",
-          "organizadora": "Instituto IBEPP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cruzalia-sp-abre-concurso-com-salarios-de-ate-10171"
         }
       ]
@@ -4185,8 +4430,33 @@
           ],
           "data_inscricao_inicio": "2026-11-27",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "Publiconsult",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cruzeiro-sp-abre-selecao-para-professores-e-tecnicos-escolares"
+        }
+      ]
+    },
+    {
+      "id": "cidade:5103403",
+      "tipo": "cidade",
+      "nome": "Cuiabá",
+      "uf": "MT",
+      "lat": -15.5676,
+      "lng": -56.075,
+      "concursos": [
+        {
+          "id": 296186,
+          "concurso": "Câmara de Cuiabá",
+          "vagas": 26,
+          "cargos": [],
+          "salario_max": 11629.67,
+          "escolaridade": [
+            "Médio",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-20",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/camara-de-cuiaba-mt-reabre-inscricoes-de-concurso-publico-com-26-vagas"
         }
       ]
     },
@@ -4212,7 +4482,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "INEPAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cunhatai-sc-abre-processo-seletivo-com-salarios-de-ate-5640"
         }
       ]
@@ -4237,7 +4507,7 @@
           ],
           "data_inscricao_inicio": "2026-11-30",
           "data_inscricao_limite": "2026-12-29",
-          "organizadora": "FGV",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/cro-pr-abre-concurso-publico-com-12-vagas-e-salarios-de-ate-14318"
         },
         {
@@ -4338,34 +4608,34 @@
           ],
           "data_inscricao_inicio": "2026-11-18",
           "data_inscricao_limite": "2027-01-08",
-          "organizadora": "IGEDUC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-custodia-pe-prorroga-inscricoes-de-concurso-publico"
         }
       ]
     },
     {
-      "id": "cidade:2702405",
+      "id": "cidade:3513801",
       "tipo": "cidade",
-      "nome": "Delmiro Gouveia",
-      "uf": "AL",
-      "lat": -9.3857,
-      "lng": -37.9982,
+      "nome": "Diadema",
+      "uf": "SP",
+      "lat": -23.6864,
+      "lng": -46.6114,
       "concursos": [
         {
-          "id": 298104,
-          "concurso": "SEMED - Secretaria Municipal de Educação de Delmiro Gouveia",
-          "vagas": 104,
-          "cargos": [],
-          "salario_max": 2200,
+          "id": 298345,
+          "concurso": "Unifesp - Universidade Federal de São Paulo",
+          "vagas": 1,
+          "cargos": [
+            "Professor substituto do magistério superior"
+          ],
+          "salario_max": 6157.29,
           "escolaridade": [
-            "Fundamental",
-            "Médio",
             "Superior"
           ],
-          "data_inscricao_inicio": "2026-12-22",
-          "data_inscricao_limite": "2026-12-27",
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-26",
           "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/semed-de-delmiro-gouveia-al-abre-selecao-para-104-vagas-na-educacao"
+          "link": "https://www.pciconcursos.com.br/noticias/unifesp-sp-abre-vaga-para-professor-substituto-em-engenharia-quimica"
         }
       ]
     },
@@ -4417,7 +4687,7 @@
           ],
           "data_inscricao_inicio": "2026-12-04",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "RM Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divinolandia-sp-retifica-processo-seletivo-para-cadastro-reserva"
         },
         {
@@ -4432,7 +4702,7 @@
           ],
           "data_inscricao_inicio": "2026-12-11",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "INDEPAC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divinolandia-sp-abre-concurso-publico-com-46-vagas-e-salarios-de-ate-4603"
         }
       ]
@@ -4574,6 +4844,23 @@
       "lng": -51.534,
       "concursos": [
         {
+          "id": 297966,
+          "concurso": "Prefeitura de Dracena",
+          "vagas": 0,
+          "cargos": [],
+          "salario_max": 1890.84,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Técnico",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-16",
+          "data_inscricao_limite": "2026-12-29",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao"
+        },
+        {
           "id": 297967,
           "concurso": "Prefeitura de Dracena",
           "vagas": 0,
@@ -4584,7 +4871,7 @@
           ],
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2027-01-05",
-          "organizadora": "Instituto DOM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-reserva-de-professores-eventuais"
         },
         {
@@ -4600,7 +4887,7 @@
           ],
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2027-01-26",
-          "organizadora": "Vunesp",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/unesp-dracena-sp-abre-concurso-publico-com-salario-de-6537-para-nivel-medio"
         }
       ]
@@ -4696,7 +4983,7 @@
           ],
           "data_inscricao_inicio": "2026-12-07",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": "Instituto Legatus",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-elesbao-veloso-pi-abre-concurso-publico-com-91-vagas-e-cadastro-reserva"
         }
       ]
@@ -4720,7 +5007,7 @@
           ],
           "data_inscricao_inicio": "2026-12-17",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "VALESPE",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-emilianopolis-sp-abre-processo-seletivo-para-professores-e-enfermeiro"
         }
       ]
@@ -4748,7 +5035,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "CIEE/RS",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-encruzilhada-do-sul-rs-abre-selecao-para-cadastro-reserva-de-estagiarios"
         },
         {
@@ -4792,7 +5079,7 @@
           ],
           "data_inscricao_inicio": "2026-11-27",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "Avança SP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-engenheiro-coelho-sp-abre-concurso-com-82-vagas-e-salarios-de-ate-7069"
         },
         {
@@ -4808,7 +5095,7 @@
           ],
           "data_inscricao_inicio": "2026-12-17",
           "data_inscricao_limite": "2026-12-30",
-          "organizadora": "INEPAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-engenheiro-coelho-sp-abre-processo-seletivo-com-78-vagas-e-cadastro-reserva"
         }
       ]
@@ -4861,7 +5148,7 @@
           ],
           "data_inscricao_inicio": "2026-12-10",
           "data_inscricao_limite": "2027-01-08",
-          "organizadora": "Instituto Seleção",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-extremoz-rn-abre-concurso-publico-com-474-vagas-de-nivel-superior"
         }
       ]
@@ -5076,50 +5363,8 @@
           ],
           "data_inscricao_inicio": "2026-12-14",
           "data_inscricao_limite": "2027-01-15",
-          "organizadora": "IESES",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/scgas-sc-abre-concurso-publico-com-salarios-de-ate-10-2-mil-em-florianopolis"
-        }
-      ]
-    },
-    {
-      "id": "cidade:3516002",
-      "tipo": "cidade",
-      "nome": "Flórida Paulista",
-      "uf": "SP",
-      "lat": -21.6142,
-      "lng": -51.1729,
-      "concursos": [
-        {
-          "id": 297551,
-          "concurso": "Prefeitura de Flórida Paulista",
-          "vagas": 5,
-          "cargos": [],
-          "salario_max": 3802.53,
-          "escolaridade": [
-            "Fundamental",
-            "Médio",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-08",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": "CONSESP",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-florida-paulista-sp-abre-concurso-publico-com-vagas-em-diversos-niveis-de-escolaridade"
-        },
-        {
-          "id": 297560,
-          "concurso": "Prefeitura de Flórida Paulista",
-          "vagas": 0,
-          "cargos": [],
-          "salario_max": 3520.86,
-          "escolaridade": [
-            "Fundamental",
-            "Médio",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-08",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": "CONSESP",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-florida-paulista-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas"
         }
       ]
     },
@@ -5173,6 +5418,20 @@
       "lat": -15.5452,
       "lng": -47.3373,
       "concursos": [
+        {
+          "id": 298206,
+          "concurso": "Prefeitura de Formosa",
+          "vagas": 38,
+          "cargos": [],
+          "salario_max": 4860,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-05",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-formosa-go-abre-selecao-com-38-vagas-temporarias-na-saude"
+        },
         {
           "id": 298159,
           "concurso": "IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás",
@@ -5357,8 +5616,36 @@
           ],
           "data_inscricao_inicio": "2026-12-18",
           "data_inscricao_limite": "2027-01-18",
-          "organizadora": "IBAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-franca-sp-abre-concursos-publicos-para-cadastro-reserva-em-diversas-areas"
+        }
+      ]
+    },
+    {
+      "id": "cidade:2204105",
+      "tipo": "cidade",
+      "nome": "Francisco Ayres",
+      "uf": "PI",
+      "lat": -6.6233,
+      "lng": -42.6928,
+      "concursos": [
+        {
+          "id": 290723,
+          "concurso": "Prefeitura de Francisco Ayres",
+          "vagas": 15,
+          "cargos": [
+            "Professor",
+            "Psicólogo",
+            "Psicopedagogo"
+          ],
+          "salario_max": 2579.92,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-09",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-francisco-ayres-pi-anuncia-continuidade-de-processo-seletivo"
         }
       ]
     },
@@ -5434,7 +5721,7 @@
           ],
           "data_inscricao_inicio": "2026-12-07",
           "data_inscricao_limite": "2027-01-06",
-          "organizadora": "Instituto DOM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-galvao-sc-abre-processo-seletivo-com-11-vagas-e-cadastro-reserva"
         }
       ]
@@ -5500,6 +5787,22 @@
       "lng": -35.2935,
       "concursos": [
         {
+          "id": 298089,
+          "concurso": "Prefeitura de Glória do Goitá",
+          "vagas": 279,
+          "cargos": [],
+          "salario_max": 2800,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-08",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gloria-do-goita-pe-abre-279-vagas-na-area-da-educacao"
+        },
+        {
           "id": 297291,
           "concurso": "Prefeitura de Glória do Goitá",
           "vagas": 16,
@@ -5512,7 +5815,7 @@
           ],
           "data_inscricao_inicio": "2026-12-02",
           "data_inscricao_limite": "2027-02-15",
-          "organizadora": "IGEDUC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gloria-do-goita-pe-abre-concurso-publico-com-16-vagas-para-guarda-municipal"
         }
       ]
@@ -5582,7 +5885,7 @@
           ],
           "data_inscricao_inicio": "2026-12-17",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "Instituto AOCP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/ifg-go-abre-concurso-publico-com-63-vagas-para-professores-ebtt"
         }
       ]
@@ -5704,7 +6007,7 @@
           ],
           "data_inscricao_inicio": "2026-12-07",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "INBRASP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-graca-ce-abre-concurso-publico-com-11-vagas-e-cadastro-de-reserva"
         }
       ]
@@ -5732,6 +6035,21 @@
           "data_inscricao_limite": "2027-01-08",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gramado-rs-abre-selecao-para-advogado-com-salario-de-11376"
+        },
+        {
+          "id": 298252,
+          "concurso": "Prefeitura de Gramado",
+          "vagas": 190,
+          "cargos": [],
+          "salario_max": 6458.06,
+          "escolaridade": [
+            "Médio",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-28",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gramado-rs-abre-concurso-com-190-vagas-e-cadastro-reserva-na-educacao"
         }
       ]
     },
@@ -5757,7 +6075,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "Aplicativa",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/instituto-humaniza-sp-abre-processo-seletivo-com-73-vagas-para-a-area-da-saude"
         }
       ]
@@ -5781,7 +6099,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-01-19",
-          "organizadora": "AMEOSC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guaraciaba-sc-abre-concurso-com-salarios-de-ate-7984"
         }
       ]
@@ -5807,7 +6125,7 @@
           ],
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2027-01-08",
-          "organizadora": "CONSEP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarai-to-abre-concurso-com-104-vagas-para-professores-de-nivel-superior"
         }
       ]
@@ -5833,7 +6151,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2026-12-29",
-          "organizadora": "Império Assessoria e Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guaranta-do-norte-mt-abre-selecao-com-204-vagas-na-educacao"
         }
       ]
@@ -5846,25 +6164,6 @@
       "lat": -20.6404,
       "lng": -40.4814,
       "concursos": [
-        {
-          "id": 298220,
-          "concurso": "SEMED - Secretaria Municipal da Educação de Guarapari",
-          "vagas": 247,
-          "cargos": [
-            "Intérprete e Tradutor de Libras",
-            "Instrutor de Libras",
-            "Pedagogo Escolar"
-          ],
-          "salario_max": 3761.09,
-          "escolaridade": [
-            "Médio",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-22",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/semed-de-guarapari-es-abre-processos-seletivos-com-247-vagas-para-2027"
-        },
         {
           "id": 298121,
           "concurso": "SEMED - Secretaria Municipal da Educação de Guarapari",
@@ -5949,7 +6248,7 @@
           ],
           "data_inscricao_inicio": "2026-12-04",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "Vunesp",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-guaruja-sp-abre-concurso-para-procurador-legislativo"
         }
       ]
@@ -5973,7 +6272,7 @@
           ],
           "data_inscricao_inicio": "2026-12-02",
           "data_inscricao_limite": "2027-01-05",
-          "organizadora": "IBAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarulhos-sp-abre-concurso-publico-com-12-vagas-para-profissionais-de-manutencao-e-motoristas"
         },
         {
@@ -5989,7 +6288,7 @@
           ],
           "data_inscricao_inicio": "2026-12-12",
           "data_inscricao_limite": "2027-01-20",
-          "organizadora": "IBAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarulhos-sp-abre-concurso-com-10-vagas-para-analista-de-tecnologia-da-informacao"
         },
         {
@@ -6005,7 +6304,7 @@
           ],
           "data_inscricao_inicio": "2026-12-19",
           "data_inscricao_limite": "2027-01-21",
-          "organizadora": "IBAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarulhos-sp-abre-concurso-para-professor-de-educacao-fisica-com-10-vagas"
         }
       ]
@@ -6031,7 +6330,7 @@
           ],
           "data_inscricao_inicio": "2026-12-10",
           "data_inscricao_limite": "2027-01-20",
-          "organizadora": "Instituto Selecon",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guiratinga-mt-abre-dois-concursos-publicos-com-45-vagas-em-diversas-areas"
         }
       ]
@@ -6058,7 +6357,7 @@
           ],
           "data_inscricao_inicio": "2026-12-07",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "Objetiva Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-abre-concurso-publico-com-42-vagas-e-salarios-de-ate-6400"
         }
       ]
@@ -6111,7 +6410,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2026-12-30",
-          "organizadora": "CMM Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-herculandia-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversos-niveis"
         }
       ]
@@ -6138,7 +6437,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-02-01",
-          "organizadora": "Fundatec",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-hulha-negra-rs-abrem-concursos-com-81-vagas-e-salarios-de-ate-10-mil"
         }
       ]
@@ -6165,7 +6464,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-01-05",
-          "organizadora": "Meta Gestão Assessoria",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ibia-mg-abre-selecao-com-395-vagas-e-salarios-de-ate-23-mil"
         }
       ]
@@ -6178,6 +6477,22 @@
       "lat": -20.0212,
       "lng": -44.0671,
       "concursos": [
+        {
+          "id": 298550,
+          "concurso": "UEMG - Universidade do Estado de Minas Gerais",
+          "vagas": 60,
+          "cargos": [
+            "Professor de Educação Superior"
+          ],
+          "salario_max": 6193.12,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-05",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/uemg-mg-abre-60-vagas-para-professores-de-educacao-superior-em-ibirite"
+        },
         {
           "id": 298033,
           "concurso": "IFMG - Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais",
@@ -6244,7 +6559,7 @@
           ],
           "data_inscricao_inicio": "2026-12-04",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "SC Treinamentos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-imbuia-sc-abre-concurso-com-11-vagas-e-salarios-de-ate-7362"
         }
       ]
@@ -6313,7 +6628,7 @@
           ],
           "data_inscricao_inicio": "2026-11-24",
           "data_inscricao_limite": "2027-01-15",
-          "organizadora": "IETEC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-inaciolandia-go-prorrogam-inscricoes-de-concurso-com-74-vagas-e-cadastro-reserva"
         }
       ]
@@ -6339,7 +6654,7 @@
           ],
           "data_inscricao_inicio": "2026-12-08",
           "data_inscricao_limite": "2027-01-06",
-          "organizadora": "Consulplan",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/fiec-de-indaiatuba-sp-abre-selecao-para-professores-de-ensino-tecnico-em-diversas-areas"
         }
       ]
@@ -6365,7 +6680,7 @@
           ],
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2027-01-12",
-          "organizadora": "Aigle",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-iomere-sc-abre-processo-seletivo-com-salarios-de-ate-34-7-mil"
         }
       ]
@@ -6417,7 +6732,7 @@
           ],
           "data_inscricao_inicio": "2026-11-26",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "IDHTEC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-ipubi-pe-abre-concurso-publico-com-7-vagas-imediatas"
         }
       ]
@@ -6443,7 +6758,7 @@
           ],
           "data_inscricao_inicio": "2026-12-14",
           "data_inscricao_limite": "2027-01-03",
-          "organizadora": "INDEPAC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-irapua-sp-abre-processo-seletivo-com-vagas-para-diversas-areas-e-cadastro-reserva"
         }
       ]
@@ -6470,7 +6785,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2026-12-31",
-          "organizadora": "Talent Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-irati-sc-abre-processo-seletivo-com-vagas-para-niveis-fundamental-medio-e-superior"
         }
       ]
@@ -6525,7 +6840,7 @@
           ],
           "data_inscricao_inicio": "2026-12-18",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "Instituto Unicampo",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaguaje-pr-abre-concurso-publico-com-10-vagas-e-cadastro-reserva"
         }
       ]
@@ -6551,7 +6866,7 @@
           ],
           "data_inscricao_inicio": "2026-12-11",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "FUNATEC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-itaipava-do-grajau-ma-anuncia-concurso-com-salarios-de-ate-5495"
         }
       ]
@@ -6604,8 +6919,36 @@
           ],
           "data_inscricao_inicio": "2026-12-24",
           "data_inscricao_limite": "2027-01-25",
-          "organizadora": "IDIB",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaitinga-ce-abre-concursos-publicos-com-centenas-de-vagas"
+        }
+      ]
+    },
+    {
+      "id": "cidade:3521903",
+      "tipo": "cidade",
+      "nome": "Itajobi",
+      "uf": "SP",
+      "lat": -21.3164,
+      "lng": -49.0585,
+      "concursos": [
+        {
+          "id": 298435,
+          "concurso": "Prefeitura de Itajobi",
+          "vagas": 0,
+          "cargos": [
+            "Professor de Educação Básica PEB",
+            "Professor de Educação Básica II",
+            "Professor de Educação Especial"
+          ],
+          "salario_max": 25.66,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-04",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itajobi-sp-anuncia-selecao-com-cadastro-reserva-para-professores-de-varias-areas"
         }
       ]
     },
@@ -6630,7 +6973,7 @@
           ],
           "data_inscricao_inicio": "2026-11-16",
           "data_inscricao_limite": "2026-12-29",
-          "organizadora": "Instituto Ação",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132"
         }
       ]
@@ -6675,7 +7018,7 @@
         {
           "id": 297274,
           "concurso": "Prefeitura de Itapema",
-          "vagas": 75,
+          "vagas": 77,
           "cargos": [],
           "salario_max": 12308,
           "escolaridade": [
@@ -6686,8 +7029,8 @@
           ],
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2027-01-21",
-          "organizadora": "FURB",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapema-sc-abre-concurso-com-75-vagas-e-salarios-de-ate-12308"
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapema-sc-abre-concurso-com-77-vagas-e-salarios-de-ate-12308"
         }
       ]
     },
@@ -6713,7 +7056,7 @@
           ],
           "data_inscricao_inicio": "2026-12-09",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "Instituto Mais",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapira-sp-abre-concurso-para-cadastro-reserva-com-salarios-de-ate-10423"
         }
       ]
@@ -6834,62 +7177,8 @@
           ],
           "data_inscricao_inicio": "2026-11-27",
           "data_inscricao_limite": "2027-02-15",
-          "organizadora": "IGECS",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itu-sp-abre-concurso-com-94-vagas-e-salarios-de-ate-18847"
-        }
-      ]
-    },
-    {
-      "id": "cidade:3524006",
-      "tipo": "cidade",
-      "nome": "Itupeva",
-      "uf": "SP",
-      "lat": -23.1534,
-      "lng": -47.0582,
-      "concursos": [
-        {
-          "id": 297083,
-          "concurso": "Prefeitura de Itupeva",
-          "vagas": 7,
-          "cargos": [
-            "Agente de Infraestrutura"
-          ],
-          "salario_max": 5009.64,
-          "escolaridade": [
-            "Fundamental",
-            "Médio"
-          ],
-          "data_inscricao_inicio": "2026-11-30",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": "IDCAP",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itupeva-sp-abre-concurso-com-7-vagas-e-salarios-de-ate-5009"
-        }
-      ]
-    },
-    {
-      "id": "cidade:4208500",
-      "tipo": "cidade",
-      "nome": "Ituporanga",
-      "uf": "SC",
-      "lat": -27.4155,
-      "lng": -49.6022,
-      "concursos": [
-        {
-          "id": 298028,
-          "concurso": "Prefeitura de Ituporanga",
-          "vagas": 0,
-          "cargos": [],
-          "salario_max": 22234.71,
-          "escolaridade": [
-            "Fundamental",
-            "Médio",
-            "Técnico",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-17",
-          "data_inscricao_limite": "2026-12-30",
-          "organizadora": "Instituto Tupy",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ituporanga-sc-abre-tres-novos-editais-para-diversos-cargos"
         }
       ]
     },
@@ -6941,7 +7230,7 @@
           ],
           "data_inscricao_inicio": "2026-12-01",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "INDEC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jaboticabal-sp-abre-concurso-com-salarios-de-ate-8513-na-educacao"
         }
       ]
@@ -6967,7 +7256,7 @@
           ],
           "data_inscricao_inicio": "2026-12-11",
           "data_inscricao_limite": "2027-01-02",
-          "organizadora": "Instituto Pensato",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/hospital-sao-francisco-de-assis-sp-abre-selecao-para-programas-de-residencia-medica-com-7-vagas"
         },
         {
@@ -6983,35 +7272,39 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-01-27",
-          "organizadora": "Instituto Pensato",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/hospital-sao-francisco-de-assis-sp-abre-vagas-para-residencia-em-medicina-intensiva"
         }
       ]
     },
     {
-      "id": "cidade:4208708",
+      "id": "cidade:3134905",
       "tipo": "cidade",
-      "nome": "Jacinto Machado",
-      "uf": "SC",
-      "lat": -28.9992,
-      "lng": -49.7626,
+      "nome": "Jacutinga",
+      "uf": "MG",
+      "lat": -22.2883,
+      "lng": -46.6142,
       "concursos": [
         {
-          "id": 297836,
-          "concurso": "Prefeitura de Jacinto Machado",
-          "vagas": 39,
-          "cargos": [],
-          "salario_max": 16707.51,
+          "id": 296202,
+          "concurso": "Câmara de Jacutinga",
+          "vagas": 4,
+          "cargos": [
+            "Auxiliar de Serviços Gerais",
+            "Auxiliar de Secretaria",
+            "Contador Geral"
+          ],
+          "salario_max": 8054.31,
           "escolaridade": [
             "Fundamental",
             "Médio",
             "Técnico",
             "Superior"
           ],
-          "data_inscricao_inicio": "2026-12-14",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": "Legalle Concursos",
-          "link": "https://www.pciconcursos.com.br/noticias/jacinto-machado-sc-suspende-parcialmente-processos-seletivos-39-vagas-permanecem-disponiveis"
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-02-04",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/camara-de-jacutinga-mg-abre-concurso-publico-com-salarios-de-ate-8054"
         }
       ]
     },
@@ -7141,7 +7434,7 @@
           ],
           "data_inscricao_inicio": "2026-11-16",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "VUNESP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jandira-sp-abre-quatro-concursos-com-1380-vagas-e-salarios-de-ate-12-mil"
         }
       ]
@@ -7168,7 +7461,7 @@
           ],
           "data_inscricao_inicio": "2026-12-17",
           "data_inscricao_limite": "2027-01-10",
-          "organizadora": "Legalle Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jaquirana-rs-abre-concurso-com-66-vagas-e-salarios-de-ate-11023"
         }
       ]
@@ -7195,7 +7488,7 @@
           ],
           "data_inscricao_inicio": "2026-12-09",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "Seletar",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jardim-do-serido-rn-abre-processo-seletivo-com-25-vagas-e-cadastro-de-reserva"
         }
       ]
@@ -7246,7 +7539,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-02-03",
-          "organizadora": "Unioeste",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jesuitas-pr-abre-concurso-publico-com-34-vagas-e-salarios-de-ate-15574"
         }
       ]
@@ -7324,7 +7617,7 @@
           ],
           "data_inscricao_inicio": "2026-12-04",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "IGEDUC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jucurutu-rn-abre-concurso-com-144-vagas-e-salarios-de-ate-4867"
         }
       ]
@@ -7386,6 +7679,22 @@
           "link": "https://www.pciconcursos.com.br/noticias/ufjf-mg-abre-processo-seletivo-para-professor-substituto-na-area-de-ensino-de-biologia"
         },
         {
+          "id": 298299,
+          "concurso": "UFJF - Universidade Federal de Juiz de Fora",
+          "vagas": 2,
+          "cargos": [
+            "professor substituto"
+          ],
+          "salario_max": 5949.08,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-12",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/ufjf-mg-abre-processos-seletivos-para-professor-substituto-com-salarios-de-ate-5949"
+        },
+        {
           "id": 298243,
           "concurso": "UFJF - Universidade Federal de Juiz de Fora",
           "vagas": 500,
@@ -7409,7 +7718,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-02-04",
-          "organizadora": "Instituto ACCESS",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/if-sudeste-mg-mg-abre-concurso-publico-com-28-vagas-para-tecnicos-e-analistas"
         }
       ]
@@ -7436,7 +7745,7 @@
           ],
           "data_inscricao_inicio": "2026-12-07",
           "data_inscricao_limite": "2027-01-08",
-          "organizadora": "FACET Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jurema-pe-abre-concurso-publico-com-113-vagas-em-diversos-cargos"
         }
       ]
@@ -7462,7 +7771,7 @@
           ],
           "data_inscricao_inicio": "2026-12-14",
           "data_inscricao_limite": "2026-12-29",
-          "organizadora": "INEPAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-juruaia-mg-abre-processo-seletivo-com-vagas-para-educacao-especial"
         }
       ]
@@ -7486,7 +7795,7 @@
           ],
           "data_inscricao_inicio": "2026-09-18",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": "Marinha do Brasil",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-ms-abre-17-vagas-e-cadastro-reserva-para-oficiais-temporarios-em-ladario"
         },
         {
@@ -7529,7 +7838,7 @@
           ],
           "data_inscricao_inicio": "2026-12-07",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "IBAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/municipio-de-lages-sc-abre-processo-seletivo-com-salarios-de-ate-21487"
         }
       ]
@@ -7581,7 +7890,7 @@
           ],
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2027-01-17",
-          "organizadora": "Fundação FAFIPA",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lajeado-grande-sc-abre-concurso-com-17-vagas-e-salarios-de-ate-8770"
         }
       ]
@@ -7607,7 +7916,7 @@
           ],
           "data_inscricao_inicio": "2026-11-30",
           "data_inscricao_limite": "2026-12-29",
-          "organizadora": "IBGP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-lajinha-mg-abre-concurso-publico-para-o-cargo-de-controlador-interno"
         }
       ]
@@ -7632,7 +7941,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-01-10",
-          "organizadora": "Instituto Vicente Nelson",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-landri-sales-pi-retifica-concurso-com-54-vagas-para-a-educacao"
         }
       ]
@@ -7683,7 +7992,7 @@
           ],
           "data_inscricao_inicio": "2026-12-09",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "INDEC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lavrinhas-sp-abre-processo-seletivo-para-niveis-medio-e-superior"
         }
       ]
@@ -7805,7 +8114,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-02-03",
-          "organizadora": "INDEPAC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/conisca-sp-abre-selecao-publica-com-25-vagas-para-niveis-fundamental-medio-tecnico-e-superior"
         }
       ]
@@ -7832,7 +8141,7 @@
           ],
           "data_inscricao_inicio": "2026-12-27",
           "data_inscricao_limite": "2027-01-03",
-          "organizadora": "Fundação HUTec",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/hutec-pr-abre-processo-seletivo-para-cadastro-de-reserva-em-londrina"
         }
       ]
@@ -7859,35 +8168,8 @@
           ],
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2027-01-20",
-          "organizadora": "Instituto Selecon",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lucas-do-rio-verde-mt-abre-concurso-para-diversas-areas"
-        }
-      ]
-    },
-    {
-      "id": "cidade:3138674",
-      "tipo": "cidade",
-      "nome": "Luisburgo",
-      "uf": "MG",
-      "lat": -20.4389,
-      "lng": -42.1017,
-      "concursos": [
-        {
-          "id": 297752,
-          "concurso": "Prefeitura de Luisburgo",
-          "vagas": 111,
-          "cargos": [],
-          "salario_max": 5010.16,
-          "escolaridade": [
-            "Fundamental",
-            "Médio",
-            "Técnico",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-21",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": "Instituto IBEPP",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luisburgo-mg-reabre-processo-seletivo-com-111-vagas-e-salarios-de-ate-5010"
         }
       ]
     },
@@ -7913,7 +8195,7 @@
           ],
           "data_inscricao_inicio": "2026-12-10",
           "data_inscricao_limite": "2027-01-06",
-          "organizadora": "COTEC/FADENOR",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-luislandia-mg-abre-concurso-publico-com-vagas-em-diversas-areas"
         }
       ]
@@ -8099,7 +8381,7 @@
           ],
           "data_inscricao_inicio": "2026-12-08",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "FURB",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-major-gercino-sc-abre-concurso-publico-com-salarios-de-ate-5000"
         }
       ]
@@ -8235,7 +8517,7 @@
           ],
           "data_inscricao_inicio": "2026-11-17",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "Fadesp",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-maraba-pa-abre-concurso-publico-para-guarda-municipal"
         },
         {
@@ -8278,7 +8560,7 @@
           ],
           "data_inscricao_inicio": "2026-12-17",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "Instituto Legalle",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-maracaja-sc-abre-processo-seletivo-com-29-vagas-e-salarios-de-ate-9807"
         }
       ]
@@ -8306,6 +8588,32 @@
           "data_inscricao_limite": "2027-01-06",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-maravilha-sc-abre-processo-seletivo-para-agente-comunitario-de-saude"
+        }
+      ]
+    },
+    {
+      "id": "cidade:3302700",
+      "tipo": "cidade",
+      "nome": "Maricá",
+      "uf": "RJ",
+      "lat": -22.9201,
+      "lng": -42.8209,
+      "concursos": [
+        {
+          "id": 298588,
+          "concurso": "Secretaria Municipal de Saúde de Maricá",
+          "vagas": 16,
+          "cargos": [
+            "Residente"
+          ],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2026-12-31",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-marica-rj-abre-16-vagas-para-residencia-medica"
         }
       ]
     },
@@ -8447,7 +8755,7 @@
           ],
           "data_inscricao_inicio": "2026-10-26",
           "data_inscricao_limite": "2027-01-08",
-          "organizadora": "Instituto DOM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-matos-costa-sc-abre-concurso-publico-com-salarios-de-ate-4209"
         }
       ]
@@ -8473,7 +8781,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "INEPAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mendonca-sp-abre-processo-seletivo-para-diversos-cargos-e-cadastro-reserva"
         }
       ]
@@ -8499,7 +8807,7 @@
           ],
           "data_inscricao_inicio": "2026-12-02",
           "data_inscricao_limite": "2027-01-08",
-          "organizadora": "GAMA Consultoria em Gestão Pública",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mesopolis-sp-abre-concurso-publico-com-52-vagas-e-salarios-de-ate-5167"
         }
       ]
@@ -8524,7 +8832,7 @@
           ],
           "data_inscricao_inicio": "2026-11-12",
           "data_inscricao_limite": "2027-01-10",
-          "organizadora": "CONSESP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mirante-do-paranapanema-sp-abre-selecao-para-profissionais-da-educacao"
         }
       ]
@@ -8551,7 +8859,7 @@
           ],
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2027-01-05",
-          "organizadora": "CONSULPAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-monte-alegre-do-sul-sp-abre-selecao-com-15-vagas-para-professores"
         }
       ]
@@ -8577,7 +8885,7 @@
           ],
           "data_inscricao_inicio": "2026-12-02",
           "data_inscricao_limite": "2027-01-25",
-          "organizadora": "IGECS",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-monte-mor-sp-abre-concurso-com-20-vagas-para-guarda-civil-municipal"
         }
       ]
@@ -8590,6 +8898,25 @@
       "lat": -16.7306,
       "lng": -43.8708,
       "concursos": [
+        {
+          "id": 298587,
+          "concurso": "Fundação de Saúde Dilson de Quadros Godinho",
+          "vagas": 8,
+          "cargos": [
+            "Residência Médica: Clínica Médica",
+            "Medicina Intensiva",
+            "Cardiologia",
+            "Cirurgia do Aparelho Digestivo"
+          ],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-11",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/fundacao-de-saude-dilson-de-quadros-godinho-mg-abre-selecao-para-residencia-medica-em-diversas-especialidades"
+        },
         {
           "id": 298120,
           "concurso": "UFMG - Universidade Federal de Minas Gerais",
@@ -8645,8 +8972,34 @@
           ],
           "data_inscricao_inicio": "2026-12-08",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "CONSULPAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-moreilandia-pe-abre-concursos-com-vagas-em-diversas-areas"
+        }
+      ]
+    },
+    {
+      "id": "cidade:2308906",
+      "tipo": "cidade",
+      "nome": "Morrinhos",
+      "uf": "CE",
+      "lat": -3.2286,
+      "lng": -40.1261,
+      "concursos": [
+        {
+          "id": 298411,
+          "concurso": "Câmara de Morrinhos",
+          "vagas": 16,
+          "cargos": [],
+          "salario_max": 3900,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Técnico"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-08",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/camara-de-morrinhos-ce-abre-concurso-publico-com-16-vagas-e-salarios-de-ate-3900"
         }
       ]
     },
@@ -8671,7 +9024,7 @@
           ],
           "data_inscricao_inicio": "2026-12-07",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "CONSULPAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mucambo-ce-abre-concurso-publico-com-48-vagas-para-a-educacao"
         },
         {
@@ -8687,7 +9040,7 @@
           ],
           "data_inscricao_inicio": "2026-12-07",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "CONSULPAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mucambo-ce-abre-concurso-publico-com-15-vagas-para-guarda-municipal"
         }
       ]
@@ -8761,7 +9114,7 @@
           ],
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2027-01-13",
-          "organizadora": "Cebraspe",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/defensoria-publica-do-rio-grande-do-norte-rn-abre-concurso-para-defensor-publico-substituto-com-salario-de-32379"
         },
         {
@@ -8803,7 +9156,7 @@
           ],
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2027-01-05",
-          "organizadora": "Aplicativa",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-natividade-da-serra-sp-abre-concurso-para-controlador-interno"
         }
       ]
@@ -8830,7 +9183,7 @@
           ],
           "data_inscricao_inicio": "2026-12-19",
           "data_inscricao_limite": "2027-01-17",
-          "organizadora": "Fênix Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nipoa-sp-abre-concurso-publico-com-salarios-de-ate-5331"
         }
       ]
@@ -8858,6 +9211,22 @@
           "data_inscricao_limite": "2027-01-12",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/uff-rj-abre-processo-seletivo-para-professor-substituto-de-libras"
+        },
+        {
+          "id": 297995,
+          "concurso": "UFF - Universidade Federal Fluminense",
+          "vagas": 1,
+          "cargos": [
+            "Professor substituto"
+          ],
+          "salario_max": 6157.29,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-13",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/uff-rj-abre-processo-seletivo-para-docente-na-area-de-saude-coletiva-em-niteroi"
         },
         {
           "id": 297800,
@@ -8947,6 +9316,35 @@
       ]
     },
     {
+      "id": "cidade:3533304",
+      "tipo": "cidade",
+      "nome": "Nova Luzitânia",
+      "uf": "SP",
+      "lat": -20.8565,
+      "lng": -50.2632,
+      "concursos": [
+        {
+          "id": 298436,
+          "concurso": "Prefeitura de Nova Luzitânia",
+          "vagas": 0,
+          "cargos": [
+            "Profissional de Apoio Escolar",
+            "Professor de Educação Básica I"
+          ],
+          "salario_max": 1750,
+          "escolaridade": [
+            "Médio",
+            "Técnico",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2026-12-30",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-luzitania-sp-abre-processo-seletivo-para-cargos-na-area-da-educacao"
+        }
+      ]
+    },
+    {
       "id": "cidade:1100338",
       "tipo": "cidade",
       "nome": "Nova Mamoré",
@@ -8967,7 +9365,7 @@
           ],
           "data_inscricao_inicio": "2026-12-14",
           "data_inscricao_limite": "2027-01-21",
-          "organizadora": "IBGP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-nova-mamore-ro-prorrogam-inscricoes-do-concurso-unificado-com-87-vagas"
         }
       ]
@@ -8993,7 +9391,7 @@
           ],
           "data_inscricao_inicio": "2026-11-30",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "MB Gestão Pública",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-nova-modica-mg-abre-concurso-publico-para-ouvidor"
         }
       ]
@@ -9074,7 +9472,7 @@
           ],
           "data_inscricao_inicio": "2026-12-02",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "IBGP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-novo-sao-joaquim-mt-abre-concurso-com-salarios-de-ate-11979"
         }
       ]
@@ -9127,7 +9525,7 @@
           ],
           "data_inscricao_inicio": "2026-12-02",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "Avança SP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-osasco-sp-abre-concurso-com-salarios-de-ate-14060"
         },
         {
@@ -9144,7 +9542,7 @@
           ],
           "data_inscricao_inicio": "2026-12-09",
           "data_inscricao_limite": "2027-01-18",
-          "organizadora": "VUNESP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-osasco-sp-abre-concurso-com-107-vagas-e-salarios-de-ate-8856"
         }
       ]
@@ -9171,7 +9569,7 @@
           ],
           "data_inscricao_inicio": "2026-12-09",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "CIEE-RS",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-osorio-rs-abre-selecao-para-cadastro-reserva-de-estagiarios-de-niveis-tecnico-e-superior"
         }
       ]
@@ -9197,7 +9595,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2026-12-30",
-          "organizadora": "IBGP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ouro-branco-mg-abre-selecao-com-72-vagas-e-cadastro-reserva-em-diversas-areas"
         },
         {
@@ -9214,7 +9612,7 @@
           "data_inscricao_inicio": "2026-12-09",
           "data_inscricao_limite": "2027-01-22",
           "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/ifmg-mg-abre-selecao-para-professor-substituto-com-salario-de-ate-12536"
+          "link": "https://www.pciconcursos.com.br/noticias/ifmg-mg-retifica-selecao-para-professor-substituto-de-metalurgia"
         }
       ]
     },
@@ -9226,22 +9624,6 @@
       "lat": -20.3854,
       "lng": -43.5036,
       "concursos": [
-        {
-          "id": 297988,
-          "concurso": "UFOP - Universidade Federal de Ouro Preto",
-          "vagas": 1,
-          "cargos": [
-            "Professor substituto"
-          ],
-          "salario_max": 8340.33,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-18",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/ufop-mg-abre-selecao-para-professor-substituto-de-engenharia-eletrica"
-        },
         {
           "id": 297186,
           "concurso": "UFOP - Universidade Federal de Ouro Preto",
@@ -9313,7 +9695,7 @@
           ],
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "GL Consultoria",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ouro-verde-sp-abre-concurso-publico-para-cadastro-reserva-em-diversas-areas"
         },
         {
@@ -9328,7 +9710,7 @@
           ],
           "data_inscricao_inicio": "2026-12-11",
           "data_inscricao_limite": "2026-12-30",
-          "organizadora": "VALESPE Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ouro-verde-sp-abre-processo-seletivo-para-cadastro-de-reserva-na-area-da-educacao"
         }
       ]
@@ -9355,7 +9737,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2027-01-08",
-          "organizadora": "Instituto Unicampo",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paicandu-pr-abre-concurso-publico-com-salarios-de-ate-7643"
         }
       ]
@@ -9381,34 +9763,7 @@
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2027-01-20",
           "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmeira-pr-anuncia-selecao-com-salarios-de-ate-5159-para-assistencia-social"
-        }
-      ]
-    },
-    {
-      "id": "cidade:4117800",
-      "tipo": "cidade",
-      "nome": "Palmital",
-      "uf": "PR",
-      "lat": -24.8859,
-      "lng": -52.2119,
-      "concursos": [
-        {
-          "id": 296798,
-          "concurso": "Prefeitura de Palmital",
-          "vagas": 126,
-          "cargos": [],
-          "salario_max": 22836.51,
-          "escolaridade": [
-            "Fundamental",
-            "Médio",
-            "Técnico",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-11-25",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": "FAU - Fundação de Apoio ao Desenvolvimento da UNICENTRO",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmital-pr-abre-concurso-publico-com-salarios-de-ate-22836"
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmeira-pr-retifica-selecao-da-assistencia-social"
         }
       ]
     },
@@ -9431,8 +9786,35 @@
           ],
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "Legalle Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/cimvap-pr-abre-processo-seletivo-com-salarios-de-ate-5340-e-inscricoes-gratuitas"
+        }
+      ]
+    },
+    {
+      "id": "cidade:3147204",
+      "tipo": "cidade",
+      "nome": "Paraguaçu",
+      "uf": "MG",
+      "lat": -21.5479,
+      "lng": -45.737,
+      "concursos": [
+        {
+          "id": 295750,
+          "concurso": "Prefeitura de Paraguaçu",
+          "vagas": 100,
+          "cargos": [],
+          "salario_max": 20128.27,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Técnico",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-27",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paraguacu-mg-abre-concurso-publico-com-salarios-de-ate-20128"
         }
       ]
     },
@@ -9458,7 +9840,7 @@
           ],
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2026-12-29",
-          "organizadora": "GL Consultoria",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paraiso-sp-retifica-concurso-com-53-vagas-e-salarios-de-ate-13-9-mil"
         }
       ]
@@ -9512,7 +9894,7 @@
           ],
           "data_inscricao_inicio": "2026-12-06",
           "data_inscricao_limite": "2027-01-06",
-          "organizadora": "FAFIPA",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-paranagua-pr-abre-concurso-publico-com-20-vagas-efetivas"
         }
       ]
@@ -9540,6 +9922,20 @@
           "data_inscricao_limite": "2026-12-28",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paranaiba-ms-abre-selecao-para-profissionais-da-educacao-com-salarios-de-ate-4813"
+        },
+        {
+          "id": 298371,
+          "concurso": "SEMMA - Secretaria Municipal de Meio Ambiente de Paranaíba",
+          "vagas": 7,
+          "cargos": [],
+          "salario_max": 1719.25,
+          "escolaridade": [
+            "Fundamental"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2026-12-29",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paranaiba-ms-abre-vagas-para-niveis-elementares-na-area-de-meio-ambiente"
         }
       ]
     },
@@ -9565,7 +9961,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-01-21",
-          "organizadora": "FGV",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-parintins-am-abre-concurso-com-301-vagas-imediatas-e-cadastro-reserva"
         }
       ]
@@ -9607,7 +10003,7 @@
           ],
           "data_inscricao_inicio": "2026-11-30",
           "data_inscricao_limite": "2027-03-01",
-          "organizadora": "Instituto Igeduc",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-parnaiba-pi-abre-concurso-publico-para-guarda-civil-municipal-com-100-vagas"
         }
       ]
@@ -9666,6 +10062,35 @@
       ]
     },
     {
+      "id": "cidade:4314100",
+      "tipo": "cidade",
+      "nome": "Passo Fundo",
+      "uf": "RS",
+      "lat": -28.2516,
+      "lng": -52.3956,
+      "concursos": [
+        {
+          "id": 298108,
+          "concurso": "Prefeitura de Passo Fundo",
+          "vagas": 3,
+          "cargos": [
+            "Médico especialista",
+            "Médico",
+            "Auxiliar em Saúde Bucal"
+          ],
+          "salario_max": 17937.33,
+          "escolaridade": [
+            "Técnico",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-05",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-passo-fundo-rs-abre-selecao-para-profissionais-de-saude-com-salarios-de-ate-17937"
+        }
+      ]
+    },
+    {
       "id": "cidade:3147956",
       "tipo": "cidade",
       "nome": "Patis",
@@ -9687,7 +10112,7 @@
           ],
           "data_inscricao_inicio": "2026-12-18",
           "data_inscricao_limite": "2027-01-15",
-          "organizadora": "COTEC - FADENOR",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-patis-mg-abre-concurso-com-salarios-de-ate-13500"
         }
       ]
@@ -9714,7 +10139,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2027-01-10",
-          "organizadora": "CONSESP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/faepu-mg-abre-processo-seletivo-para-o-hospital-regional-antonio-dias-em-patos-de-minas"
         }
       ]
@@ -9766,7 +10191,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2027-01-03",
-          "organizadora": "Instituto Omni",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-peabiru-pr-reabre-inscricoes-do-processo-seletivo-para-professor"
         }
       ]
@@ -9792,7 +10217,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-01-05",
-          "organizadora": "INDEPAC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pedra-bela-sp-abre-processo-seletivo-com-20-vagas-temporarias"
         }
       ]
@@ -9925,7 +10350,7 @@
           ],
           "data_inscricao_inicio": "2026-12-17",
           "data_inscricao_limite": "2027-01-13",
-          "organizadora": "GL Consultoria",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-penapolis-sp-abre-concurso-publico-com-36-vagas-e-salarios-de-ate-3955"
         },
         {
@@ -9943,6 +10368,32 @@
           "data_inscricao_limite": "2027-01-18",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/funepe-sp-abre-selecao-para-auxiliar-de-manutencao-com-inscricoes-gratuitas"
+        }
+      ]
+    },
+    {
+      "id": "cidade:2409902",
+      "tipo": "cidade",
+      "nome": "Pendências",
+      "uf": "RN",
+      "lat": -5.2564,
+      "lng": -36.7194,
+      "concursos": [
+        {
+          "id": 298488,
+          "concurso": "Câmara de Pendências",
+          "vagas": 11,
+          "cargos": [],
+          "salario_max": 3500,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-31",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/camara-de-pendencias-rn-abre-concurso-publico-com-11-vagas-imediatas-e-cadastro-de-reserva"
         }
       ]
     },
@@ -9965,7 +10416,7 @@
           ],
           "data_inscricao_inicio": "2026-12-07",
           "data_inscricao_limite": "2027-01-06",
-          "organizadora": "Instituto Select",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pereiras-sp-abre-processo-seletivo-para-profissionais-de-nivel-superior-com-salarios-de-ate-4046"
         }
       ]
@@ -9992,7 +10443,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2027-01-10",
-          "organizadora": "IGEDUC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/secretaria-de-educacao-de-petrolandia-pe-abre-selecao-para-professores-com-150-vagas"
         }
       ]
@@ -10037,7 +10488,7 @@
           ],
           "data_inscricao_inicio": "2026-12-08",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": "IDECAN",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-petrolina-pe-abre-concurso-com-17-vagas-e-salarios-de-ate-8561"
         }
       ]
@@ -10064,33 +10515,34 @@
           ],
           "data_inscricao_inicio": "2026-12-02",
           "data_inscricao_limite": "2026-12-29",
-          "organizadora": "GL Consultoria",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piacatu-sp-abre-concurso-publico-com-vagas-em-todos-os-niveis-de-escolaridade"
         }
       ]
     },
     {
-      "id": "cidade:2511400",
+      "id": "cidade:2511301",
       "tipo": "cidade",
-      "nome": "Picuí",
+      "nome": "Piancó",
       "uf": "PB",
-      "lat": -6.5088,
-      "lng": -36.3512,
+      "lat": -7.1988,
+      "lng": -37.9286,
       "concursos": [
         {
-          "id": 296586,
-          "concurso": "Câmara de Picuí",
-          "vagas": 7,
-          "cargos": [],
-          "salario_max": 3900,
-          "escolaridade": [
-            "Fundamental",
-            "Médio"
+          "id": 298589,
+          "concurso": "Secretaria Municipal de Saúde de Piancó",
+          "vagas": 15,
+          "cargos": [
+            "Residência Médica"
           ],
-          "data_inscricao_inicio": "2026-11-23",
-          "data_inscricao_limite": "2026-12-27",
+          "salario_max": 10000,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-22",
+          "data_inscricao_limite": "2027-01-08",
           "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/camara-de-picui-pb-abre-concurso-publico-com-salarios-de-ate-3900"
+          "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-pianco-pb-abre-15-vagas-para-residencia-medica"
         }
       ]
     },
@@ -10114,7 +10566,7 @@
           ],
           "data_inscricao_inicio": "2026-11-26",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "Aplicativa",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pilar-do-sul-sp-abre-concurso-publico-com-salarios-de-ate-6593"
         },
         {
@@ -10130,7 +10582,7 @@
           ],
           "data_inscricao_inicio": "2026-11-26",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "Aplicativa",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pilar-do-sul-sp-abre-vaga-para-guarda-civil-municipal-feminina"
         }
       ]
@@ -10157,7 +10609,7 @@
           ],
           "data_inscricao_inicio": "2026-12-07",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "FAFIPA",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pinhais-pr-abre-tres-novos-concursos-publicos-com-salarios-iniciais-de-ate-21-mil"
         }
       ]
@@ -10183,7 +10635,7 @@
           ],
           "data_inscricao_inicio": "2026-11-27",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "Instituto OMNI",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-pinhao-pr-abre-concurso-publico-com-salarios-de-ate-7785"
         }
       ]
@@ -10265,7 +10717,7 @@
           ],
           "data_inscricao_inicio": "2026-12-18",
           "data_inscricao_limite": "2027-01-18",
-          "organizadora": "FUNATEC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piracuruca-pi-abre-selecao-com-250-vagas-para-cuidador-escolar"
         }
       ]
@@ -10322,7 +10774,7 @@
           ],
           "data_inscricao_inicio": "2026-12-07",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "GL Consultoria",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pirangi-sp-abre-concurso-com-22-vagas-e-salarios-de-ate-8623"
         }
       ]
@@ -10349,7 +10801,7 @@
           ],
           "data_inscricao_inicio": "2026-11-27",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "Instituto Univida",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piraquara-pr-abre-concurso-com-50-vagas-para-professores"
         }
       ]
@@ -10402,7 +10854,7 @@
           ],
           "data_inscricao_inicio": "2026-12-14",
           "data_inscricao_limite": "2026-12-29",
-          "organizadora": "Instituto Objetiva",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piratini-rs-abre-concurso-publico-com-remuneracoes-de-ate-7462"
         }
       ]
@@ -10437,6 +10889,83 @@
       ]
     },
     {
+      "id": "cidade:2512101",
+      "tipo": "cidade",
+      "nome": "Pombal",
+      "uf": "PB",
+      "lat": -6.7712,
+      "lng": -37.7986,
+      "concursos": [
+        {
+          "id": 298099,
+          "concurso": "UFCG - Universidade Federal de Campina Grande",
+          "vagas": 1,
+          "cargos": [
+            "Professor substituto"
+          ],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-11",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/ufcg-pb-abre-processo-seletivo-para-professor-substituto-em-pombal"
+        }
+      ]
+    },
+    {
+      "id": "cidade:3540002",
+      "tipo": "cidade",
+      "nome": "Pompéia",
+      "uf": "SP",
+      "lat": -22.1106,
+      "lng": -50.1771,
+      "concursos": [
+        {
+          "id": 298499,
+          "concurso": "Prefeitura de Pompéia",
+          "vagas": 0,
+          "cargos": [],
+          "salario_max": 3918.88,
+          "escolaridade": [
+            "Médio",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-07",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pompeia-sp-abre-processo-seletivo-para-profissionais-da-educacao"
+        }
+      ]
+    },
+    {
+      "id": "cidade:4119905",
+      "tipo": "cidade",
+      "nome": "Ponta Grossa",
+      "uf": "PR",
+      "lat": -25.0964,
+      "lng": -50.1722,
+      "concursos": [
+        {
+          "id": 298396,
+          "concurso": "UTFPR - Universidade Tecnológica Federal do Paraná",
+          "vagas": 2,
+          "cargos": [
+            "Professor do Magistério Federal Substituto"
+          ],
+          "salario_max": 8340.33,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-02-04",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/utfpr-pr-abre-processo-seletivo-para-professores-substitutos-de-engenharia-e-matematica"
+        }
+      ]
+    },
+    {
       "id": "cidade:4213302",
       "tipo": "cidade",
       "nome": "Ponte Alta",
@@ -10457,7 +10986,7 @@
           ],
           "data_inscricao_inicio": "2026-12-18",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "SC Treinamentos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ponte-alta-sc-abre-processo-seletivo-para-professores-com-salarios-de-3842"
         }
       ]
@@ -10484,7 +11013,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-01-20",
-          "organizadora": "W2 Consultores",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ponte-branca-mt-abre-concurso-com-41-vagas-e-cadastro-reserva"
         }
       ]
@@ -10540,7 +11069,7 @@
           ],
           "data_inscricao_inicio": "2026-11-30",
           "data_inscricao_limite": "2026-12-31",
-          "organizadora": "Instituto DOM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ponte-serrada-sc-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-20142"
         }
       ]
@@ -10582,7 +11111,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": "FAURGS",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/telessauders-rs-abre-processo-seletivo-para-assistente-de-gestao-de-pessoas-em-porto-alegre"
         }
       ]
@@ -10608,7 +11137,7 @@
           ],
           "data_inscricao_inicio": "2026-12-05",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "FURB",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-porto-belo-sc-abre-selecoes-na-educacao-com-salarios-de-ate-7746"
         }
       ]
@@ -10634,8 +11163,24 @@
           ],
           "data_inscricao_inicio": "2026-12-17",
           "data_inscricao_limite": "2027-01-03",
-          "organizadora": "CONSESP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/ciop-sp-abre-concurso-publico-com-40-vagas-de-nivel-medio-em-presidente-prudente"
+        },
+        {
+          "id": 298308,
+          "concurso": "Unesp - Universidade Estadual Paulista",
+          "vagas": 1,
+          "cargos": [
+            "Professor substituto"
+          ],
+          "salario_max": 3511.9,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-11",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concurso-para-professor-substituto-em-presidente-prudente"
         },
         {
           "id": 297395,
@@ -10679,7 +11224,7 @@
           ],
           "data_inscricao_inicio": "2026-12-14",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "GL Consultoria",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/cirsop-sp-abre-concurso-publico-com-salarios-de-ate-9000-000"
         }
       ]
@@ -10709,7 +11254,7 @@
           ],
           "data_inscricao_inicio": "2026-12-11",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": "AMEOSC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-princesa-sc-abre-processo-seletivo-para-cadastro-reserva-em-diversos-cargos"
         }
       ]
@@ -10735,7 +11280,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-01-10",
-          "organizadora": "Concepção Consultoria",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/sebrae-se-abre-selecao-para-bolsistas-com-remuneracao-de-5000"
         }
       ]
@@ -10789,7 +11334,7 @@
           ],
           "data_inscricao_inicio": "2026-12-11",
           "data_inscricao_limite": "2027-01-10",
-          "organizadora": "UPA",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-quiterianopolis-ce-abre-concurso-publico-para-diversos-cargos"
         }
       ]
@@ -10815,7 +11360,7 @@
           ],
           "data_inscricao_inicio": "2026-11-27",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "IGEDUC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/pge-pe-abre-processo-seletivo-para-estagio-em-direito-com-26-vagas"
         },
         {
@@ -10830,7 +11375,7 @@
           ],
           "data_inscricao_inicio": "2026-12-08",
           "data_inscricao_limite": "2027-01-19",
-          "organizadora": "Instituto Quadrix",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/crc-pe-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior-em-recife"
         }
       ]
@@ -10883,7 +11428,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-01-21",
-          "organizadora": "JCM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-resende-costa-mg-abre-concurso-publico-para-continuo-e-motorista"
         }
       ]
@@ -10909,7 +11454,7 @@
           ],
           "data_inscricao_inicio": "2026-12-24",
           "data_inscricao_limite": "2027-01-08",
-          "organizadora": "W2 Consultores",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-reserva-do-cabacal-mt-abre-processo-seletivo-para-professor-de-pedagogia"
         }
       ]
@@ -10936,7 +11481,7 @@
           ],
           "data_inscricao_inicio": "2026-12-24",
           "data_inscricao_limite": "2027-01-10",
-          "organizadora": "Instituto ISET",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-riachao-das-neves-ba-abre-selecao-para-9-vagas-e-cadastro-de-reserva"
         }
       ]
@@ -10967,33 +11512,6 @@
       ]
     },
     {
-      "id": "cidade:3543105",
-      "tipo": "cidade",
-      "nome": "Ribeirão Corrente",
-      "uf": "SP",
-      "lat": -20.4584,
-      "lng": -47.5893,
-      "concursos": [
-        {
-          "id": 296847,
-          "concurso": "Prefeitura de Ribeirão Corrente",
-          "vagas": 0,
-          "cargos": [],
-          "salario_max": 5798.33,
-          "escolaridade": [
-            "Fundamental",
-            "Médio",
-            "Técnico",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-11-19",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": "CONSESP",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ribeirao-corrente-sp-abre-processo-seletivo-para-diversos-cargos"
-        }
-      ]
-    },
-    {
       "id": "cidade:3543402",
       "tipo": "cidade",
       "nome": "Ribeirão Preto",
@@ -11001,6 +11519,22 @@
       "lat": -21.1767,
       "lng": -47.8065,
       "concursos": [
+        {
+          "id": 298585,
+          "concurso": "EEFERP - Escola de Educação Física e Esporte de Ribeirão Preto da Universidade de São Paulo",
+          "vagas": 1,
+          "cargos": [
+            "Professor Titular"
+          ],
+          "salario_max": 25261.98,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-08-24",
+          "data_inscricao_limite": "2027-02-19",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/usp-sp-abre-concurso-publico-para-professor-titular-na-eeferp-ribeirao-preto"
+        },
         {
           "id": 295904,
           "concurso": "USP - Universidade de São Paulo",
@@ -11014,7 +11548,7 @@
           ],
           "data_inscricao_inicio": "2026-10-19",
           "data_inscricao_limite": "2027-04-16",
-          "organizadora": "USP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/usp-abre-concursos-para-professores-na-faculdade-de-economia-administracao-e-contabilidade-de-ribeirao-preto-sp"
         },
         {
@@ -11101,7 +11635,7 @@
           ],
           "data_inscricao_inicio": "2026-12-10",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "Vunesp",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-claro-sp-abre-concurso-com-47-vagas-na-area-da-educacao"
         }
       ]
@@ -11201,7 +11735,7 @@
           ],
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2027-01-12",
-          "organizadora": "Fundação Cesgranrio",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/sepm-rj-abre-concurso-publico-para-o-curso-de-formacao-de-oficiais-da-pmerj"
         },
         {
@@ -11233,7 +11767,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-01-15",
-          "organizadora": "Instituto ACCESS",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/ifrj-retifica-processo-seletivo-com-96-vagas-para-professor-substituto"
         },
         {
@@ -11251,6 +11785,22 @@
           "data_inscricao_limite": "2027-01-20",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/uerj-abre-concurso-publico-para-professor-adjunto-no-instituto-de-medicina-social"
+        },
+        {
+          "id": 298571,
+          "concurso": "UERJ - Universidade do Estado do Rio de Janeiro",
+          "vagas": 1,
+          "cargos": [
+            "Professor Adjunto"
+          ],
+          "salario_max": 7341.48,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-30",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/uerj-rj-abre-concurso-para-professor-adjunto-com-salario-de-7341"
         },
         {
           "id": 298531,
@@ -11476,7 +12026,7 @@
           ],
           "data_inscricao_inicio": "2026-12-10",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "Planejar Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-real-ba-reabre-concurso-com-95-vagas-para-guarda-municipal"
         }
       ]
@@ -11503,7 +12053,7 @@
           ],
           "data_inscricao_inicio": "2026-12-14",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "FAFIPA",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-riqueza-sc-abre-concurso-com-salarios-de-ate-7602"
         },
         {
@@ -11523,7 +12073,7 @@
           ],
           "data_inscricao_inicio": "2026-12-14",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "FAFIPA",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-riqueza-sc-abre-processos-seletivos-para-educacao-e-saude"
         }
       ]
@@ -11551,6 +12101,32 @@
           "data_inscricao_limite": "2027-01-06",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rodeio-sc-abre-processo-seletivo-para-medicos-com-salarios-de-ate-17119"
+        }
+      ]
+    },
+    {
+      "id": "cidade:5107602",
+      "tipo": "cidade",
+      "nome": "Rondonópolis",
+      "uf": "MT",
+      "lat": -16.475,
+      "lng": -54.6221,
+      "concursos": [
+        {
+          "id": 298214,
+          "concurso": "UFR - Universidade Federal de Rondonópolis",
+          "vagas": 19,
+          "cargos": [
+            "Professor do Magistério Superior"
+          ],
+          "salario_max": 13753.96,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-25",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/ufr-mt-abre-concurso-publico-com-19-vagas-para-professor-do-magisterio-superior"
         }
       ]
     },
@@ -11601,7 +12177,7 @@
           ],
           "data_inscricao_inicio": "2026-12-03",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "Fundação FAFIPA",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/municipio-de-salto-do-lontra-pr-abre-concurso-com-salarios-de-ate-20-8-mil-para-medicos"
         }
       ]
@@ -11628,7 +12204,7 @@
           ],
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": "INDEC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-salto-grande-sp-abre-processo-seletivo-com-12-vagas-e-cadastro-reserva"
         }
       ]
@@ -11678,7 +12254,7 @@
           ],
           "data_inscricao_inicio": "2026-11-23",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "IDCAP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/ogmosa-ba-abre-processo-seletivo-para-50-vagas-de-trabalhador-portuario-avulso-em-salvador-e-aratu"
         },
         {
@@ -11721,7 +12297,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2027-01-23",
-          "organizadora": "ICAP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sambaiba-ma-abre-concurso-com-97-vagas-imediatas-e-cadastro-de-reserva"
         }
       ]
@@ -11746,7 +12322,7 @@
           ],
           "data_inscricao_inicio": "2026-11-30",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "ICAP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-fe-do-araguaia-to-abre-concurso-para-o-saae"
         }
       ]
@@ -11817,7 +12393,7 @@
           ],
           "data_inscricao_inicio": "2026-12-08",
           "data_inscricao_limite": "2027-01-10",
-          "organizadora": "Instituto Educa",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-luzia-pb-abre-concurso-publico-com-168-vagas-em-diversos-niveis"
         }
       ]
@@ -11844,7 +12420,7 @@
           ],
           "data_inscricao_inicio": "2026-12-17",
           "data_inscricao_limite": "2027-01-15",
-          "organizadora": "COTEC FADENOR",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-luzia-mg-abre-concurso-publico-com-salarios-de-ate-8628"
         }
       ]
@@ -11897,7 +12473,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-01-20",
-          "organizadora": "IBGP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-rita-de-jacutinga-mg-abre-concurso-publico-com-63-vagas-e-salarios-de-ate-10207"
         }
       ]
@@ -11924,7 +12500,7 @@
           ],
           "data_inscricao_inicio": "2026-12-09",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "Instituto ACCESS",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-teresa-es-abre-concurso-com-356-vagas-em-diversas-areas"
         }
       ]
@@ -11951,7 +12527,7 @@
           ],
           "data_inscricao_inicio": "2026-12-07",
           "data_inscricao_limite": "2027-01-06",
-          "organizadora": "SC Treinamentos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-terezinha-sc-abre-concurso-e-processo-seletivo-com-57-vagas"
         }
       ]
@@ -12015,7 +12591,7 @@
           ],
           "data_inscricao_inicio": "2026-12-10",
           "data_inscricao_limite": "2027-01-10",
-          "organizadora": "Consesp",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-da-boa-vista-rs-abre-concurso-com-salarios-de-ate-15442"
         }
       ]
@@ -12070,7 +12646,7 @@
           ],
           "data_inscricao_inicio": "2026-12-17",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "Instituto Mais",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-de-parnaiba-sp-abre-concurso-para-medicos-com-14-vagas-e-cadastro-reserva"
         }
       ]
@@ -12097,7 +12673,7 @@
           ],
           "data_inscricao_inicio": "2026-12-04",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "Instituto Objetiva",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-acarau-ce-retifica-concurso-e-selecao-publica-com-158-vagas"
         }
       ]
@@ -12175,7 +12751,7 @@
           ],
           "data_inscricao_inicio": "2026-12-04",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "Instituto Igeduc",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-serido-rn-reabre-concurso-publico-para-odontologo"
         }
       ]
@@ -12202,7 +12778,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2027-01-21",
-          "organizadora": "Elo Assessoria",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-dos-montes-mg-abre-concurso-publico-com-salarios-de-ate-20418"
         }
       ]
@@ -12287,7 +12863,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "IBGP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-antonio-do-leverger-mt-retifica-processo-seletivo-com-120-vagas-e-cadastro-reserva"
         }
       ]
@@ -12333,13 +12909,14 @@
           "cargos": [],
           "salario_max": 3022.73,
           "escolaridade": [
+            "Fundamental",
             "Médio",
             "Técnico",
             "Superior"
           ],
           "data_inscricao_inicio": "2026-12-18",
           "data_inscricao_limite": "2027-01-03",
-          "organizadora": "Instituto ISET",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-estevao-ba-abre-selecao-com-167-vagas-temporarias-via-reda"
         }
       ]
@@ -12366,7 +12943,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-01-09",
-          "organizadora": "IPELL",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santopolis-do-aguapei-sp-abre-concurso-e-processo-seletivo-para-diversos-cargos"
         }
       ]
@@ -12418,7 +12995,7 @@
           ],
           "data_inscricao_inicio": "2026-12-05",
           "data_inscricao_limite": "2026-12-29",
-          "organizadora": "RM Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-bernardino-sc-abre-processo-seletivo-para-diversos-niveis-com-salarios-ate-2744"
         }
       ]
@@ -12443,7 +13020,7 @@
           ],
           "data_inscricao_inicio": "2026-10-30",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "IGEDUC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-caetano-pe-abre-concurso-publico-com-salarios-de-ate-3242"
         }
       ]
@@ -12469,7 +13046,7 @@
           ],
           "data_inscricao_inicio": "2026-12-10",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "Instituto Mais",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/uscs-sp-abre-concurso-publico-para-cadastro-reserva-de-professores-em-diversas-areas-de-graduacao"
         },
         {
@@ -12513,6 +13090,22 @@
           "data_inscricao_limite": "2027-01-18",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/usp-abre-concurso-publico-para-professor-doutor-na-escola-de-engenharia-de-sao-carlos-sp"
+        },
+        {
+          "id": 298569,
+          "concurso": "IFSC - Instituto de Física de São Carlos da Universidade de São Paulo",
+          "vagas": 1,
+          "cargos": [
+            "Professor Titular"
+          ],
+          "salario_max": 25261.98,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-09-04",
+          "data_inscricao_limite": "2027-03-02",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/usp-sp-abre-concurso-para-professor-titular-no-instituto-de-fisica-de-sao-carlos"
         },
         {
           "id": 295598,
@@ -12585,7 +13178,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-01-12",
-          "organizadora": "GL Consultoria",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-francisco-sp-abre-concurso-com-salarios-de-ate-12719"
         }
       ]
@@ -12644,6 +13237,32 @@
       ]
     },
     {
+      "id": "cidade:4318424",
+      "tipo": "cidade",
+      "nome": "São João da Urtiga",
+      "uf": "RS",
+      "lat": -27.8203,
+      "lng": -51.8274,
+      "concursos": [
+        {
+          "id": 298505,
+          "concurso": "Prefeitura de São João da Urtiga",
+          "vagas": 2,
+          "cargos": [
+            "Educador Físico"
+          ],
+          "salario_max": 2599.74,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-08",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-da-urtiga-rs-abre-vagas-para-educador-fisico"
+        }
+      ]
+    },
+    {
       "id": "cidade:3549201",
       "tipo": "cidade",
       "nome": "São João das Duas Pontes",
@@ -12663,7 +13282,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "Fênix Seleção",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-das-duas-pontes-sp-anuncia-selecao-para-professores-enfermeiro-e-auxiliar-de-saude-bucal"
         }
       ]
@@ -12768,7 +13387,7 @@
           ],
           "data_inscricao_inicio": "2026-12-09",
           "data_inscricao_limite": "2027-01-10",
-          "organizadora": "Fundação FAFIPA",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jorge-do-ivai-pr-abre-concurso-publico-com-salarios-de-ate-10314"
         }
       ]
@@ -12794,7 +13413,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "IDEAP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-do-divino-mg-abre-processo-seletivo-com-18-vagas-imediatas"
         }
       ]
@@ -12876,7 +13495,7 @@
           ],
           "data_inscricao_inicio": "2026-11-27",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "Avança SP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/fundhas-sp-abre-concurso-com-20-vagas-e-cadastro-reserva-em-diversas-areas"
         },
         {
@@ -12892,7 +13511,7 @@
           ],
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2027-01-26",
-          "organizadora": "Vunesp",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/ict-unesp-sao-jose-dos-campos-sp-abre-concurso-publico-para-tecnico-em-radiologia"
         }
       ]
@@ -12919,7 +13538,7 @@
           ],
           "data_inscricao_inicio": "2026-12-14",
           "data_inscricao_limite": "2027-02-11",
-          "organizadora": "Instituto AOCP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-pinhais-pr-abre-concurso-com-83-vagas-e-cadastro-reserva"
         }
       ]
@@ -12960,7 +13579,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "Império Assessoria e Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-quatro-marcos-mt-retifica-selecao-com-89-vagas"
         }
       ]
@@ -12987,7 +13606,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-01-22",
-          "organizadora": "IBED",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-juliao-pi-retoma-concurso-publico-com-110-vagas-efetivas"
         }
       ]
@@ -13013,7 +13632,7 @@
           ],
           "data_inscricao_inicio": "2026-11-27",
           "data_inscricao_limite": "2026-12-29",
-          "organizadora": "Legalle Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/fms-de-sao-leopoldo-rs-abre-selecao-com-23-vagas-e-salarios-de-ate-19574"
         }
       ]
@@ -13041,6 +13660,32 @@
           "data_inscricao_limite": "2026-12-28",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/saae-de-sao-lourenco-mg-abre-processo-seletivo-com-salarios-de-4004"
+        }
+      ]
+    },
+    {
+      "id": "cidade:4318804",
+      "tipo": "cidade",
+      "nome": "São Lourenço do Sul",
+      "uf": "RS",
+      "lat": -31.3673,
+      "lng": -51.9795,
+      "concursos": [
+        {
+          "id": 298583,
+          "concurso": "FURG - Universidade Federal do Rio Grande",
+          "vagas": 1,
+          "cargos": [
+            "Professor visitante"
+          ],
+          "salario_max": 22377.72,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-23",
+          "data_inscricao_limite": "2027-01-20",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/furg-rs-abre-processo-seletivo-para-professor-visitante-na-area-de-estudos-literarios"
         }
       ]
     },
@@ -13082,7 +13727,7 @@
           ],
           "data_inscricao_inicio": "2026-12-17",
           "data_inscricao_limite": "2026-12-30",
-          "organizadora": "Fundação Sousândrade",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/semed-de-sao-luis-ma-abre-seletivo-para-banco-de-ate-350-gestores-escolares"
         },
         {
@@ -13102,6 +13747,38 @@
           "link": "https://www.pciconcursos.com.br/noticias/ufma-ma-abre-processo-seletivo-para-professor-visitante-em-programa-de-pos-graduacao"
         },
         {
+          "id": 298581,
+          "concurso": "UFMA - Universidade Federal do Maranhão",
+          "vagas": 1,
+          "cargos": [
+            "Professor Visitante Estrangeiro"
+          ],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-03",
+          "data_inscricao_limite": "2027-01-03",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/ufma-ma-abre-vaga-para-professor-visitante-estrangeiro-em-sao-luis"
+        },
+        {
+          "id": 298582,
+          "concurso": "UFMA - Universidade Federal do Maranhão",
+          "vagas": 1,
+          "cargos": [
+            "Professor visitante"
+          ],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-03",
+          "data_inscricao_limite": "2027-01-03",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/ufma-ma-abre-vaga-para-professor-visitante-em-energia-e-ambiente"
+        },
+        {
           "id": 297613,
           "concurso": "UFMA - Universidade Federal do Maranhão",
           "vagas": 40,
@@ -13116,6 +13793,26 @@
           "data_inscricao_limite": "2027-01-06",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/ufma-ma-abre-concurso-publico-com-40-vagas-para-professores-do-magisterio-superior-na-classe-a"
+        },
+        {
+          "id": 298471,
+          "concurso": "SEAP - Secretaria de Estado de Administração Penitenciária",
+          "vagas": 0,
+          "cargos": [
+            "Técnico Penitenciário",
+            "Especialista Penitenciário",
+            "Auxiliar Penitenciário"
+          ],
+          "salario_max": 3644.68,
+          "escolaridade": [
+            "Médio",
+            "Técnico",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-11",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/seap-ma-abre-12-processos-seletivos-para-cadastro-reserva-em-unidades-prisionais"
         },
         {
           "id": 298541,
@@ -13190,7 +13887,7 @@
           ],
           "data_inscricao_inicio": "2026-12-24",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": "Instituto CPA",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-luiz-do-paraitinga-sp-abre-processo-seletivo-para-professores-de-nivel-superior"
         }
       ]
@@ -13243,7 +13940,7 @@
           ],
           "data_inscricao_inicio": "2026-12-11",
           "data_inscricao_limite": "2027-01-03",
-          "organizadora": "SC Treinamentos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-martinho-sc-abre-processo-seletivo-para-cadastro-de-reserva-em-diversas-areas"
         }
       ]
@@ -13269,7 +13966,7 @@
           ],
           "data_inscricao_inicio": "2026-12-03",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "Avança SP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-arcanjo-sp-abre-selecao-para-fonoaudiologo-com-registro-profissional"
         },
         {
@@ -13286,7 +13983,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2027-01-25",
-          "organizadora": "Avança SP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-arcanjo-sp-abre-concurso-publico-com-14-vagas-e-cadastro-reserva"
         }
       ]
@@ -13300,20 +13997,6 @@
       "lng": -46.579,
       "concursos": [
         {
-          "id": 298194,
-          "concurso": "Hospital Dr. Arnaldo",
-          "vagas": 1,
-          "cargos": [],
-          "salario_max": 4106.09,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-11-17",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": "Instituto Pensato",
-          "link": "https://www.pciconcursos.com.br/noticias/hospital-dr-arnaldo-sp-abre-vaga-para-residencia-medica-em-oncologia-clinica"
-        },
-        {
           "id": 296485,
           "concurso": "HFASP - Hospital de Força Aérea de São Paulo",
           "vagas": 12,
@@ -13324,7 +14007,7 @@
           ],
           "data_inscricao_inicio": "2026-11-09",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "FAUSCS",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/hfasp-sp-abre-selecao-para-residencia-multiprofissional"
         },
         {
@@ -13390,7 +14073,7 @@
           ],
           "data_inscricao_inicio": "2026-12-01",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "FUVEST",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/usp-sp-abre-10-novos-concursos-publicos-para-diversos-cargos"
         },
         {
@@ -13406,7 +14089,7 @@
           ],
           "data_inscricao_inicio": "2026-07-13",
           "data_inscricao_limite": "2027-01-08",
-          "organizadora": "USP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/usp-sp-abre-concurso-publico-para-o-cargo-de-professor-titular-na-area-de-sistemas-de-computacao"
         },
         {
@@ -13421,7 +14104,7 @@
           ],
           "data_inscricao_inicio": "2026-11-26",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": "Instituto Quadrix",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/coren-sp-abre-concurso-com-76-vagas-e-salarios-de-ate-10692"
         },
         {
@@ -13453,7 +14136,7 @@
           ],
           "data_inscricao_inicio": "2026-12-18",
           "data_inscricao_limite": "2027-01-12",
-          "organizadora": "RBO",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/sebrae-sp-abre-selecao-para-advogado-senior-com-salario-de-17263"
         },
         {
@@ -13485,7 +14168,7 @@
           ],
           "data_inscricao_inicio": "2026-07-20",
           "data_inscricao_limite": "2027-01-15",
-          "organizadora": "USP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/usp-abre-concurso-publico-para-o-cargo-de-professor-titular-no-instituto-de-relacoes-internacionais"
         },
         {
@@ -13501,7 +14184,7 @@
           ],
           "data_inscricao_inicio": "2026-10-22",
           "data_inscricao_limite": "2027-01-19",
-          "organizadora": "USP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/usp-abre-concurso-para-professor-doutor-na-faculdade-de-ciencias-farmaceuticas"
         },
         {
@@ -13612,7 +14295,7 @@
           ],
           "data_inscricao_inicio": "2026-11-26",
           "data_inscricao_limite": "2027-02-15",
-          "organizadora": "FGV",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/seduc-sp-concurso-publico-oferece-5000-vagas-para-professores-de-ensino-fundamental-e-medio"
         },
         {
@@ -13726,6 +14409,22 @@
           "data_inscricao_limite": "2027-05-17",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/fmvz-usp-universidade-abre-vaga-para-professor-titular-com-salario-de-25261"
+        },
+        {
+          "id": 298568,
+          "concurso": "USP - Universidade de São Paulo - Faculdade de Saúde Pública",
+          "vagas": 1,
+          "cargos": [
+            "Professor Titular"
+          ],
+          "salario_max": 25261.98,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-11-26",
+          "data_inscricao_limite": "2027-05-25",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/usp-sp-abre-concurso-para-professor-titular-na-faculdade-de-saude-publica"
         },
         {
           "id": 297243,
@@ -13856,22 +14555,6 @@
           "link": "https://www.pciconcursos.com.br/noticias/usp-sp-abre-concurso-para-professor-titular-na-escola-de-comunicacoes-e-artes"
         },
         {
-          "id": 297843,
-          "concurso": "USP - Universidade de São Paulo",
-          "vagas": 1,
-          "cargos": [
-            "Professor Titular"
-          ],
-          "salario_max": 25261.98,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-17",
-          "data_inscricao_limite": "2027-06-14",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/usp-sp-abre-concurso-publico-para-professor-titular-com-salario-de-25261"
-        },
-        {
           "id": 297902,
           "concurso": "USP - Universidade de São Paulo",
           "vagas": 2,
@@ -13932,30 +14615,6 @@
       ]
     },
     {
-      "id": "cidade:3550407",
-      "tipo": "cidade",
-      "nome": "São Pedro",
-      "uf": "SP",
-      "lat": -22.5515,
-      "lng": -47.9138,
-      "concursos": [
-        {
-          "id": 297331,
-          "concurso": "Prefeitura de São Pedro",
-          "vagas": 31,
-          "cargos": [],
-          "salario_max": 3847.5,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-07",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": "Planexcon",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-pedro-sp-abre-selecao-com-31-vagas-para-professores-de-nivel-superior"
-        }
-      ]
-    },
-    {
       "id": "cidade:3163904",
       "tipo": "cidade",
       "nome": "São Pedro da União",
@@ -13977,7 +14636,7 @@
           ],
           "data_inscricao_inicio": "2026-11-28",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "Instituto Aplicativa",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-pedro-da-uniao-mg-abre-concurso-com-salarios-de-ate-17612"
         }
       ]
@@ -14030,7 +14689,7 @@
           ],
           "data_inscricao_inicio": "2026-11-30",
           "data_inscricao_limite": "2026-12-30",
-          "organizadora": "IMESO",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-romao-mg-abre-selecao-para-agentes-de-saude-e-agentes-de-combate-as-endemias"
         }
       ]
@@ -14056,7 +14715,7 @@
           ],
           "data_inscricao_inicio": "2026-12-10",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": "ABCP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-roque-sp-prorroga-inscricoes-de-concurso-publico-para-guarda-civil-municipal"
         }
       ]
@@ -14111,7 +14770,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2027-01-06",
-          "organizadora": "Instituto Félix",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-sebastiao-da-grama-sp-abre-processo-seletivo-na-area-da-educacao"
         }
       ]
@@ -14216,7 +14875,7 @@
           ],
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2027-01-17",
-          "organizadora": "INQC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sapucaia-do-sul-rs-abre-concurso-com-15-vagas-para-guarda-municipal"
         }
       ]
@@ -14242,37 +14901,8 @@
           ],
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2027-01-12",
-          "organizadora": "Unioeste",
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-saudades-sc-abre-concurso-com-salarios-iniciais-de-ate-7414"
-        }
-      ]
-    },
-    {
-      "id": "cidade:4217402",
-      "tipo": "cidade",
-      "nome": "Schroeder",
-      "uf": "SC",
-      "lat": -26.4118,
-      "lng": -49.0758,
-      "concursos": [
-        {
-          "id": 297257,
-          "concurso": "SEMSA - Secretaria Municipal de Saúde",
-          "vagas": 3,
-          "cargos": [
-            "Técnico de Enfermagem",
-            "Enfermeiro",
-            "Médico"
-          ],
-          "salario_max": 22843.97,
-          "escolaridade": [
-            "Técnico",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-18",
-          "data_inscricao_limite": "2026-12-27",
           "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-schroeder-sc-abre-vagas-para-niveis-tecnico-e-superior-na-saude"
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-saudades-sc-abre-concurso-com-salarios-iniciais-de-ate-7414"
         }
       ]
     },
@@ -14298,7 +14928,7 @@
           ],
           "data_inscricao_inicio": "2026-11-19",
           "data_inscricao_limite": "2027-01-18",
-          "organizadora": "FUNDATEC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sede-nova-rs-prorroga-inscricoes-de-concurso-publico-e-processo-seletivo"
         }
       ]
@@ -14323,7 +14953,7 @@
           ],
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2027-01-13",
-          "organizadora": "IDIB",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sena-madureira-ac-abre-selecao-com-532-vagas-para-a-area-da-educacao"
         }
       ]
@@ -14375,7 +15005,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2027-01-08",
-          "organizadora": "Instituto UniFil",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-senges-pr-abre-concurso-publico-para-guarda-civil-municipal-com-salarios-de-5097"
         }
       ]
@@ -14401,7 +15031,7 @@
           ],
           "data_inscricao_inicio": "2026-11-30",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "Ribeiro Amaral",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-senhora-de-oliveira-mg-abre-concurso-para-diversos-cargos"
         }
       ]
@@ -14471,7 +15101,7 @@
           ],
           "data_inscricao_inicio": "2026-12-14",
           "data_inscricao_limite": "2027-01-03",
-          "organizadora": "Instituto Frank Duarte",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-serra-alta-sc-abre-processo-seletivo-para-14-vagas-e-cadastro-reserva"
         }
       ]
@@ -14500,7 +15130,7 @@
           ],
           "data_inscricao_inicio": "2026-12-01",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "Instituto DOM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-serranos-mg-abre-concurso-publico-para-niveis-medio-e-superior"
         }
       ]
@@ -14571,7 +15201,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-01-25",
-          "organizadora": "Avança SP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/sertprev-de-sertaozinho-sp-abre-concurso-publico-com-salarios-de-ate-9240"
         },
         {
@@ -14588,7 +15218,7 @@
           ],
           "data_inscricao_inicio": "2026-12-14",
           "data_inscricao_limite": "2027-02-04",
-          "organizadora": "VUNESP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-sertaozinho-sp-abre-concurso-publico-com-salarios-de-ate-15664"
         }
       ]
@@ -14615,7 +15245,7 @@
           ],
           "data_inscricao_inicio": "2026-12-16",
           "data_inscricao_limite": "2026-12-30",
-          "organizadora": "Aplicativa",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-severinia-sp-abre-processo-seletivo-para-professores-temporarios-em-diversas-areas"
         }
       ]
@@ -14642,7 +15272,7 @@
           ],
           "data_inscricao_inicio": "2026-12-04",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "Instituto Seleção",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sidrolandia-ms-prorroga-inscricoes-para-selecao-de-professores"
         }
       ]
@@ -14671,7 +15301,7 @@
           ],
           "data_inscricao_inicio": "2026-12-09",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "Instituto Consulplan",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-simoes-filho-ba-abre-concurso-com-salarios-de-ate-3844"
         }
       ]
@@ -14786,7 +15416,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2027-01-25",
-          "organizadora": "IDIB",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-solonopole-ce-abre-concurso-com-186-vagas-e-cadastro-reserva"
         },
         {
@@ -14802,7 +15432,7 @@
           ],
           "data_inscricao_inicio": "2026-12-23",
           "data_inscricao_limite": "2027-01-25",
-          "organizadora": "IDIB",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-solonopole-ce-abre-concurso-para-guarda-municipal"
         }
       ]
@@ -14828,7 +15458,7 @@
           ],
           "data_inscricao_inicio": "2026-12-18",
           "data_inscricao_limite": "2027-01-06",
-          "organizadora": "Legalle Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sombrio-sc-abre-selecao-para-cadastro-reserva-com-salarios-de-ate-5792"
         },
         {
@@ -14845,7 +15475,7 @@
           ],
           "data_inscricao_inicio": "2026-12-18",
           "data_inscricao_limite": "2027-01-06",
-          "organizadora": "Legalle Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sombrio-sc-abre-selecao-para-formacao-de-cadastro-reserva-com-salarios-de-ate-23448"
         }
       ]
@@ -14925,7 +15555,7 @@
           ],
           "data_inscricao_inicio": "2026-12-11",
           "data_inscricao_limite": "2027-01-02",
-          "organizadora": "Instituto Pensato",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/hospital-regional-de-sorocaba-sp-abre-vagas-para-residencia-em-neurocirurgia-e-cardiologia"
         },
         {
@@ -15039,7 +15669,7 @@
           ],
           "data_inscricao_inicio": "2026-12-11",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": "Avança SP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-taboao-da-serra-sp-abre-concurso-publico-com-salarios-de-ate-10882"
         }
       ]
@@ -15093,7 +15723,7 @@
           ],
           "data_inscricao_inicio": "2026-12-14",
           "data_inscricao_limite": "2027-01-06",
-          "organizadora": "INEPAM",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-taiacu-sp-abre-concurso-publico-com-25-vagas-e-salarios-de-ate-7020"
         }
       ]
@@ -15120,7 +15750,7 @@
           ],
           "data_inscricao_inicio": "2026-12-02",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "Avança SP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-taiuva-sp-abre-concurso-e-selecao-com-30-vagas-e-salarios-de-ate-9906"
         }
       ]
@@ -15146,7 +15776,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-02-04",
-          "organizadora": "IPGE",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tanquinho-ba-abre-concurso-publico-com-vagas-para-guarda-civil-municipal"
         }
       ]
@@ -15173,8 +15803,35 @@
           ],
           "data_inscricao_inicio": "2026-12-02",
           "data_inscricao_limite": "2026-12-31",
-          "organizadora": "Legalle Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tapes-rs-abre-concurso-para-diversos-cargos-e-cadastro-reserva"
+        }
+      ]
+    },
+    {
+      "id": "cidade:3554201",
+      "tipo": "cidade",
+      "nome": "Tejupá",
+      "uf": "SP",
+      "lat": -23.3434,
+      "lng": -49.3767,
+      "concursos": [
+        {
+          "id": 298564,
+          "concurso": "Prefeitura de Tejupá",
+          "vagas": 0,
+          "cargos": [
+            "Professor de Educação Básica I",
+            "PEB III"
+          ],
+          "salario_max": 3997.2,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-10",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tejupa-sp-abre-processo-seletivo-para-professores-de-varias-areas"
         }
       ]
     },
@@ -15186,6 +15843,22 @@
       "lat": -5.0911,
       "lng": -42.8116,
       "concursos": [
+        {
+          "id": 298586,
+          "concurso": "UFPI - Universidade Federal do Piauí",
+          "vagas": 1,
+          "cargos": [
+            "Professor substituto"
+          ],
+          "salario_max": 8340.33,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-21",
+          "data_inscricao_limite": "2027-01-14",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/ufpi-pi-selecao-aberta-para-professor-de-engenharia-eletrica-com-salarios-de-ate-8340"
+        },
         {
           "id": 298367,
           "concurso": "IMPA - Instituto de Matemática Pura e Aplicada",
@@ -15231,6 +15904,33 @@
       ]
     },
     {
+      "id": "cidade:5108055",
+      "tipo": "cidade",
+      "nome": "Terra Nova do Norte",
+      "uf": "MT",
+      "lat": -10.5984,
+      "lng": -55.1221,
+      "concursos": [
+        {
+          "id": 298060,
+          "concurso": "Prefeitura de Terra Nova do Norte",
+          "vagas": 38,
+          "cargos": [],
+          "salario_max": 16104.5,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Técnico",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-05",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-terra-nova-do-norte-mt-abre-processo-seletivo-com-38-vagas-e-cadastro-reserva"
+        }
+      ]
+    },
+    {
       "id": "cidade:3554409",
       "tipo": "cidade",
       "nome": "Terra Roxa",
@@ -15250,8 +15950,34 @@
           ],
           "data_inscricao_inicio": "2026-12-10",
           "data_inscricao_limite": "2027-01-10",
-          "organizadora": "CEPASF",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-terra-roxa-sp-abre-processo-seletivo-para-professores-em-diversas-areas"
+        }
+      ]
+    },
+    {
+      "id": "cidade:1101609",
+      "tipo": "cidade",
+      "nome": "Theobroma",
+      "uf": "RO",
+      "lat": -10.2459,
+      "lng": -62.3495,
+      "concursos": [
+        {
+          "id": 298290,
+          "concurso": "Prefeitura de Theobroma",
+          "vagas": 68,
+          "cargos": [],
+          "salario_max": 5130.63,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-08",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-theobroma-ro-abre-processo-seletivo-com-68-vagas-e-salarios-de-ate-5130"
         }
       ]
     },
@@ -15276,8 +16002,22 @@
           ],
           "data_inscricao_inicio": "2026-11-24",
           "data_inscricao_limite": "2027-01-05",
-          "organizadora": "Univali",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tijucas-sc-abre-concursos-publicos-com-salarios-de-ate-9941"
+        },
+        {
+          "id": 298125,
+          "concurso": "FAMAT - Fundação do Meio Ambiente de Tijucas",
+          "vagas": 7,
+          "cargos": [],
+          "salario_max": 2786.65,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-27",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/famat-sc-abre-concurso-publico-e-processo-seletivo-para-profissionais-de-nivel-superior-com-iniciais-de-2786"
         }
       ]
     },
@@ -15302,7 +16042,7 @@
           ],
           "data_inscricao_inicio": "2026-11-30",
           "data_inscricao_limite": "2026-12-30",
-          "organizadora": "GL Consultoria",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tocos-do-moji-mg-retifica-edital-de-processo-seletivo-para-agente-comunitario-de-saude"
         }
       ]
@@ -15334,6 +16074,34 @@
       ]
     },
     {
+      "id": "cidade:4321501",
+      "tipo": "cidade",
+      "nome": "Torres",
+      "uf": "RS",
+      "lat": -29.3398,
+      "lng": -49.7256,
+      "concursos": [
+        {
+          "id": 298579,
+          "concurso": "Prefeitura de Torres",
+          "vagas": 0,
+          "cargos": [
+            "Estagiário"
+          ],
+          "salario_max": 1500,
+          "escolaridade": [
+            "Médio",
+            "Técnico",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-24",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-torres-rs-abre-selecao-para-cadastro-de-reserva-de-estagiarios"
+        }
+      ]
+    },
+    {
       "id": "cidade:4321634",
       "tipo": "cidade",
       "nome": "Três Arroios",
@@ -15355,7 +16123,7 @@
           ],
           "data_inscricao_inicio": "2026-12-02",
           "data_inscricao_limite": "2026-12-30",
-          "organizadora": "Fundatec",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tres-arroios-rs-abre-concurso-com-88-vagas-imediatas-e-formacao-de-cadastro-reserva"
         }
       ]
@@ -15411,7 +16179,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-01-24",
-          "organizadora": "Instituto Fucap",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/amurel-sc-abre-processo-seletivo-com-salarios-de-13668-para-profissionais-de-nivel-superior"
         }
       ]
@@ -15496,6 +16264,32 @@
       ]
     },
     {
+      "id": "cidade:1400704",
+      "tipo": "cidade",
+      "nome": "Uiramutã",
+      "uf": "RR",
+      "lat": 4.5948,
+      "lng": -60.1632,
+      "concursos": [
+        {
+          "id": 298040,
+          "concurso": "SEMECD - Secretaria Municipal de Educação, Cultura e Desporto",
+          "vagas": 337,
+          "cargos": [],
+          "salario_max": 3847.97,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2026-12-30",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/semecd-de-uiramuta-rr-abre-337-vagas-em-processos-seletivos-para-educacao"
+        }
+      ]
+    },
+    {
       "id": "cidade:4128203",
       "tipo": "cidade",
       "nome": "União da Vitória",
@@ -15545,7 +16339,7 @@
           ],
           "data_inscricao_inicio": "2026-12-08",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "Instituto Fucap",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-uniao-do-oeste-sc-abre-concurso-com-10-vagas-e-cadastro-reserva"
         }
       ]
@@ -15571,7 +16365,7 @@
           ],
           "data_inscricao_inicio": "2026-12-05",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "Fênix Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-uniao-paulista-sp-abre-concurso-publico-com-salarios-de-ate-6370"
         }
       ]
@@ -15598,7 +16392,7 @@
           ],
           "data_inscricao_inicio": "2026-12-04",
           "data_inscricao_limite": "2027-01-02",
-          "organizadora": "Acesse Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-urubici-sc-abre-processo-seletivo-para-cadastro-reserva-em-diversos-cargos"
         }
       ]
@@ -15651,7 +16445,7 @@
           ],
           "data_inscricao_inicio": "2026-11-27",
           "data_inscricao_limite": "2026-12-28",
-          "organizadora": "FEPESE",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vargem-sc-abre-concurso-com-70-vagas-e-salarios-de-ate-24-mil"
         }
       ]
@@ -15703,7 +16497,7 @@
           ],
           "data_inscricao_inicio": "2026-12-01",
           "data_inscricao_limite": "2027-01-03",
-          "organizadora": "Instituto IBEPP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vera-cruz-sp-abre-concurso-com-23-vagas-e-cadastro-reserva"
         },
         {
@@ -15722,7 +16516,7 @@
           ],
           "data_inscricao_inicio": "2026-12-19",
           "data_inscricao_limite": "2027-01-17",
-          "organizadora": "IBEPP",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vera-cruz-sp-abre-concurso-com-salarios-de-ate-3405"
         }
       ]
@@ -15749,7 +16543,7 @@
           ],
           "data_inscricao_inicio": "2026-12-09",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "Instituto Legalle",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-vera-cruz-rs-abrem-concurso-com-30-vagas-e-salarios-de-ate-8487"
         }
       ]
@@ -15777,6 +16571,32 @@
           "data_inscricao_limite": "2027-01-10",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/ifrs-rs-abre-processo-seletivo-para-docente-em-veranopolis"
+        }
+      ]
+    },
+    {
+      "id": "cidade:3205101",
+      "tipo": "cidade",
+      "nome": "Viana",
+      "uf": "ES",
+      "lat": -20.3894,
+      "lng": -40.4949,
+      "concursos": [
+        {
+          "id": 298227,
+          "concurso": "SEMED - Secretaria Municipal de Educação de Viana",
+          "vagas": 0,
+          "cargos": [
+            "Assistente de Educação Básica"
+          ],
+          "salario_max": 1856,
+          "escolaridade": [
+            "Médio"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-04",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-viana-es-abre-selecao-para-assistente-de-educacao-basica"
         }
       ]
     },
@@ -15843,7 +16663,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-01-28",
-          "organizadora": "Actio Assessoria",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-vidal-ramos-sc-abre-processo-seletivo-para-auxiliar-de-servicos-gerais"
         }
       ]
@@ -15871,7 +16691,7 @@
           ],
           "data_inscricao_inicio": "2026-12-14",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "Talent Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-videira-sc-abre-processo-seletivo-para-formacao-de-cadastro-reserva-na-educacao"
         },
         {
@@ -15888,7 +16708,7 @@
           ],
           "data_inscricao_inicio": "2026-12-22",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": "Talent Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-videira-sc-abre-selecao-para-cadastro-reserva-em-diversos-cargos"
         }
       ]
@@ -15914,7 +16734,7 @@
           ],
           "data_inscricao_inicio": "2026-12-03",
           "data_inscricao_limite": "2027-01-02",
-          "organizadora": "Legalle Concursos",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vila-flores-rs-abre-concurso-com-salarios-de-ate-9778"
         }
       ]
@@ -15966,7 +16786,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-01-22",
-          "organizadora": "INDEPAC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/imprev-viradouro-sp-abre-concurso-para-analista-previdenciario"
         }
       ]
@@ -15979,22 +16799,6 @@
       "lat": -20.3212,
       "lng": -40.3393,
       "concursos": [
-        {
-          "id": 297825,
-          "concurso": "Ufes - Universidade Federal do Espírito Santo",
-          "vagas": 9,
-          "cargos": [
-            "Professor regente"
-          ],
-          "salario_max": 1850,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-10",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/ufes-es-abre-selecao-para-professores-bolsistas-em-especializacao-de-atletismo"
-        },
         {
           "id": 298062,
           "concurso": "ICEPi - Instituto Capixaba de Ensino, Pesquisa e Inovação em Saúde",
@@ -16028,6 +16832,22 @@
           "link": "https://www.pciconcursos.com.br/noticias/ufes-es-reabre-concurso-publico-com-uma-vaga-de-professor-de-nefrologia"
         },
         {
+          "id": 297913,
+          "concurso": "UFES - Universidade Federal do Espírito Santo",
+          "vagas": 1,
+          "cargos": [
+            "Professor visitante brasileiro"
+          ],
+          "salario_max": 26326.81,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-28",
+          "data_inscricao_limite": "2027-01-25",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/ufes-es-abre-vaga-para-professor-visitante-com-salario-de-26326"
+        },
+        {
           "id": 298112,
           "concurso": "TJES - Tribunal de Justiça do Estado do Espírito Santo",
           "vagas": null,
@@ -16040,7 +16860,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-01-27",
-          "organizadora": "IBADE",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/tjes-es-abre-processo-seletivo-para-o-cargo-de-juiz-leigo"
         }
       ]
@@ -16067,7 +16887,7 @@
           ],
           "data_inscricao_inicio": "2026-12-24",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "CEPASF",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vitoria-brasil-sp-abre-concurso-com-salarios-de-ate-6831"
         }
       ]
@@ -16094,7 +16914,7 @@
           ],
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2027-01-08",
-          "organizadora": "Instituto Objetiva",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vitoria-das-missoes-rs-prorroga-inscricoes-de-concurso-com-24-vagas"
         }
       ]
@@ -16144,7 +16964,7 @@
           ],
           "data_inscricao_inicio": "2026-11-11",
           "data_inscricao_limite": "2027-01-14",
-          "organizadora": "IDECAN",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/policia-civil-do-estado-do-acre-pcac-e-sead-ac-abrem-concurso-publico-com-salarios-de-ate-19505"
         }
       ]
@@ -16170,7 +16990,7 @@
           ],
           "data_inscricao_inicio": "2026-11-30",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "FCC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/dpe-am-abre-concurso-publico-com-salarios-de-ate-8006"
         }
       ]
@@ -16224,7 +17044,7 @@
           ],
           "data_inscricao_inicio": "2026-12-02",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "FCC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/dpe-pb-abre-concurso-publico-com-salarios-de-ate-5197"
         }
       ]
@@ -16238,23 +17058,6 @@
       "lng": -37.86,
       "concursos": [
         {
-          "id": 298204,
-          "concurso": "IFPE - Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco",
-          "vagas": null,
-          "cargos": [
-            "Professor"
-          ],
-          "salario_max": 50,
-          "escolaridade": [
-            "Técnico",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-18",
-          "data_inscricao_limite": "2026-12-27",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/ifpe-pe-abre-processo-seletivo-para-professores-no-projeto-pronasci-juventude"
-        },
-        {
           "id": 296375,
           "concurso": "SEAP - Secretaria de Administração Penitenciária e Ressocialização",
           "vagas": 700,
@@ -16267,7 +17070,7 @@
           ],
           "data_inscricao_inicio": "2026-11-12",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "Cebraspe",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/seap-pe-abre-concurso-publico-com-700-vagas-para-policial-penal"
         }
       ]
@@ -16419,7 +17222,7 @@
           ],
           "data_inscricao_inicio": "2026-11-09",
           "data_inscricao_limite": "2027-01-07",
-          "organizadora": "Vunesp",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/pm-sp-edital-de-concurso-publico-oferece-2000-vagas-para-aluno-soldado"
         },
         {
@@ -16435,7 +17238,7 @@
           ],
           "data_inscricao_inicio": "2026-11-12",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": "FCC",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/cetesb-sp-abre-concursos-publicos-para-diversos-cargos"
         },
         {
@@ -16451,7 +17254,7 @@
           ],
           "data_inscricao_inicio": "2026-09-18",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": "Marinha do Brasil",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr"
         },
         {
@@ -16518,7 +17321,7 @@
           ],
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2027-01-04",
-          "organizadora": "Instituto Avalia",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-17269"
         },
         {
@@ -16562,7 +17365,7 @@
           ],
           "data_inscricao_inicio": "2026-09-18",
           "data_inscricao_limite": "2027-01-11",
-          "organizadora": "Marinha do Brasil",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-7-distrito-naval-prorroga-processo-seletivo-para-18-vagas-de-oficiais-temporarios"
         },
         {
@@ -16607,7 +17410,7 @@
           ],
           "data_inscricao_inicio": "2026-12-21",
           "data_inscricao_limite": "2027-02-04",
-          "organizadora": "FGV",
+          "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921"
         }
       ]
