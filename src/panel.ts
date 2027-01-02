@@ -3,6 +3,7 @@ import {
   UF_NOME,
   deadlineInfo,
   formatCargos,
+  formatCurrency,
   formatDate,
   formatEscolaridade,
   formatLocalName,
@@ -66,10 +67,7 @@ function buildContestCard({ concurso, contexto }: ContestEntry): HTMLElement {
   if (concurso.salario_max !== null) {
     const salario = document.createElement('span');
     salario.className = 'meta-pill meta-salary';
-    salario.textContent = `Até ${new Intl.NumberFormat('pt-BR', {
-      style: 'currency',
-      currency: 'BRL',
-    }).format(concurso.salario_max)}`;
+    salario.textContent = formatCurrency(concurso.salario_max);
     meta.append(salario);
   }
 
