@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_atual": "2027-01-01",
+    "data_atual": "2027-01-02",
     "fonte": "PCI Concursos",
     "fonte_url": "https://www.pciconcursos.com.br/concursos/"
   },
@@ -325,7 +325,7 @@
         {
           "id": 298701,
           "concurso": "SEMED - Secretaria Municipal de Educação de Altamira",
-          "vagas": 0,
+          "vagas": null,
           "cargos": [
             "Professor Pedagogo",
             "Professor"
@@ -2381,6 +2381,7 @@
           "salario_max": 9350,
           "escolaridade": [
             "Médio",
+            "Técnico",
             "Superior"
           ],
           "data_inscricao_inicio": "2026-12-02",
@@ -2473,22 +2474,6 @@
       "lat": -22.2882,
       "lng": -48.1265,
       "concursos": [
-        {
-          "id": 296519,
-          "concurso": "Prefeitura da Estância Turística de Brotas",
-          "vagas": 1,
-          "cargos": [
-            "Guarda Civil Municipal"
-          ],
-          "salario_max": 2614.88,
-          "escolaridade": [
-            "Médio"
-          ],
-          "data_inscricao_inicio": "2026-11-23",
-          "data_inscricao_limite": "2027-01-01",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-brotas-sp-abre-concurso-publico-para-guarda-civil-municipal"
-        },
         {
           "id": 298800,
           "concurso": "Prefeitura da Estância Turística de Brotas",
@@ -2606,6 +2591,22 @@
           "data_inscricao_limite": "2027-01-29",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/uerj-abre-concurso-publico-para-professor-assistente-na-area-de-ginecologia"
+        },
+        {
+          "id": 298576,
+          "concurso": "UERJ - Universidade do Estado do Rio de Janeiro",
+          "vagas": 1,
+          "cargos": [
+            "Professor Adjunto"
+          ],
+          "salario_max": 7341.48,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2027-01-02",
+          "data_inscricao_limite": "2027-01-31",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/uerj-rj-abre-concurso-para-professor-adjunto-de-medicina-em-cabo-frio"
         }
       ]
     },
@@ -2724,7 +2725,7 @@
           "data_inscricao_inicio": "2026-12-24",
           "data_inscricao_limite": "2027-01-04",
           "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-do-monte-alegre-sp-abre-selecao-para-todos-os-niveis-de-escolaridade"
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-do-monte-alegre-sp-retifica-selecao-para-todos-os-niveis-de-escolaridade"
         }
       ]
     },
@@ -3155,7 +3156,7 @@
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2027-01-18",
           "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-abre-concurso-com-40-vagas-para-professores-de-nivel-superior"
+          "link": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-retifica-concurso-com-40-vagas-para-professores"
         },
         {
           "id": 297832,
@@ -3171,7 +3172,7 @@
           "data_inscricao_inicio": "2026-12-15",
           "data_inscricao_limite": "2027-01-18",
           "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-abre-concurso-com-91-vagas-para-cargos-tecnicos-e-analistas"
+          "link": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-retifica-concurso-com-91-vagas-para-tecnicos-e-analistas"
         },
         {
           "id": 298561,
@@ -3309,7 +3310,7 @@
           "concurso": "Prefeitura de Capão Bonito do Sul",
           "vagas": 28,
           "cargos": [],
-          "salario_max": 7013.27,
+          "salario_max": 8177.09,
           "escolaridade": [
             "Fundamental",
             "Médio",
@@ -3460,6 +3461,32 @@
           "data_inscricao_limite": "2027-01-14",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/camara-de-capela-nova-mg-abre-concurso-publico-para-diferentes-niveis-de-escolaridade"
+        }
+      ]
+    },
+    {
+      "id": "cidade:2202455",
+      "tipo": "cidade",
+      "nome": "Capitão Gervásio Oliveira",
+      "uf": "PI",
+      "lat": -8.4977,
+      "lng": -41.8169,
+      "concursos": [
+        {
+          "id": 298013,
+          "concurso": "Prefeitura de Capitão Gervásio Oliveira",
+          "vagas": 44,
+          "cargos": [],
+          "salario_max": 2565.32,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-30",
+          "data_inscricao_limite": "2027-01-04",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capitao-gervasio-oliveira-pi-reabre-inscricoes-de-selecao-com-44-vagas"
         }
       ]
     },
@@ -5403,6 +5430,32 @@
       ]
     },
     {
+      "id": "cidade:2304400",
+      "tipo": "cidade",
+      "nome": "Fortaleza",
+      "uf": "CE",
+      "lat": -3.7254,
+      "lng": -38.5236,
+      "concursos": [
+        {
+          "id": 298823,
+          "concurso": "ESP/CE - Escola de Saúde Pública do Ceará Paulo Marcelo Martins Rodrigues",
+          "vagas": 2,
+          "cargos": [
+            "Professor Visitante"
+          ],
+          "salario_max": 80,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-30",
+          "data_inscricao_limite": "2027-01-18",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/esp-ce-abre-processo-seletivo-para-professores-visitantes-com-2-vagas-e-banco-de-reserva"
+        }
+      ]
+    },
+    {
       "id": "cidade:4108304",
       "tipo": "cidade",
       "nome": "Foz do Iguaçu",
@@ -7018,6 +7071,33 @@
       ]
     },
     {
+      "id": "cidade:2105427",
+      "tipo": "cidade",
+      "nome": "Itinga do Maranhão",
+      "uf": "MA",
+      "lat": -4.4508,
+      "lng": -47.528,
+      "concursos": [
+        {
+          "id": 292476,
+          "concurso": "Prefeitura de Itinga do Maranhão",
+          "vagas": 33,
+          "cargos": [
+            "Professor de Educação Infantil",
+            "Professor de Ensino Fundamental"
+          ],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2027-01-02",
+          "data_inscricao_limite": "2027-01-15",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itinga-do-maranhao-ma-abre-processo-seletivo-para-professores"
+        }
+      ]
+    },
+    {
       "id": "cidade:2917102",
       "tipo": "cidade",
       "nome": "Itororó",
@@ -7392,6 +7472,34 @@
       ]
     },
     {
+      "id": "cidade:2918001",
+      "tipo": "cidade",
+      "nome": "Jequié",
+      "uf": "BA",
+      "lat": -13.8725,
+      "lng": -40.073,
+      "concursos": [
+        {
+          "id": 298826,
+          "concurso": "Prefeitura de Jequié",
+          "vagas": 19,
+          "cargos": [
+            "Instrutor",
+            "Tradutor/Intérprete de Libras Escolar",
+            "Monitor de Transporte Escolar"
+          ],
+          "salario_max": 1621,
+          "escolaridade": [
+            "Médio"
+          ],
+          "data_inscricao_inicio": "2026-12-23",
+          "data_inscricao_limite": "2027-01-06",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jequie-ba-abre-selecao-com-19-vagas-e-cadastro-reserva-para-nivel-medio"
+        }
+      ]
+    },
+    {
       "id": "cidade:4112751",
       "tipo": "cidade",
       "nome": "Jesuítas",
@@ -7466,6 +7574,30 @@
           "data_inscricao_limite": "2027-01-08",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/saae-de-joao-neiva-es-abre-processo-seletivo-com-11-vagas-e-cadastro-reserva"
+        }
+      ]
+    },
+    {
+      "id": "cidade:2507507",
+      "tipo": "cidade",
+      "nome": "João Pessoa",
+      "uf": "PB",
+      "lat": -7.1688,
+      "lng": -34.8638,
+      "concursos": [
+        {
+          "id": 298829,
+          "concurso": "FUNESC - Fundação Espaço Cultural da Paraíba",
+          "vagas": 7,
+          "cargos": [
+            "Monitor"
+          ],
+          "salario_max": 2000,
+          "escolaridade": [],
+          "data_inscricao_inicio": "2026-12-29",
+          "data_inscricao_limite": "2027-01-17",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/funesc-pb-abre-selecao-para-monitores-bolsistas-com-remuneracao-de-ate-2000"
         }
       ]
     },
@@ -11723,32 +11855,6 @@
       ]
     },
     {
-      "id": "cidade:3155504",
-      "tipo": "cidade",
-      "nome": "Rio Paranaíba",
-      "uf": "MG",
-      "lat": -19.1963,
-      "lng": -46.2411,
-      "concursos": [
-        {
-          "id": 298058,
-          "concurso": "UFV - Universidade Federal de Viçosa",
-          "vagas": 1,
-          "cargos": [
-            "Professor substituto"
-          ],
-          "salario_max": null,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-17",
-          "data_inscricao_limite": "2027-01-01",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/ufv-mg-abre-vaga-para-professor-substituto-em-estatistica-e-ciencia-de-dados"
-        }
-      ]
-    },
-    {
       "id": "cidade:4215075",
       "tipo": "cidade",
       "nome": "Riqueza",
@@ -12003,33 +12109,6 @@
           "data_inscricao_limite": "2027-01-05",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/funcamp-sp-abre-processo-seletivo-para-tecnico-em-informatica-em-santa-barbara-doeste"
-        }
-      ]
-    },
-    {
-      "id": "cidade:2411205",
-      "tipo": "cidade",
-      "nome": "Santa Cruz",
-      "uf": "RN",
-      "lat": -6.2298,
-      "lng": -36.0195,
-      "concursos": [
-        {
-          "id": 298611,
-          "concurso": "IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte",
-          "vagas": 1,
-          "cargos": [
-            "Professor de Ensino Básico",
-            "Técnico e Tecnológico Substituto"
-          ],
-          "salario_max": 8340.33,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-28",
-          "data_inscricao_limite": "2027-01-01",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/ifrn-rn-abre-processo-seletivo-para-professor-substituto-com-salario-de-ate-8340"
         }
       ]
     },
@@ -13024,32 +13103,6 @@
       ]
     },
     {
-      "id": "cidade:3162708",
-      "tipo": "cidade",
-      "nome": "São João do Paraíso",
-      "uf": "MG",
-      "lat": -15.3148,
-      "lng": -42.0154,
-      "concursos": [
-        {
-          "id": 297724,
-          "concurso": "Prefeitura de São João do Paraíso",
-          "vagas": 0,
-          "cargos": [],
-          "salario_max": 3078.37,
-          "escolaridade": [
-            "Fundamental",
-            "Médio",
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-10",
-          "data_inscricao_limite": "2027-01-01",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-paraiso-mg-prorroga-inscricoes-de-processo-seletivo-para-a-educacao"
-        }
-      ]
-    },
-    {
       "id": "cidade:4125100",
       "tipo": "cidade",
       "nome": "São João do Triunfo",
@@ -13357,6 +13410,22 @@
           "link": "https://www.pciconcursos.com.br/noticias/ufma-ma-abre-vaga-para-professor-visitante-em-energia-e-ambiente"
         },
         {
+          "id": 298365,
+          "concurso": "Senac - Serviço Nacional de Aprendizagem Comercial",
+          "vagas": 6,
+          "cargos": [],
+          "salario_max": 7289.03,
+          "escolaridade": [
+            "Médio",
+            "Técnico",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-09",
+          "data_inscricao_limite": "2027-01-04",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/senac-ma-prorroga-inscricoes-de-processo-seletivo-com-salarios-de-ate-7289"
+        },
+        {
           "id": 297613,
           "concurso": "UFMA - Universidade Federal do Maranhão",
           "vagas": 40,
@@ -13547,6 +13616,33 @@
           "data_inscricao_limite": "2027-01-25",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-arcanjo-sp-abre-concurso-publico-com-14-vagas-e-cadastro-reserva"
+        }
+      ]
+    },
+    {
+      "id": "cidade:2708709",
+      "tipo": "cidade",
+      "nome": "São Miguel dos Milagres",
+      "uf": "AL",
+      "lat": -9.2656,
+      "lng": -35.3727,
+      "concursos": [
+        {
+          "id": 296905,
+          "concurso": "Prefeitura de São Miguel dos Milagres",
+          "vagas": 231,
+          "cargos": [],
+          "salario_max": 10000,
+          "escolaridade": [
+            "Fundamental",
+            "Médio",
+            "Técnico",
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-29",
+          "data_inscricao_limite": "2027-01-14",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-dos-milagres-al-reabre-inscricoes-de-concurso-publico"
         }
       ]
     },
@@ -15663,7 +15759,7 @@
           "data_inscricao_inicio": "2026-12-09",
           "data_inscricao_limite": "2027-01-07",
           "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-vera-cruz-rs-abrem-concurso-com-30-vagas-e-salarios-de-ate-8487"
+          "link": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-vera-cruz-rs-retificam-concurso-com-30-vagas-e-salarios-de-ate-8487"
         }
       ]
     },
@@ -16248,6 +16344,34 @@
       ]
     },
     {
+      "id": "estado:MS",
+      "tipo": "estado",
+      "nome": "Mato Grosso do Sul",
+      "uf": "MS",
+      "lat": -20.51,
+      "lng": -54.54,
+      "concursos": [
+        {
+          "id": 298822,
+          "concurso": "SED - Secretaria de Estado de Educação",
+          "vagas": null,
+          "cargos": [
+            "Coordenador técnico de curso",
+            "Docente",
+            "Supervisor de estágio curricular obrigatório"
+          ],
+          "salario_max": null,
+          "escolaridade": [
+            "Superior"
+          ],
+          "data_inscricao_inicio": "2026-12-11",
+          "data_inscricao_limite": "2027-01-11",
+          "organizadora": null,
+          "link": "https://www.pciconcursos.com.br/noticias/sed-ms-abre-selecao-para-profissionais-de-nivel-superior-na-educacao-profissional"
+        }
+      ]
+    },
+    {
       "id": "estado:PB",
       "tipo": "estado",
       "nome": "Paraíba",
@@ -16340,32 +16464,6 @@
           "data_inscricao_limite": "2027-01-31",
           "organizadora": null,
           "link": "https://www.pciconcursos.com.br/noticias/uerj-abre-concurso-publico-para-professor-adjunto-de-ciencia-da-computacao"
-        }
-      ]
-    },
-    {
-      "id": "estado:RN",
-      "tipo": "estado",
-      "nome": "Rio Grande do Norte",
-      "uf": "RN",
-      "lat": -5.81,
-      "lng": -36.59,
-      "concursos": [
-        {
-          "id": 298610,
-          "concurso": "IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte",
-          "vagas": 2,
-          "cargos": [
-            "Professor substituto"
-          ],
-          "salario_max": 8340.33,
-          "escolaridade": [
-            "Superior"
-          ],
-          "data_inscricao_inicio": "2026-12-28",
-          "data_inscricao_limite": "2027-01-01",
-          "organizadora": null,
-          "link": "https://www.pciconcursos.com.br/noticias/ifrn-rn-abre-processo-seletivo-para-professores-de-matematica-com-salarios-de-ate-8340"
         }
       ]
     },
